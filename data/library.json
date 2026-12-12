@@ -1,0 +1,29 @@
+{
+ "updatedAt": "2026-12-12T14:45:00+09:00",
+ "items": {
+  "p13780fedbsqk0": {
+   "d": "2026-12-10",
+   "from": "注目",
+   "kind": "BIC・フォトニック結晶",
+   "orig": "Asymptotic scaling of Q-factors near bound states in the continuum: A multipolar radiation perspective",
+   "rel": 2,
+   "s": "フォトニック結晶スラブのBIC近傍でBlochモードのQ値がどう発散するかは、V点近傍の単位セルの放射強度の振る舞いと一致し、BIC自身の情報から読み取れると示した。",
+   "savedAt": "2026-12-12T02:59:56.059Z",
+   "src": "arXiv · physics.optics · new",
+   "t": "BIC近傍のQ値の漸近スケーリングを多重極放射から読む",
+   "url": "https://arxiv.org/abs/2612.14624"
+  },
+  "p1z0sgdj1lstwuh": {
+   "d": "2026-12-11",
+   "from": "注目",
+   "kind": "非エルミート光学",
+   "orig": "Scattering-induced mode chirality in ring resonators",
+   "rel": 2,
+   "s": "リング共振器のそばに散乱体を2つ置くと、共鳴の分裂が反射にだけ現れる。調整できる効果で、光の経路制御やセンシングに使える。",
+   "savedAt": "2026-12-12T02:59:52.258Z",
+   "src": "Nature Commun. · Article",
+   "t": "散乱体が生むリング共振器のモードカイラリティ",
+   "url": "https://www.nature.com/articles/s41467-026-79768-z"
+  }
+ }
+}

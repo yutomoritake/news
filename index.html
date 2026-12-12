@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ニュース</title>
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ニュース">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#fcfcfc" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16191d" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 研究室のサイトと同じ、明るく清潔な紙面
+   IDEA: 森竹研のホームページ。構造色のようなグラデーションの帯がナビゲーション
+   PICTURE: 水色→ラベンダー→ピンクのタブ帯と、主要タブの大きな見出し
+   COLOUR and TYPE: #fafafaの地、白いカード、水色の罫線、紺の見出し。Noto Sans JP＋Poppins
+   LAYOUT: スマホ1カラム、最大760px。タブ帯は上に貼りつき、左右スワイプで面を移る */
+:root{color-scheme:light dark;--bg:light-dark(#fafafa,#121418);--card:light-dark(#ffffff,#1a1d22);--ink:light-dark(#333333,#e8e9ec);--sub:light-dark(#707680,#9aa1ab);--line:light-dark(#e6e8eb,#2b2f36);--soft:light-dark(#f1f1f1,#20242a);--blue:light-dark(#064c80,#8cc4ff);--sky:#6bb4ff;--tagbg:light-dark(#e3f2ff,#14314d);--tagink:light-dark(#003366,#a9d6ff);--acc:light-dark(#c94fc9,#e28ae2);--link:light-dark(#064c80,#8cc4ff);--grad:linear-gradient(135deg,#6fb8ff,#c97dff 55%,#ff7f8a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans JP","Poppins","Hiragino Sans",system-ui,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+.wrap{max-width:760px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wk{color:var(--link);text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--sky) 70%,transparent);text-decoration-thickness:1.5px;text-underline-offset:3px}
+.wks{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 4px}
+.wks .wk{text-decoration:none;font-size:13px;background:var(--tagbg);color:var(--tagink);border-radius:999px;padding:4px 10px}
+.wks .wk::before{content:"W ";font-family:Georgia,serif;font-weight:700;opacity:.6}
+</style>
+</head>
+<body>
+
+<style>
+.top{display:flex;align-items:center;gap:10px;padding:calc(12px + env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) 10px max(16px,env(safe-area-inset-left));background:light-dark(#fcfcfc,#16191d)}
+.today{font-size:19px;font-weight:700;margin:0;white-space:nowrap;line-height:1.3}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.upd{font-size:12.5px;color:var(--sub);white-space:nowrap}
+.modes{margin-left:auto;display:flex;background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:3px;flex:none}
+.modes button{min-height:36px;padding:0 13px;border-radius:7px;font-size:14px;color:var(--sub);white-space:nowrap}
+.modes button[aria-pressed=true]{background:var(--grad);color:#fff;font-weight:700;box-shadow:0 1px 2px rgba(0,0,0,.14)}
+.gear{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;margin-right:-8px}
+.gear:hover{background:var(--soft)}
+.gear svg{width:22px;height:22px}
+.gear.spin svg{animation:spin 1s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+</style>
+<header class="wrap top">
+  <h1 class="vh">ニュース</h1>
+  <div><p class="today" id="today"></p><div class="upd" id="upd">読み込み中…</div></div>
+  <div class="modes" id="modes" role="group" aria-label="モード"></div>
+  <button class="gear" id="reload" aria-label="最新に更新"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v5h-5"/></svg></button>
+  <button class="gear" id="gear" aria-label="設定"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></button>
+</header>
+
+<style>
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:5;background:var(--card);border-top:1px solid var(--line);box-shadow:0 -1px 6px rgba(0,0,0,.06);padding-bottom:env(safe-area-inset-bottom)}
+.tabs::before{content:"";display:block;height:3px;background:var(--grad)}
+.tabs .row{display:flex;overflow-x:auto;scrollbar-width:none;padding:0 6px}
+.tabs .row::-webkit-scrollbar{display:none}
+.tab{flex:none;height:46px;padding:0 13px;font-size:15.5px;color:light-dark(#4b525c,#b6bcc6);position:relative;white-space:nowrap;font-weight:500}
+.tab[aria-selected=true]{color:var(--blue);font-weight:700}
+.tab[aria-selected=true]::after{content:"";position:absolute;left:10px;right:10px;top:0;height:3px;border-radius:0 0 3px 3px;background:var(--grad)}
+</style>
+<nav class="tabs" aria-label="ジャンル"><div class="wrap row" id="tabs" role="tablist"></div></nav>
+
+<style>
+#feed{min-height:70vh;padding-bottom:calc(150px + env(safe-area-inset-bottom));touch-action:pan-y;background:var(--card);box-shadow:0 0 0 1px var(--line)}
+.lead{display:block;padding:22px 16px 20px;background:var(--soft);border-bottom:1px solid var(--line)}
+.kick{font-size:13px;color:var(--blue);font-weight:700;margin:0 0 6px}
+.lead h2{font-size:clamp(22px,5.6vw,28px);line-height:1.4;margin:0 0 10px;text-wrap:balance;color:var(--blue)}
+.lead p{margin:0 0 12px;font-size:16px}
+.meta{font-size:13px;color:var(--sub);display:flex;gap:10px;flex-wrap:wrap}
+.meta span{white-space:nowrap}
+.go{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 16px;margin-top:12px;border-radius:20px;border:1px solid var(--line);background:var(--card);color:var(--link);text-decoration:none;font-size:15px}
+.go::after{content:"↗";font-size:13px}
+ul.list{list-style:none;margin:0;padding:0}
+.it{border-bottom:1px solid var(--line)}
+.hd{display:block;width:100%;text-align:left;padding:14px 16px}
+.tt{display:block;font-size:16.5px;line-height:1.5;margin-bottom:4px}
+.rd .tt{color:var(--sub)}
+.rel{display:inline-block;font-size:12px;font-weight:700;line-height:1.6;color:#fff;background:var(--grad);border:1px solid transparent;border-radius:10px;padding:0 6px;margin:0 6px 3px 0;vertical-align:1px}
+.rel.r1{background:none;border-color:var(--sky);color:var(--blue)}
+.fbar{display:flex;align-items:center;gap:10px;padding:10px 16px;border-bottom:1px solid var(--line);font-size:14px;color:var(--sub)}
+.fbar button{min-height:36px;padding:0 12px;border-radius:18px;border:1px solid var(--line);font-size:14px;color:var(--ink)}
+.fbar button[aria-pressed=true]{background:var(--grad);border-color:transparent;color:#fff;font-weight:700}
+.tt[lang=en]{font-family:"Poppins",system-ui,sans-serif;font-weight:600;line-height:1.4;margin-bottom:5px}
+.rd .tt[lang=en]{font-weight:500}
+.ja{display:block;font-size:14px;line-height:1.5;color:var(--sub);margin:-1px 0 5px}
+.orig{display:block;font-size:13px;line-height:1.45;color:var(--sub);font-style:italic;margin:-1px 0 5px}
+.sm{display:none;padding:0 16px 16px}
+.op .sm{display:block}
+.op .tt{font-weight:700}
+.sm p{margin:0;font-size:15.5px}
+.kind{display:inline-block;font-size:12px;line-height:1.6;color:var(--tagink);background:var(--tagbg);border-radius:10px;padding:0 8px;font-weight:500;margin-bottom:4px}
+.col .it .sm{display:block}
+.col .tt{font-weight:700}
+.day{display:flex;align-items:baseline;gap:10px;padding:10px 16px 8px 12px;margin-top:12px;border-left:4px solid var(--sky);border-bottom:1px solid var(--line);background:var(--soft)}
+.day b{font-size:15.5px;color:var(--blue)}
+.day span{font-size:13px;color:var(--sub)}
+.sec{display:flex;align-items:center;padding:8px 16px 6px 12px;margin-top:22px;border-left:4px solid var(--sky);border-bottom:1px solid var(--line)}
+.sec h3{margin:0;font-size:17px;color:var(--blue)}
+.more{margin-left:auto;min-height:40px;padding:0 4px;color:var(--link);font-size:14px}
+.note{padding:28px 16px;color:var(--sub);font-size:15px;text-align:center}
+.foot{padding:18px 16px;color:var(--sub);font-size:13px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.foot button{color:var(--link);min-height:40px}
+.sk{height:16px;border-radius:4px;background:var(--soft);margin:18px 16px}
+.sk:nth-child(odd){width:70%}
+</style>
+<div class="wrap" id="libbar"><form class="add" id="libf"><input id="liburl" type="text" inputmode="url" autocomplete="off" placeholder="論文のURL・DOI・arXiv番号" aria-label="追加する論文のURL"><button class="btn" type="submit">追加</button></form><p id="libmsg">URLで追加した論文は、題名や要約が毎日16時台の自動更新で入ります。保存には設定で GitHub の鍵が必要です。</p></div>
+<main class="wrap" id="feed" role="tabpanel" aria-live="polite">
+  <div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div>
+</main>
+
+<style>
+.veil{position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.35);display:none;align-items:flex-end;justify-content:center}
+.veil.on{display:flex}
+.sheet{background:var(--bg);width:100%;max-width:560px;border-radius:16px 16px 0 0;padding:20px 18px 28px;max-height:85vh;overflow:auto}
+.sheet h2{font-size:19px;margin:0 0 4px}
+.sheet p{margin:0 0 14px;color:var(--sub);font-size:14px}
+.add{display:flex;gap:8px}
+.add input{flex:1;font:inherit;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--soft);color:var(--ink);min-height:44px}
+.btn{min-height:44px;padding:0 16px;border-radius:10px;background:var(--ink);color:var(--bg);font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.chip{display:inline-flex;align-items:center;gap:4px;min-height:36px;padding:0 6px 0 12px;border-radius:18px;background:var(--soft);border:1px solid var(--line);font-size:14px}
+.chip button{width:30px;height:30px;color:var(--sub);font-size:16px}
+.close{width:100%;margin-top:8px;background:var(--soft);color:var(--ink)}
+.it,.lead{position:relative;overflow:hidden;touch-action:pan-y}
+.it::before,.lead::before{content:"アーカイブ";position:absolute;inset:0;display:flex;align-items:center;justify-content:flex-end;padding-right:22px;background:#5b6573;color:#fff;font-weight:700;font-size:14px;letter-spacing:.04em}
+.in{position:relative;z-index:1;background:var(--card);will-change:transform}
+.lead>.in{background:var(--soft);padding:22px 16px 20px}
+.lead{padding:0}
+.in.back{transition:transform .2s ease}
+.gone{transition:height .22s ease,opacity .22s ease;opacity:0}
+.ar{min-height:40px;padding:0 14px;margin:12px 0 0 8px;border-radius:20px;border:1px solid var(--line);color:var(--sub);font-size:14px;background:var(--card)}
+.toast{position:fixed;left:50%;bottom:calc(124px + env(safe-area-inset-bottom));transform:translateX(-50%);white-space:nowrap;z-index:30;display:none;align-items:center;gap:14px;background:#2d2d2d;color:#fff;border-radius:12px;padding:10px 16px;font-size:14px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.toast.on{display:flex}
+.undo{position:fixed;right:max(14px,calc(50vw - 380px + 14px));bottom:calc(66px + env(safe-area-inset-bottom));z-index:6;display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 16px 0 12px;border-radius:22px;background:var(--card);color:var(--blue);border:1px solid var(--line);box-shadow:0 3px 10px rgba(0,0,0,.16);font-size:14px;font-weight:700}
+.undo:disabled{color:var(--sub);opacity:.55;box-shadow:0 1px 4px rgba(0,0,0,.1);cursor:default}
+.undo svg{width:18px;height:18px}
+
+.archrow{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:18px 0 6px;padding-top:14px;border-top:1px solid var(--line);font-size:14px;color:var(--sub)}
+.archrow button{color:var(--link);min-height:40px}
+.tokset{margin:18px 0 6px;padding-top:14px;border-top:1px solid var(--line)}
+.tokset h3{font-size:15px;margin:0 0 4px}.tokset p{margin:0 0 10px;font-size:13px;color:var(--sub)}
+.tokset input{width:100%;font:inherit;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--soft);color:var(--ink);min-height:44px}
+.tokrow{display:flex;gap:10px;align-items:center;margin-top:8px}.tokrow #tokdel{color:var(--sub);min-height:44px;padding:0 10px}
+.tokset small{display:block;margin-top:6px;color:var(--sub);font-size:12.5px;min-height:1em}
+.sv{min-height:40px;padding:0 14px;margin:12px 0 0 8px;border-radius:20px;border:1px solid var(--line);color:var(--sub);font-size:14px;font-weight:700;background:var(--card)}
+.sv.on{border-color:transparent;background:var(--grad);color:#fff}
+#libbar{display:none;padding:14px 16px 12px;background:var(--card);box-shadow:0 0 0 1px var(--line)}
+#libbar.on{display:block}
+#libbar p{margin:8px 0 0;font-size:12.5px;color:var(--sub)}
+.pend{font-size:12.5px;color:var(--acc);font-weight:700}
+.snd{min-height:40px;padding:0 14px;margin:12px 0 0 8px;border-radius:20px;border:1px solid var(--line);color:var(--blue);font-size:14px;font-weight:700;background:var(--card)}
+</style>
+<div class="veil" id="veil">
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="mtitle">
+    <h2 id="mtitle">ミュートワード</h2>
+    <p>見出しか要約にこの言葉が入ったニュースを隠します。この端末だけに保存されます。</p>
+    <form class="add" id="addf"><input id="mw" placeholder="例：芸能、不倫、炎上" autocomplete="off" aria-label="ミュートする言葉"><button class="btn" type="submit">追加</button></form>
+    <div class="chips" id="chips"></div>
+    <div class="archrow"><span id="archn"></span><button type="button" id="unarch">すべて戻す</button></div>
+    <div class="tokset"><h3>保存リスト用の GitHub の鍵</h3><p>論文の保存とURLからの追加に使います。この端末の中だけに保存され、GitHub 以外には送られません。</p>
+      <input id="tok" type="password" autocomplete="off" placeholder="github_pat_…" aria-label="GitHub の鍵"><div class="tokrow"><button type="button" class="btn" id="toksave">保存して確認</button><button type="button" id="tokdel">消す</button></div><small id="tokmsg"></small></div>
+    <button class="btn close" id="closeb" type="button">閉じる</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status"><span id="toastm"></span></div>
+<button type="button" class="undo" id="undo1" aria-label="ひとつ前の操作を取り消す"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg>戻す</button>
+<script>
+{
+const MODES=[
+  ["news","ニュース",[["top","主要"],["politics","国内政治"],["world","国際政治"],["economy","国内経済"],["global","国際経済"],["it","IT"],["sci","科学"],["sports","スポーツ"],["column","コラム"]]],
+  ["lab","研究",[["pick","注目"],["saved","保存"],["arxiv","arXiv"],["nature","Nature"],["sciencemag","Science"],["nphys","Nature Physics"],["nphoton","Nature Photonics"],["nmat","Nature Materials"],["nnano","Nature Nanotech."],["prl","PRL"],["physrev","Phys. Rev. 系"],["lsa","Light: Sci. Appl."],["optica","Optica"],["optj","光学専門誌"],["sciadv","Science Advances"],["ncomms","Nature Commun."],["nanolett","Nano Letters"],["acsphot","ACS Photonics"],["reviews","レビュー誌"]]]
+];
+const ALL=MODES.flatMap(m=>m[2]);
+const IDS=ALL.map(t=>t[0]);
+const NAME=Object.fromEntries(ALL);
+const modeOf=t=>(MODES.find(m=>m[2].some(x=>x[0]===t))||MODES[0])[0];
+const tabsOf=t=>(MODES.find(m=>m[0]===modeOf(t))||MODES[0])[2].map(x=>x[0]);
+const ls={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let data=ls.get("jn.cache",{});
+let mutes=ls.get("jn.mutes",[]);
+let readList=ls.get("jn.read",[]);
+let archList=ls.get("jn.arch",[]);if(!Array.isArray(archList))archList=[];
+let arch=new Set(archList);
+let lib={},libOn=false,libDb=null;
+const libId=u=>{let h1=0x811c9dc5,h2=0x1b873593;for(let i=0;i<u.length;i++){const c=u.charCodeAt(i);h1=Math.imul(h1^c,16777619)>>>0;h2=Math.imul(h2^c,2246822507)>>>0}return "p"+h1.toString(36)+h2.toString(36)};
+const normUrl=u=>String(u||"").trim().replace(/#.*$/,"");
+const isSaved=u=>!!(u&&lib[libId(normUrl(u))]);
+async function saveItem(it,tab){
+  const u=normUrl(okUrl(it.url));if(!u||!libDb)return false;
+  const d={url:u,savedAt:new Date().toISOString(),from:NAME[tab]||""};
+  for(const f of ["t","orig","s","kind","rel","k","d"])if(it[f]!==undefined)d[f]=it[f];
+  d.src=tab==="pick"||tab==="saved"?(it.src||""):(NAME[tab]+(it.src?" · "+it.src:""));
+  const id=libId(u);lib[id]=d;
+  try{await libDb.doc("library/"+id).set(d);push({a:"save",id});return true}catch(e){delete lib[id];if(!/no token|auth/.test(e.message))toast("保存できませんでした");render();return false}
+}
+async function unsave(u){
+  const id=libId(normUrl(u)),old=lib[id];if(!old||!libDb)return;
+  delete lib[id];
+  try{await libDb.doc("library/"+id).delete();push({a:"unsave",id,doc:old})}catch(e){lib[id]=old;if(!/no token|auth/.test(e.message))toast("保存を外せませんでした");render()}
+}
+function libItems(){return Object.values(lib).filter(x=>x&&x.url).map(x=>({...x,issue:undefined,at:undefined,
+  t:x.t||(x.pending?x.url:x.url),orig:x.t?x.orig:undefined,
+  src:x.pending?"情報の取得待ち（毎日16時台に自動で入ります）":x.src||"",
+  sd:(()=>{const t=new Date(x.savedAt);return isNaN(t)?"":ymd(t)})()})).sort((a,b)=>String(b.savedAt||"").localeCompare(String(a.savedAt||"")))}
+let undoS=ls.get("jn.undo",[]);if(!Array.isArray(undoS))undoS=[];
+function undoBtn(){$("undo1").disabled=!undoS.length}
+function push(a){undoS.push(a);if(undoS.length>50)undoS=undoS.slice(-50);ls.set("jn.undo",undoS);undoBtn()}
+const akey=it=>okUrl(it&&it.url)||("t:"+(it&&it.t||""));
+function setArch(keys,on){keys.forEach(k=>{if(on)arch.add(k);else arch.delete(k)});archList=[...arch];if(archList.length>3000){archList=archList.slice(-2500);arch=new Set(archList)}ls.set("jn.arch",archList)}
+let focus=ls.get("jn.focus",false)===true;
+let read=new Set(readList);
+let cur=IDS.includes(location.hash.slice(1))?location.hash.slice(1):"top";
+let loaded=Object.keys(data).length>0, state="wait";
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const okUrl=u=>typeof u==="string"&&u.startsWith("https://")?u:"";
+
+function when(at){
+  const d=new Date(at);if(!at||isNaN(d))return "";
+  const m=(Date.now()-d)/60000;
+  if(m<1)return "たった今";if(m<60)return Math.floor(m)+"分前";if(m<24*60)return Math.floor(m/60)+"時間前";
+  return (d.getMonth()+1)+"/"+d.getDate()+" "+d.getHours()+":"+String(d.getMinutes()).padStart(2,"0");
+}
+const muted=it=>mutes.some(w=>w&&((it.t||"")+(it.s||"")).includes(w));
+function picks(){
+  const seen=new Set(),out=[];
+  for(const [id] of MODES[1][2]){
+    const doc=data[id];if(id==="pick"||!doc||!Array.isArray(doc.items))continue;
+    for(const it of doc.items){
+      if(!it||it.rel!==2)continue;const k=it.url||it.t;if(seen.has(k))continue;seen.add(k);
+      out.push({...it,issue:undefined,src:NAME[id]+(it.src?" · "+it.src:""),d:it.d||String(doc.updatedAt||"").slice(0,10)});
+    }
+  }
+  return out.sort((a,b)=>String(b.d||"").localeCompare(String(a.d||"")));
+}
+function items(tab){const all=tab==="pick"?picks():tab==="saved"?libItems():(data[tab]&&Array.isArray(data[tab].items))?data[tab].items:[];const ok=all.filter(it=>it&&it.t&&!muted(it)),v=tab==="saved"?ok:ok.filter(it=>!arch.has(akey(it)));return {v,hidden:all.length-ok.length,archived:ok.length-v.length}}
+const pad=n=>String(n).padStart(2,"0");
+const ymd=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
+const WD="日月火水木金土";
+function dayOf(it,tab){if(tab==="saved")return it.sd||"";const a=new Date(it.at);if(it.at&&!isNaN(a))return ymd(a);if(typeof it.d==="string")return it.d;const u=new Date(data[tab]&&data[tab].updatedAt);return isNaN(u)?"":ymd(u)}
+function group(list,tab){const byIssue=list.some(it=>it.issue);const m=new Map();for(const it of list){const k=byIssue?"#"+(it.issue||"そのほか"):dayOf(it,tab);if(!m.has(k))m.set(k,[]);m.get(k).push(it)}const e=[...m.entries()];return byIssue?e:e.sort((a,b)=>a[0]<b[0]?1:a[0]>b[0]?-1:0)}
+function dayHead(d){
+  if(d&&d[0]==="#")return `<div class="day"><b>${esc(d.slice(1))}</b></div>`;
+  if(!d)return `<div class="day"><b>それ以前</b></div>`;
+  const t=new Date(),y=new Date(t);y.setDate(t.getDate()-1);
+  const [Y,M,D]=d.split("-").map(Number),md=`${M}月${D}日（${WD[new Date(Y,M-1,D).getDay()]}）`;
+  const rel=d===ymd(t)?"今日":d===ymd(y)?"昨日":"";
+  return `<div class="day"><b>${rel||md}</b>${rel?`<span>${md}</span>`:""}</div>`;
+}
+const list=(arr,tab)=>`<ul class="list${tab==="column"?" col":""}">${arr.map(it=>row(it,tab)).join("")}</ul>`;
+
+const wikiUrl=w=>`https://${/^[\x00-\x7f]+$/.test(w)?"en":"ja"}.wikipedia.org/w/index.php?title=Special:Search&go=Go&search=${encodeURIComponent(w)}`;
+function terms(it){return (Array.isArray(it.k)?it.k:[]).map(x=>typeof x==="string"?{w:x}:x&&typeof x==="object"?{w:String(x.w||""),u:x.u}:null).filter(x=>x&&x.w.trim()).map(x=>({w:x.w.trim(),u:okUrl(x.u)||wikiUrl(x.w.trim())})).slice(0,8)}
+function wl(x,txt){return `<a class="wk" href="${esc(x.u)}" target="_blank" rel="noopener">${esc(txt)}</a>`}
+function linked(text,it){
+  const ks=terms(it),src=String(text??"");if(!ks.length)return {h:esc(src),rest:[]};
+  const hits=[],rest=[];
+  [...ks].sort((a,b)=>b.w.length-a.w.length).forEach(x=>{
+    let i=src.indexOf(x.w);while(i>=0&&hits.some(h=>i<h.e&&i+x.w.length>h.s))i=src.indexOf(x.w,i+1);
+    if(i>=0)hits.push({s:i,e:i+x.w.length,x});else rest.push(x);
+  });
+  hits.sort((a,b)=>a.s-b.s);let h="",p=0;
+  hits.forEach(m=>{h+=esc(src.slice(p,m.s))+wl(m.x,src.slice(m.s,m.e));p=m.e});
+  return {h:h+esc(src.slice(p)),rest:ks.filter(x=>rest.includes(x))};
+}
+function wkChips(rest){return rest.length?`<div class="wks">${rest.map(x=>wl(x,x.w)).join("")}</div>`:""}
+function body(it){const L=linked(it.s,it);return `${it.s?`<p>${L.h}</p>`:""}${wkChips(L.rest)}`}
+function row(it,tab){
+  const u=okUrl(it.url),id=esc(tab+"|"+(u||it.t));
+  return `<li class="it${read.has(u)?" rd":""}" data-id="${id}" data-u="${esc(u)}" data-k="${esc(akey(it))}"><div class="in">
+  <button class="hd" aria-expanded="false">${it.rel===2?`<span class="rel">中心</span>`:it.rel===1?`<span class="rel r1">周辺</span>`:""}${it.kind?`<span class="kind">${esc(it.kind)}</span>`:""}${it.orig?`<span class="tt" lang="en">${esc(it.orig)}</span><span class="ja">${esc(it.t)}</span>`:`<span class="tt">${esc(it.t)}</span>`}<span class="meta"><span>${esc(it.src||"")}</span><span>${esc(when(it.at))}</span></span></button>
+  <div class="sm">${body(it)}${u?`<a class="go" href="${esc(u)}" target="_blank" rel="noopener">${modeOf(tab)==="lab"?"論文を開く":"記事を読む"}</a>`:""}${u&&modeOf(tab)==="lab"?`${libOn?`<button type="button" class="sv${isSaved(u)?" on":""}" data-act="save" aria-pressed="${isSaved(u)}">${isSaved(u)?"★ 保存済み":"☆ 保存"}</button>`:""}<button type="button" class="snd" data-act="copy">URL</button>`:""}${tab==="saved"?"":`<button type="button" class="ar" data-act="arch">アーカイブ</button>`}</div></div></li>`;
+}
+function foot(hidden,ar){return `<div class="foot">${hidden?`<span>ミュートで${hidden}件を非表示</span>`:""}${ar?`<span>アーカイブ済み${ar}件</span>`:""}<button type="button" data-act="mute">ミュート設定</button></div>`}
+
+function renderTabs(){
+  const md=modeOf(cur);
+  $("modes").innerHTML=MODES.map(([id,n])=>`<button type="button" data-m="${id}" aria-pressed="${id===md}">${n}</button>`).join("");
+  $("tabs").innerHTML=MODES.find(m=>m[0]===md)[2].map(([id,n])=>`<button class="tab" role="tab" data-t="${id}" aria-selected="${id===cur}">${n}</button>`).join("");
+  const a=$("tabs").querySelector('[aria-selected="true"]');if(a)a.scrollIntoView({block:"nearest",inline:"center"});
+}
+function render(){
+  renderTabs();
+  {const t=new Date();$("today").textContent=`${t.getMonth()+1}月${t.getDate()}日（${WD[t.getDay()]}）`}
+  const f=$("feed");
+  $("libbar").classList.toggle("on",cur==="saved"&&libOn);
+  if(!loaded){if(state!=="wait")$("upd").textContent="";f.innerHTML=state==="slow"?`<div class="note">ニュースを読み込めませんでした。右上の更新ボタンを押してください。</div>`:f.innerHTML;return}
+  if(cur==="top"){
+    const {v,hidden,archived}=items("top");let h="",arc=archived;
+    if(v.length){const L=v[0],u=okUrl(L.url);
+      h+=`<article class="lead" data-k="${esc(akey(L))}"><div class="in"><p class="kick">いちばんのニュース</p><h2>${esc(L.t)}</h2>${body(L)}<div class="meta"><span>${esc(L.src||"")}</span><span>${esc(when(L.at))}</span></div>${u?`<a class="go" href="${esc(u)}" target="_blank" rel="noopener" data-u="${esc(u)}">記事を読む</a>`:""}<button type="button" class="ar" data-act="arch">アーカイブ</button></div></article>`;
+      const g=group(v.slice(1),"top");
+      if(g.length)h+=list(g[0][1],"top");
+      var older=g.slice(1);
+    } else h+=`<div class="note">主要ニュースはまだ届いていません。</div>`;
+    let hid=hidden;
+    for(const [id,n] of MODES[0][2].slice(1)){const r=items(id);hid+=r.hidden;arc+=r.archived;if(!r.v.length)continue;
+      h+=`<div class="sec"><h3>${n}</h3><button class="more" data-t="${id}">もっと見る ›</button></div>`+list(r.v.slice(0,id==="column"?2:3),id)}
+    if(older&&older.length){h+=`<div class="sec"><h3>これまでの主要ニュース</h3></div>`+older.map(([d,arr])=>dayHead(d)+list(arr,"top")).join("")}
+    f.innerHTML=h+foot(hid,arc);
+  } else {
+    let {v,hidden,archived}=items(cur);
+    let bar="";
+    if(cur==="pick")bar=`<div class="fbar">各誌から「中心」の論文を集めて、掲載日の新しい順に並べています</div>`;
+    else if(cur==="saved"){
+      f.innerHTML=!libOn?`<div class="note">保存リストを読み込んでいます…</div>`:v.length?group(v,"saved").map(([d,arr])=>dayHead(d).replace("</b>","に保存</b>")+list(arr,"saved")).join("")+foot(hidden,archived):`<div class="note">保存した論文はまだありません。論文を開いて「☆ 保存」を押すか、上の欄にURLを貼ってください。</div>`;
+      const ts=IDS.map(id=>data[id]&&data[id].updatedAt).filter(Boolean).sort();$("upd").textContent=ts.length?when(ts[ts.length-1])+"に更新":"";return}
+    else if(modeOf(cur)==="lab"){const n=v.filter(it=>it.rel>=1).length;bar=`<div class="fbar"><button type="button" data-act="focus" aria-pressed="${focus}">関心に近い論文だけ</button><span>${n}件が該当</span></div>`;if(focus)v=v.filter(it=>it.rel>=1)}
+    f.innerHTML=bar+(v.length?group(v,cur).map(([d,arr])=>dayHead(d)+list(arr,cur)).join(""):`<div class="note">${cur==="pick"?"「中心」の印が付いた論文はまだありません。":focus&&modeOf(cur)==="lab"?"関心に近い論文はまだありません。":archived?"この欄の記事はすべてアーカイブしました。":NAME[cur]+"の記事はまだありません。"}</div>`)+foot(hidden,archived);
+  }
+  const ts=IDS.map(id=>data[id]&&data[id].updatedAt).filter(Boolean).sort();
+  $("upd").textContent=ts.length?when(ts[ts.length-1])+"に更新":"";
+}
+function step(n){const ts=tabsOf(cur),i=ts.indexOf(cur)+n;if(i>=0&&i<ts.length)go(ts[i])}
+function go(t){if(!IDS.includes(t)||t===cur)return;cur=t;ls.set("jn.last."+modeOf(t),t);try{history.replaceState(null,"","#"+t)}catch(e){location.hash=t}render();window.scrollTo({top:0})}
+function markRead(u){if(!u||read.has(u))return;read.add(u);readList.push(u);if(readList.length>600)readList=readList.slice(-500);read=new Set(readList);ls.set("jn.read",readList)}
+
+$("tabs").addEventListener("click",e=>{const b=e.target.closest("[data-t]");if(b)go(b.dataset.t)});
+$("modes").addEventListener("click",e=>{const b=e.target.closest("[data-m]");if(!b||b.dataset.m===modeOf(cur))return;const m=MODES.find(x=>x[0]===b.dataset.m);go(m[2][0][0])});
+$("feed").addEventListener("click",e=>{
+  const m=e.target.closest(".more");if(m){go(m.dataset.t);return}
+  if(e.target.closest('[data-act="mute"]')){openSheet();return}
+  if(e.target.closest('[data-act="focus"]')){push({a:"focus",prev:focus,tab:cur});focus=!focus;ls.set("jn.focus",focus);render();return}
+  const svb=e.target.closest('[data-act="save"]');if(svb){const li=svb.closest(".it");const u=li&&li.dataset.u;if(!u)return;
+    if(isSaved(u)){unsave(u).then(()=>{toast("保存を外しました");render()})}
+    else{const it=findItem(u,cur);if(it)saveItem(it,cur).then(ok=>{if(ok){svb.classList.add("on");svb.textContent="★ 保存済み";svb.setAttribute("aria-pressed","true");toast("保存しました")}})}
+    return}
+  const sb=e.target.closest('[data-act="copy"]');if(sb){const li=sb.closest(".it");const u=li&&li.dataset.u;if(u)copyText(u).then(ok=>toast(ok?"URLをコピーしました":"コピーできませんでした"));return}
+  const ab=e.target.closest('[data-act="arch"]');if(ab){const el=ab.closest("[data-k]");if(el)archive(el,0);return}
+  const a=e.target.closest("a.go");if(a){markRead(a.dataset.u||a.closest(".it")?.dataset.u);const li=a.closest(".it");if(li)li.classList.add("rd");return}
+  const hd=e.target.closest(".hd");if(!hd)return;
+  const li=hd.closest(".it");if(li.closest(".col"))return;
+  const on=!li.classList.contains("op");
+  $("feed").querySelectorAll(".it.op").forEach(x=>{x.classList.remove("op");x.querySelector(".hd").setAttribute("aria-expanded","false")});
+  if(on){li.classList.add("op");hd.setAttribute("aria-expanded","true")}
+});
+let sx=0,sy=0,sw=null,dir=0;
+let toastT=0;
+function toast(msg){$("toastm").textContent=msg;$("toast").classList.add("on");clearTimeout(toastT);toastT=setTimeout(()=>$("toast").classList.remove("on"),5000)}
+function archive(el,from){
+  const k=el.dataset.k;if(!k)return;
+  if(cur==="saved"){const inn=el.querySelector(":scope>.in");inn.classList.add("back");inn.style.transform="translateX(-110%)";unsave(el.dataset.u).then(()=>{toast("保存を外しました");setTimeout(render,180)});return}
+  const inn=el.querySelector(":scope>.in");
+  setArch([k],true);push({a:"arch",k,tab:cur});
+  inn.classList.add("back");inn.style.transform=`translateX(-110%)`;
+  setTimeout(()=>{el.style.height=el.offsetHeight+"px";el.classList.add("gone");requestAnimationFrame(()=>{el.style.height="0px"});setTimeout(render,240)},from?120:200);
+  toast("アーカイブしました");
+}
+function copyText(t){
+  try{if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(t).then(()=>true,()=>legacyCopy(t))}catch(e){}
+  return Promise.resolve(legacyCopy(t));
+}
+function legacyCopy(t){try{const a=document.createElement("textarea");a.value=t;a.setAttribute("readonly","");a.style.cssText="position:fixed;top:0;left:0;opacity:0";document.body.appendChild(a);a.select();a.setSelectionRange(0,t.length);const ok=document.execCommand("copy");a.remove();return ok}catch(e){return false}}
+function findItem(u,tab){const n=normUrl(u);const arr=tab==="pick"?picks():tab==="saved"?libItems():(data[tab]&&data[tab].items)||[];return arr.find(it=>it&&normUrl(okUrl(it.url))===n)}
+function undoOne(){
+  const x=undoS.pop();ls.set("jn.undo",undoS);undoBtn();if(!x)return;
+  let msg="";
+  if(x.a==="arch"){setArch([x.k],false);msg="アーカイブを取り消しました";if(x.tab&&x.tab!==cur&&IDS.includes(x.tab)){go(x.tab)}}
+  else if(x.a==="unarchAll"){setArch(x.ks||[],true);msg=`${(x.ks||[]).length}件をアーカイブに戻しました`}
+  else if(x.a==="mute"){mutes=mutes.filter(w=>w!==x.w);ls.set("jn.mutes",mutes);msg=`ミュート「${x.w}」を取り消しました`}
+  else if(x.a==="unmute"){if(!mutes.includes(x.w))mutes.splice(Math.min(x.i??mutes.length,mutes.length),0,x.w);ls.set("jn.mutes",mutes);msg=`ミュート「${x.w}」を元に戻しました`}
+  else if(x.a==="save"){const old=lib[x.id];delete lib[x.id];if(libDb)libDb.doc("library/"+x.id).delete().catch(()=>{if(old)lib[x.id]=old;render()});msg="保存を取り消しました"}
+  else if(x.a==="unsave"){if(x.doc){lib[x.id]=x.doc;if(libDb)libDb.doc("library/"+x.id).set(x.doc).catch(()=>{delete lib[x.id];render()})}msg="保存リストに戻しました"}
+  else if(x.a==="focus"){focus=!!x.prev;ls.set("jn.focus",focus);if(x.tab&&x.tab!==cur&&IDS.includes(x.tab))go(x.tab);msg="絞り込みの切り替えを取り消しました"}
+  if($("veil").classList.contains("on")){chips();archInfo()}
+  render();if(msg)toast(msg);
+}
+$("undo1").addEventListener("click",undoOne);
+$("feed").addEventListener("touchstart",e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY;dir=0;const el=e.target.closest("[data-k]");sw=el&&el.querySelector(":scope>.in")?el:null},{passive:true});
+$("feed").addEventListener("touchmove",e=>{
+  const dx=e.touches[0].clientX-sx,dy=e.touches[0].clientY-sy;
+  if(!dir&&(Math.abs(dx)>8||Math.abs(dy)>8))dir=Math.abs(dx)>Math.abs(dy)*1.3?1:2;
+  if(sw&&dir===1){const inn=sw.querySelector(":scope>.in");inn.classList.remove("back");inn.style.transform=`translateX(${Math.min(0,dx)}px)`}
+},{passive:true});
+$("feed").addEventListener("touchend",e=>{
+  const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;
+  if(sw){const inn=sw.querySelector(":scope>.in");
+    if(dir===1&&dx<-Math.min(110,sw.offsetWidth*.3))archive(sw,1);
+    else{inn.classList.add("back");inn.style.transform=""}
+    sw=null;return}
+  if(Math.abs(dx)>70&&Math.abs(dx)>2*Math.abs(dy))step(dx<0?1:-1)
+},{passive:true});
+$("feed").addEventListener("touchcancel",()=>{if(sw){const inn=sw.querySelector(":scope>.in");inn.classList.add("back");inn.style.transform="";sw=null}},{passive:true});
+document.addEventListener("keydown",e=>{if($("veil").classList.contains("on")){if(e.key==="Escape")closeSheet();return}if(e.target.closest("input"))return;if(e.key==="ArrowRight"||e.key==="ArrowLeft")step(e.key==="ArrowRight"?1:-1)});
+window.addEventListener("hashchange",()=>{const t=location.hash.slice(1);if(IDS.includes(t))go(t)});
+
+function chips(){$("chips").innerHTML=mutes.length?mutes.map((w,i)=>`<span class="chip">${esc(w)}<button type="button" data-i="${i}" aria-label="${esc(w)}を外す">×</button></span>`).join(""):`<span style="color:var(--sub);font-size:14px">まだ登録していません</span>`}
+function archInfo(){$("archn").textContent=`アーカイブ済み ${arch.size}件`;$("unarch").disabled=!arch.size}
+function openSheet(){chips();archInfo();tokInfo();$("veil").classList.add("on");setTimeout(()=>$("mw").focus(),50)}
+function closeSheet(){$("veil").classList.remove("on");render()}
+$("gear").addEventListener("click",openSheet);
+$("closeb").addEventListener("click",closeSheet);
+$("libf").addEventListener("submit",async e=>{e.preventDefault();
+  let v=$("liburl").value.trim();if(!v)return;
+  if(/^10\.\d{4,9}\/\S+$/.test(v))v="https://doi.org/"+v;
+  else if(/^(arxiv:)?\d{4}\.\d{4,5}(v\d+)?$/i.test(v))v="https://arxiv.org/abs/"+v.replace(/^arxiv:/i,"");
+  else if(/^doi:\s*10\./i.test(v))v="https://doi.org/"+v.replace(/^doi:\s*/i,"");
+  if(!/^https:\/\/\S+$/.test(v)){$("libmsg").textContent="https:// で始まるURL、DOI（10.…）、arXiv番号のどれかを入れてください";return}
+  if(!libDb){$("libmsg").textContent="保存リストに接続できていません。少し待ってからもう一度どうぞ";return}
+  const u=normUrl(v),id=libId(u);
+  if(lib[id]){$("libmsg").textContent="この論文はもう保存されています";$("liburl").value="";return}
+  const d={url:u,t:u,pending:true,savedAt:new Date().toISOString(),from:"URLで追加"};lib[id]=d;render();
+  try{await libDb.doc("library/"+id).set(d);push({a:"save",id});$("liburl").value="";$("libmsg").textContent="追加しました。題名や要約は毎日16時台の自動更新で入ります。"}
+  catch(err){delete lib[id];render();$("libmsg").textContent=/no token/.test(err.message)?"追加するには、右上の設定で GitHub の鍵を入れてください":"追加できませんでした"}
+});
+$("unarch").addEventListener("click",()=>{const ks=[...arch];if(!ks.length)return;push({a:"unarchAll",ks});setArch(ks,false);archInfo()});
+$("veil").addEventListener("click",e=>{if(e.target.id==="veil")closeSheet()});
+$("addf").addEventListener("submit",e=>{e.preventDefault();const w=$("mw").value.trim();if(w&&!mutes.includes(w)){mutes.push(w);ls.set("jn.mutes",mutes);push({a:"mute",w})}$("mw").value="";chips()});
+$("chips").addEventListener("click",e=>{const b=e.target.closest("[data-i]");if(!b)return;const i=+b.dataset.i;push({a:"unmute",w:mutes[i],i});mutes.splice(i,1);ls.set("jn.mutes",mutes);chips()});
+
+render();undoBtn();
+setInterval(()=>{if(!$("veil").classList.contains("on")&&!$("feed").querySelector(".op"))render()},120000);
+setInterval(()=>{if(document.visibilityState==="visible"&&Date.now()-lastLoad>15*60000)loadData()},60000);
+
+const REPO="yutomoritake/news",API="https://api.github.com/repos/"+REPO+"/contents/";
+const DATA_TABS=IDS.filter(id=>id!=="pick"&&id!=="saved");
+let tok=ls.get("jn.ghtoken","");if(typeof tok!=="string")tok="";
+let lastLoad=0,loading=false;
+async function loadData(){
+  if(loading)return;loading=true;$("reload").classList.add("spin");
+  const t=Date.now();
+  const res=await Promise.all(DATA_TABS.map(id=>fetch("data/"+id+".json?t="+t,{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null)));
+  const next={};let any=false;
+  DATA_TABS.forEach((id,i)=>{const v=res[i];if(v&&Array.isArray(v.items)){next[id]=v;any=true}});
+  if(any){data=next;loaded=true;ls.set("jn.cache",data)}
+  else if(!loaded){state="slow"}
+  lastLoad=Date.now();loading=false;$("reload").classList.remove("spin");
+  await loadLib();
+  if(!$("feed").querySelector(".op"))render();
+}
+/* 保存リスト：data/library.json を GitHub の API で読み書きする */
+const b64e=str=>{const b=new TextEncoder().encode(str);let s="";for(let i=0;i<b.length;i+=0x8000)s+=String.fromCharCode.apply(null,b.subarray(i,i+0x8000));return btoa(s)};
+const b64d=b=>new TextDecoder().decode(Uint8Array.from(atob(b.replace(/\s/g,"")),c=>c.charCodeAt(0)));
+const ghHead=()=>Object.assign({"Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28"},tok?{"Authorization":"Bearer "+tok}:{});
+let libSha=null;
+async function readLib(){
+  if(tok){const r=await fetch(API+"data/library.json?t="+Date.now(),{headers:ghHead(),cache:"no-store"});
+    if(r.status===404){libSha=null;return {items:{}}}
+    if(!r.ok)throw new Error("read "+r.status);
+    const j=await r.json();libSha=j.sha;return JSON.parse(b64d(j.content))}
+  const r=await fetch("data/library.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)return {items:{}};return await r.json();
+}
+async function loadLib(){
+  try{const L=await readLib();lib=(L&&L.items&&typeof L.items==="object")?L.items:{};libOn=true;ls.set("jn.lib",lib)}
+  catch(e){if(!libOn){const c=ls.get("jn.lib",null);if(c&&typeof c==="object"){lib=c;libOn=true}}}
+}
+let libQ=Promise.resolve();
+function libOp(fn){
+  const run=async()=>{
+    if(!tok){toast("保存には、設定で GitHub の鍵を入れてください");throw new Error("no token")}
+    for(let n=0;n<3;n++){
+      const L=await readLib();const items=(L&&L.items)||{};fn(items);
+      const body={message:"library: update",content:b64e(JSON.stringify({updatedAt:new Date().toISOString(),items},null,1)+"\n")};
+      if(libSha)body.sha=libSha;
+      const r=await fetch(API+"data/library.json",{method:"PUT",headers:Object.assign({"Content-Type":"application/json"},ghHead()),body:JSON.stringify(body)});
+      if(r.ok){const j=await r.json();libSha=j.content&&j.content.sha;lib=items;ls.set("jn.lib",lib);return}
+      if(r.status===409||r.status===422)continue;
+      if(r.status===401||r.status===403){toast("GitHub の鍵が使えません。設定を確認してください");throw new Error("auth")}
+      throw new Error("write "+r.status);
+    }
+    throw new Error("conflict");
+  };
+  const p=libQ.then(run,run);libQ=p.catch(()=>{});return p;
+}
+libDb={doc:path=>{const id=path.split("/").pop();return{
+  set:d=>libOp(items=>{items[id]=d}),
+  delete:()=>libOp(items=>{delete items[id]})}}};
+{const c=ls.get("jn.lib",null);if(c&&typeof c==="object"){lib=c;libOn=true}}
+$("reload").addEventListener("click",()=>loadData());
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"&&Date.now()-lastLoad>5*60000)loadData()});
+setTimeout(()=>{if(!loaded&&state==="wait"){state="slow";render()}},10000);
+loadData();
+/* 設定：鍵 */
+function tokInfo(){$("tok").value=tok?"••••••••（保存済み）":"";$("tokmsg").textContent=tok?"保存リストに書き込めます":"未設定（保存リストは読むだけ）"}
+$("tok").addEventListener("focus",()=>{if(tok&&$("tok").value.startsWith("••"))$("tok").value=""});
+$("toksave").addEventListener("click",async()=>{
+  const v=$("tok").value.trim();if(!v||v.startsWith("••")){tokInfo();return}
+  $("tokmsg").textContent="確認しています…";
+  try{const r=await fetch("https://api.github.com/repos/"+REPO,{headers:{"Accept":"application/vnd.github+json","Authorization":"Bearer "+v}});
+    const j=r.ok?await r.json():null;
+    if(!r.ok){$("tokmsg").textContent="この鍵ではリポジトリを読めませんでした（"+r.status+"）";return}
+    if(!(j.permissions&&j.permissions.push)){$("tokmsg").textContent="読めましたが、書き込みの権限がありません。Contents を Read and write にしてください";return}
+    tok=v;ls.set("jn.ghtoken",tok);tokInfo();$("tokmsg").textContent="使えます。保存リストに書き込めるようになりました";loadLib().then(render);
+  }catch(e){$("tokmsg").textContent="確認できませんでした。通信を確かめてください"}
+});
+$("tokdel").addEventListener("click",()=>{tok="";ls.set("jn.ghtoken","");tokInfo()});
+}
+</script>
+</body>
+</html>
