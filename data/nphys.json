@@ -1,5 +1,111 @@
 {
+ "tab": "nphys",
+ "updatedAt": "2026-12-12T18:31:23+09:00",
+ "latest": "2026-12-09",
  "items": [
+  {
+   "d": "2026-12-03",
+   "issue": "12月 オンライン掲載",
+   "kind": "量子光学・超伝導回路",
+   "orig": "Superstrong dynamics and directional emission of a giant atom in a structured bath",
+   "s": "トランズモン量子ビットを構造化した環境に結合させて巨大原子をつくり、空間反転対称性を破って超強結合領域と方向性のある光子放射を実現した。",
+   "src": "Article",
+   "t": "構造化された環境中の「巨大原子」の超強結合と方向性放射",
+   "url": "https://www.nature.com/nphys/research-articles",
+   "k": [
+    "Transmon",
+    "Circuit quantum electrodynamics",
+    "Spontaneous emission"
+   ],
+   "rel": 1
+  },
+  {
+   "kind": "量子光学",
+   "t": "透過電子顕微鏡で電子と光子のエンタングルメントを実証（別グループ）",
+   "orig": "Experimental demonstration of electron–photon entanglement",
+   "s": "透過電子顕微鏡内で電子と光子のエンタングルメントを観測し、エンタングルメント・ウィットネスで確かめた。同日に掲載された別グループの観測と並ぶ報告。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-09",
+   "url": "https://www.nature.com/articles/s41567-026-03506-x",
+   "k": [
+    "Quantum entanglement",
+    "Transmission electron microscopy",
+    "Entanglement witness"
+   ]
+  },
+  {
+   "kind": "物性・励起子",
+   "t": "二層MoS2で層間励起子の2p状態を観測",
+   "orig": "Hybridization-brightened interlayer 2p exciton state in bilayer MoS2",
+   "s": "二層MoS2で層間励起子の2p励起状態を観測した。原題によると、層間の混成によってこの状態が光学的に明るくなる。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-08",
+   "url": "https://www.nature.com/articles/s41567-026-03536-5",
+   "k": [
+    "Exciton",
+    "Molybdenum disulfide"
+   ]
+  },
+  {
+   "kind": "物性",
+   "t": "厚い菱面体グラフェンの両面に平坦バンドの表面状態",
+   "orig": "Dual flat-band surface states in thick rhombohedral graphene",
+   "s": "厚い菱面体グラフェン薄片の表と裏の両面にある低エネルギーの表面状態を直接観測した。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-08",
+   "url": "https://www.nature.com/articles/s41567-026-03457-3",
+   "k": [
+    "Graphene",
+    "Surface states"
+   ]
+  },
+  {
+   "kind": "天体物理",
+   "t": "極端に離心率の大きい二重中性子星系のミリ秒パルサー",
+   "orig": "A millisecond pulsar in an extremely eccentric double neutron star system",
+   "s": "パルサーPSR J0653+0443が非常に離心率の大きい軌道をもつ二重中性子星系にあることを示した。連星の進化を考えるうえで重要になりうる。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-04",
+   "url": "https://www.nature.com/articles/s41567-026-03535-6",
+   "k": [
+    "Millisecond pulsar",
+    "Binary pulsar",
+    "Orbital eccentricity"
+   ]
+  },
+  {
+   "kind": "物性",
+   "t": "カゴメ金属CsV3Sb5のループ電流秩序を局所分光でとらえる",
+   "orig": "Local spectroscopy of loop current order in a kagome metal",
+   "s": "原子スケールの磁気プローブでカゴメ金属CsV3Sb5を局所的に分光し、ループ電流秩序と矛盾しない兆候を得た。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-04",
+   "url": "https://www.nature.com/articles/s41567-026-03498-8",
+   "k": [
+    "Kagome metal",
+    "Scanning tunneling spectroscopy"
+   ]
+  },
+  {
+   "kind": "冷却原子",
+   "t": "乱れのない原子混合気体で異常拡散と局在",
+   "orig": "Anomalous diffusion and localization in a disorder-free atomic mixture",
+   "s": "重いフェルミ気体と軽いフェルミ気体の極低温混合系で、温度に応じて通常の拡散から亜拡散へ移り変わる様子を観測した。外から乱れを加えていない系での局在的な振る舞い。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-02",
+   "url": "https://www.nature.com/articles/s41567-026-03539-2",
+   "k": [
+    "Anomalous diffusion",
+    "Fermi gas",
+    "Ultracold atom"
+   ]
+  },
   {
    "d": "2026-12-09",
    "issue": "12月 オンライン掲載",
@@ -8,7 +114,12 @@
    "s": "電子顕微鏡を使い、自由電子とそれが生む光子のあいだの量子もつれを示した。電子と光子のもつれはこれまで観測されていなかった。",
    "src": "Article",
    "t": "自由電子と光子の量子もつれを初めて観測",
-   "url": "https://www.nature.com/nphys/research-articles"
+   "url": "https://www.nature.com/nphys/research-articles",
+   "k": [
+    "Quantum entanglement",
+    "Transmission electron microscopy",
+    "Photon"
+   ]
   },
   {
    "d": "2026-12-07",
@@ -18,7 +129,12 @@
    "s": "MavalvalaらMITのグループによる、力学振動子を量子領域に近づける条件付きスクイージングの実験。",
    "src": "Article",
    "t": "量子領域に迫る力学振動子の条件付きスクイージング",
-   "url": "https://www.nature.com/articles/s41567-026-03537-4"
+   "url": "https://www.nature.com/articles/s41567-026-03537-4",
+   "k": [
+    "Squeezed coherent state",
+    "Optomechanics",
+    "Zero-point energy"
+   ]
   },
   {
    "d": "2026-12-08",
@@ -28,7 +144,11 @@
    "s": "厚い菱面体グラフェンの上下の表面状態が磁性と超伝導を抱え、両面が同時に超伝導になりうるという実験を解説。",
    "src": "News & Views",
    "t": "菱面体グラフェンの表面状態で磁性と超伝導（解説）",
-   "url": "https://www.nature.com/nphys/reviews-and-analysis"
+   "url": "https://www.nature.com/nphys/reviews-and-analysis",
+   "k": [
+    "Graphene",
+    "Surface states"
+   ]
   },
   {
    "d": "2026-12-04",
@@ -38,17 +158,71 @@
    "s": "軌道がぎりぎり束縛された中性子星の連星で、近星点通過のたびに出る重力波が将来観測できるかもしれない。極めて離心率の大きいミリ秒パルサーの論文の解説。",
    "src": "News & Views",
    "t": "ぎりぎり束縛された中性子星連星、一般相対論の検証に有望（解説）",
-   "url": "https://www.nature.com/nphys/reviews-and-analysis"
+   "url": "https://www.nature.com/nphys/reviews-and-analysis",
+   "k": [
+    "Binary pulsar",
+    "Neutron star",
+    "Gravitational wave"
+   ]
   },
   {
-   "d": "2026-12-03",
-   "issue": "12月 オンライン掲載",
-   "kind": "量子光学・超伝導回路",
-   "orig": "Superstrong dynamics and directional emission of a giant atom in a structured bath",
-   "s": "トランズモン量子ビットを構造化した環境に結合させて巨大原子をつくり、空間反転対称性を破って超強結合領域と方向性のある光子放射を実現した。",
+   "rel": 1,
+   "kind": "BIC・冷却原子",
+   "t": "極低温原子衝突で量子干渉による連続体中の束縛状態",
+   "orig": "Bound states in the continuum through quantum interference in ultracold atomic collisions",
+   "s": "2つのフェッシュバッハ共鳴を干渉させると、弾性散乱からも非弾性散乱からも切り離された束縛状態ができることを極低温原子衝突で示した。光学のBICと同じ干渉機構の原子版。",
    "src": "Article",
-   "t": "構造化された環境中の「巨大原子」の超強結合と方向性放射",
-   "url": "https://www.nature.com/nphys/research-articles"
+   "issue": "11月 オンライン掲載",
+   "d": "2026-11-09",
+   "url": "https://www.nature.com/articles/s41567-026-03519-6",
+   "k": [
+    "Bound state in the continuum",
+    "Feshbach resonance",
+    "Ultracold atom"
+   ]
+  },
+  {
+   "kind": "生物物理",
+   "t": "付着の差と毛管不安定性で細菌コロニーが裏返って広がる",
+   "orig": "Differential active adhesion and a capillary instability drive global eversion and dissemination of bacterial colonies",
+   "s": "淋菌のコロニーで化学勾配が形の不安定性を引き起こし、コロニーが裏返って細胞を周囲へ散らすことを示した。",
+   "src": "Article",
+   "issue": "11月 オンライン掲載",
+   "d": "2026-11-27",
+   "url": "https://www.nature.com/articles/s41567-026-03530-x",
+   "k": [
+    "Neisseria gonorrhoeae",
+    "Biofilm",
+    "Plateau–Rayleigh instability"
+   ]
+  },
+  {
+   "kind": "生物物理・アクティブマター",
+   "t": "能動流によるDNAの再編がミリメートル規模の機械振動を生む",
+   "orig": "Active-flow-driven DNA remodelling generates millimetre-scale mechanical oscillations",
+   "s": "能動的な流れがDNA高分子を絡ませ、乱れた乱流状態から周期的な運動へ移る転移を引き起こすことを示した。",
+   "src": "Article",
+   "issue": "11月 オンライン掲載",
+   "d": "2026-11-09",
+   "url": "https://www.nature.com/articles/s41567-026-03505-y",
+   "k": [
+    "Active matter",
+    "DNA"
+   ]
+  },
+  {
+   "kind": "非線形光学",
+   "t": "ほぼゼロの光学温度への平衡化で光のコヒーレンスが高まる",
+   "orig": "Coherence enhancement through equilibration to near-zero optical temperatures",
+   "s": "保存的な非線形性が位相空間を作り変え、インコヒーレントな光がコヒーレントな平衡状態へ向かうことを示した。",
+   "src": "Article",
+   "issue": "11月 オンライン掲載",
+   "d": "2026-11-06",
+   "url": "https://www.nature.com/articles/s41567-026-03520-z",
+   "k": [
+    "Coherence (physics)",
+    "Nonlinear optics"
+   ]
   },
   {
    "d": "2026-11-25",
@@ -58,7 +232,11 @@
    "s": "固体ネオン上の電子は高品質な単一量子ビットとして知られていたが、今回2量子ビットゲートを示した。",
    "src": "Article",
    "t": "固体ネオン上の電子量子ビットで相互作用を使ったコヒーレント操作",
-   "url": "https://www.nature.com/articles/s41567-026-03529-4"
+   "url": "https://www.nature.com/articles/s41567-026-03529-4",
+   "k": [
+    "Qubit",
+    "Neon"
+   ]
   },
   {
    "d": "2026-11-25",
@@ -68,7 +246,11 @@
    "s": "これまで弱く相互作用する系でしか見られなかった超固体を、強相関の励起子格子で複数の相として見つけた。",
    "src": "Article",
    "t": "格子中の双極子励起子がつくる超固体結晶",
-   "url": "https://www.nature.com/articles/s41567-026-03522-x"
+   "url": "https://www.nature.com/articles/s41567-026-03522-x",
+   "k": [
+    "Supersolid",
+    "Exciton"
+   ]
   },
   {
    "d": "2026-11-24",
@@ -78,7 +260,11 @@
    "s": "単一の平坦バンドに注目してきた従来研究に対し、菱面体六層グラフェンで多くの相関現象を見つけた。",
    "src": "Article",
    "t": "半金属的な菱面体グラフェンの豊かな量子相図",
-   "url": "https://www.nature.com/articles/s41567-026-03456-4"
+   "url": "https://www.nature.com/articles/s41567-026-03456-4",
+   "k": [
+    "Graphene",
+    "Superconductivity"
+   ]
   },
   {
    "d": "2026-11-16",
@@ -88,7 +274,11 @@
    "s": "自律的な誤り訂正で、ボソン論理量子ビットのコヒーレンスを同じ系の最良の物理量子ビットより長くした。",
    "src": "Article",
    "t": "駆動と散逸だけでコヒーレンス時間を損益分岐点超えに",
-   "url": "https://www.nature.com/articles/s41567-026-03528-5"
+   "url": "https://www.nature.com/articles/s41567-026-03528-5",
+   "k": [
+    "Quantum error correction",
+    "Dissipation"
+   ]
   },
   {
    "d": "2026-11-16",
@@ -98,7 +288,11 @@
    "s": "測定を使わない誤り訂正でボソン論理量子ビットの寿命を最良の物理量子ビットより伸ばし、センシングへの利点も示した。上の論文と同日掲載。",
    "src": "Article",
    "t": "自律的誤り訂正で量子ビット寿命を損益分岐超え、量子センシングも向上",
-   "url": "https://www.nature.com/articles/s41567-026-03493-z"
+   "url": "https://www.nature.com/articles/s41567-026-03493-z",
+   "k": [
+    "Quantum error correction",
+    "Quantum sensor"
+   ]
   },
   {
    "d": "2026-11-12",
@@ -108,10 +302,11 @@
    "s": "未知の量子チャネルを指定の精度で学習するのに必要な使用回数の最適値を求めた。",
    "src": "Article",
    "t": "ダイヤモンド距離での量子チャネルの最適な学習",
-   "url": "https://www.nature.com/articles/s41567-026-03499-7"
+   "url": "https://www.nature.com/articles/s41567-026-03499-7",
+   "k": [
+    "Quantum channel",
+    "Diamond norm"
+   ]
   }
- ],
- "latest": "2026-12-09",
- "tab": "nphys",
- "updatedAt": "2026-12-11T19:40:00+09:00"
+ ]
 }

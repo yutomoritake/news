@@ -1,5 +1,24 @@
 {
+ "tab": "physrev",
+ "updatedAt": "2026-12-12T18:31:23+09:00",
+ "latest": "2026-12-09",
  "items": [
+  {
+   "rel": 1,
+   "kind": "弾性波メタマテリアル",
+   "t": "多重共鳴する点状散乱体で曲げ波を完全吸収",
+   "orig": "Bidirectional and unidirectional perfect absorption of flexural waves in transmission problems using pointlike multiresonant scatterers",
+   "s": "単極子と双極子の共鳴を併せもつ点状散乱体で、透過系の曲げ波を両方向・一方向とも0.99以上吸収できることを示した。",
+   "src": "Phys. Rev. Applied 26, 064023",
+   "issue": "12月 掲載",
+   "d": "2026-12-09",
+   "url": "https://doi.org/10.1103/mrcw-gc1q",
+   "k": [
+    "Coherent perfect absorber",
+    "Flexural wave",
+    "Metamaterial"
+   ]
+  },
   {
    "d": "2026-11-09",
    "issue": "11月 掲載",
@@ -9,7 +28,44 @@
    "s": "離散格子模型で使われてきた一般化ブリルアン領域（GBZ）の考えをフォトニック結晶に拡張。スキンモードの豊かな局在と、開放端に平行な波数でGBZが複雑に変化する様子を示した（Boston大、Paiellaら）。",
    "src": "Phys. Rev. B 114, 285411",
    "t": "非エルミートフォトニック結晶の非Blochバンド理論",
-   "url": "https://journals.aps.org/prb/abstract/10.1103/n351-7sdr"
+   "url": "https://journals.aps.org/prb/abstract/10.1103/n351-7sdr",
+   "k": [
+    "Non-Hermitian quantum mechanics",
+    "Photonic crystal",
+    "Bloch's theorem"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "非周期メタサーフェス",
+   "t": "再構成可能な超指向・超吸収の非周期メタサーフェス",
+   "orig": "Reconfigurable superdirective and superabsorptive aperiodic metasurfaces: A numerical investigation",
+   "s": "負荷をつけたサブ波長散乱体の非周期配列で、再構成可能なビームスプリッタ、メタレンズ、吸収体が実現できることを数値的に示した。",
+   "src": "Phys. Rev. Applied 26, 054078",
+   "issue": "11月 掲載",
+   "d": "2026-11-30",
+   "url": "https://doi.org/10.1103/hc7y-2r1l",
+   "k": [
+    "Metasurface",
+    "Superdirectivity",
+    "Aperiodic tiling"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "トポロジカル音響",
+   "t": "クラッド不要の音響結晶で多方向に同時に流れるヒンジ状態",
+   "orig": "Simultaneous multidirectional topological hinge transport in a cladding-free sonic crystal",
+   "s": "単一ドメインの3次元二層音響結晶で、x・y・zの3方向に同時に伝わるヒンジ状態を実現し、硬い境界が仮想的なドメイン壁として働くことを示した。",
+   "src": "Phys. Rev. Applied 26, 054059",
+   "issue": "11月 掲載",
+   "d": "2026-11-19",
+   "url": "https://doi.org/10.1103/cj61-hrvq",
+   "k": [
+    "Topological insulator",
+    "Phononic crystal",
+    "Acoustic metamaterial"
+   ]
   },
   {
    "d": "2026-10-02",
@@ -20,10 +76,12 @@
    "s": "メタサーフェスのキラル光学応答を2つの変調で能動的に制御する提案と実験。",
    "src": "Phys. Rev. Applied 26, 044007",
    "t": "ヘテロ構造メタサーフェスで光のキラリティを3状態に切り替える二重変調",
-   "url": "https://journals.aps.org/prapplied/subjects/metamaterials"
+   "url": "https://journals.aps.org/prapplied/subjects/metamaterials",
+   "k": [
+    "Metasurface",
+    "Circular dichroism",
+    "Chirality (electromagnetism)"
+   ]
   }
- ],
- "latest": "2026-11-09",
- "tab": "physrev",
- "updatedAt": "2026-12-11T22:30:00+09:00"
+ ]
 }

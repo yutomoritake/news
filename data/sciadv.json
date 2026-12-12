@@ -1,5 +1,24 @@
 {
+ "tab": "sciadv",
+ "updatedAt": "2026-12-12T18:31:23+09:00",
+ "latest": "Vol. 12 No. 50",
  "items": [
+  {
+   "rel": 2,
+   "kind": "トポロジカルフォトニクス・ナノレーザー",
+   "t": "並進変形したフォトニック結晶で極小モード体積のトポロジカル電荷ナノレーザー",
+   "orig": "Translationally deformed topological charge nanolaser with an ultrasmall mode volume",
+   "s": "2次元フォトニック結晶を並進変形させた界面で、人工チャーン数の不整合により閉じ込めモードが生じることを理論で示し、そのモードで約0.74 µWの低しきい値レーザー発振を実現した。偏光の巻き付きで表されるトポロジカル電荷を、近接場と遠方場の偏光分解像で確かめた。",
+   "src": "Research Article",
+   "issue": "Vol. 12 No. 50（12月9日号）",
+   "d": "2026-12-11",
+   "url": "https://www.science.org/doi/10.1126/sciadv.aei5761",
+   "k": [
+    "Topological photonics",
+    "Photonic crystal",
+    "Nanolaser"
+   ]
+  },
   {
    "d": "2026-12-09",
    "issue": "Vol. 12 No. 50（12月9日号）",
@@ -9,7 +28,92 @@
    "s": "モアレヘテロ構造の励起子を連続体中の束縛状態（BIC）の光モードと組み合わせて強結合を実現。単層より大きい密度依存シフトを観測し、低電力のポラリトン回路への道を示した。",
    "src": "Research Article",
    "t": "BICを使ってモアレ励起子の光との結合と非線形性を増強",
-   "url": "https://www.science.org/doi/10.1126/sciadv.aeh1594"
+   "url": "https://www.science.org/doi/10.1126/sciadv.aeh1594",
+   "k": [
+    "Bound state in the continuum",
+    "Moiré pattern",
+    "Exciton-polariton"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "光共振器・非線形光学",
+   "t": "1つのニオブ酸リチウム共振器内に書き換え可能な光分子",
+   "orig": "Reconfigurable single-ring photonic molecule on lithium niobate",
+   "s": "薄膜ニオブ酸リチウムのレーストラック共振器1つの中で、明るい横モードと暗い横モードの干渉で光屈折格子を書き込み、両モードを結合した光分子をつくった。700 GHz帯域でGHz級のモード分裂が数時間保たれ、消去・再書き込みもでき、107 GHz付近のミリ波変換に用いた。",
+   "src": "Research Article",
+   "issue": "Vol. 12 No. 50（12月9日号）",
+   "d": "2026-12-11",
+   "url": "https://www.science.org/doi/10.1126/sciadv.aei7986",
+   "k": [
+    "Optical ring resonator",
+    "Lithium niobate",
+    "Photorefractive effect"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "ポラリトン",
+   "t": "2次元スズ系ペロブスカイトで室温・連続励起のポラリトンレーザー",
+   "orig": "Room-temperature continuous-wave polariton lasing in two-dimensional tin-halide perovskites",
+   "s": "2次元スズハライド・ペロブスカイト単結晶の強結合微小共振器で、格子フォノンがポラリトンの緩和を助けることを利用し、室温の連続波励起でポラリトンレーザー発振を実現した。",
+   "src": "Research Article",
+   "issue": "Vol. 12 No. 49（12月4日号）",
+   "d": "2026-12-04",
+   "url": "https://www.science.org/doi/10.1126/sciadv.aeg1494",
+   "k": [
+    "Polariton laser",
+    "Perovskite (structure)",
+    "Strong coupling"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "高Qナノフォトニクス",
+   "t": "高Qナノアンテナとバイオプリンターで抗体を高速スクリーニング",
+   "orig": "High-throughput antibody screening with high-quality factor nanophotonics and bioprinting",
+   "s": "Q値5000超・波長程度のモード体積をもつ画素化ナノアンテナを1 cm²あたり100万個以上並べ、音響バイオプリンターで個別に抗原を付けて、数百の共振器を同時に分光イメージングし抗体の結合を測った。",
+   "src": "Research Article",
+   "issue": "Vol. 12 No. 49（12月4日号）",
+   "d": "2026-12-02",
+   "url": "https://www.science.org/doi/10.1126/sciadv.ady1529",
+   "k": [
+    "Q factor",
+    "Biosensor",
+    "Antibody"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "フォトニック結晶（生物）",
+   "t": "チョウの鱗粉に単一ジャイロイド光子構造ができる過程",
+   "orig": "Formation of biophotonic single gyroid nanostructures in the Parides sesostris butterfly",
+   "s": "成長中のチョウのさなぎで鱗粉の反射スペクトルを生体ハイパースペクトル顕微鏡で追い、電子顕微鏡像と照合して、単一ジャイロイド型ナノ構造ができる段階と膜で囲まれた前駆体を明らかにした。",
+   "src": "Research Article",
+   "issue": "Vol. 12 No. 49（12月4日号）",
+   "d": "2026-12-02",
+   "url": "https://www.science.org/doi/10.1126/sciadv.aej8717",
+   "k": [
+    "Gyroid",
+    "Structural coloration",
+    "Photonic crystal"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "近接場イメージング",
+   "t": "光近接場を光電子に変えて撮る超解像顕微鏡",
+   "orig": "Super-resolution optical near-field electron microscopy for biology and materials science",
+   "s": "光の近接場強度分布を光電子放出に変換し、低エネルギー電子顕微鏡で撮る手法（ONEM）を開発。31 nmの分解能と1秒未満の時間分解能で、金属ナノ構造のプラズモンモードや液中の細菌を電子線を当てずに観察した。",
+   "src": "Research Article",
+   "issue": "Vol. 12 No. 49（12月4日号）",
+   "d": "2026-12-02",
+   "url": "https://www.science.org/doi/10.1126/sciadv.aee1951",
+   "k": [
+    "Near-field optics",
+    "Low-energy electron microscopy",
+    "Surface plasmon"
+   ]
   },
   {
    "d": "2026-12-04",
@@ -19,10 +123,11 @@
    "s": "スピン1のパイロクロア磁性体で、ネマティックなクーロン相や内在的なスピングラスを論じ、NaCaNi2F7での実現を示す。",
    "src": "Research Article",
    "t": "スピン1パイロクロア磁性体のスピン液体：ネマティッククーロン相とNaCaNi2F7",
-   "url": "https://www.science.org/doi/10.1126/sciadv.aec1947"
+   "url": "https://www.science.org/doi/10.1126/sciadv.aec1947",
+   "k": [
+    "Quantum spin liquid",
+    "Pyrochlore"
+   ]
   }
- ],
- "latest": "Vol. 12 No. 50",
- "tab": "sciadv",
- "updatedAt": "2026-12-11T20:00:00+09:00"
+ ]
 }

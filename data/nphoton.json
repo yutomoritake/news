@@ -1,4 +1,7 @@
 {
+ "tab": "nphoton",
+ "updatedAt": "2026-12-12T18:31:23+09:00",
+ "latest": "2026-12-10",
  "items": [
   {
    "d": "2026-12-10",
@@ -8,7 +11,11 @@
    "s": "単一光子を飛ぶ量子ビットに使う位相コヒーレント方式で、ネットワークとして中継器なしの容量限界を上回る長距離通信を示した。",
    "src": "Article",
    "t": "中継器なし容量限界を超える長距離コヒーレント量子通信ネットワーク",
-   "url": "https://www.nature.com/articles/s41566-026-02060-5"
+   "url": "https://www.nature.com/articles/s41566-026-02060-5",
+   "k": [
+    "Quantum key distribution",
+    "Quantum network"
+   ]
   },
   {
    "d": "2026-12-07",
@@ -18,7 +25,12 @@
    "s": "VO2の電子バンド構造を動的に変えて2.8μmで最大93.2%の変調深さを得た。電池駆動の持ち運べる試作機も作った。",
    "src": "Article",
    "t": "VO2の動的可飽和吸収体で低励起・高パルス出力の中赤外Qスイッチファイバーレーザー",
-   "url": "https://www.nature.com/articles/s41566-026-02052-5"
+   "url": "https://www.nature.com/articles/s41566-026-02052-5",
+   "k": [
+    "Saturable absorption",
+    "Q-switching",
+    "Vanadium(IV) oxide"
+   ]
   },
   {
    "d": "2026-12-07",
@@ -28,7 +40,11 @@
    "s": "層間に残るCa2+を電場で動かし、2.45 eVと1.95 eVの2つの発光状態を可逆に長時間切り替えた。",
    "src": "Article",
    "t": "層状プロトン化GaNで、陽イオン移動による可逆・不揮発の発光切り替え",
-   "url": "https://www.nature.com/nphoton/"
+   "url": "https://www.nature.com/nphoton/",
+   "k": [
+    "Gallium nitride",
+    "Photoluminescence"
+   ]
   },
   {
    "d": "2026-12-02",
@@ -38,7 +54,11 @@
    "s": "小さくするほど効率が上がる逆サイズ効果を示す赤色マイクロLEDを作り、0.39インチのマイクロディスプレイも試作した。",
    "src": "Article",
    "t": "ウエハースケールの超高効率InGaN赤色マイクロLED",
-   "url": "https://www.nature.com/nphoton/articles"
+   "url": "https://www.nature.com/nphoton/articles",
+   "k": [
+    "MicroLED",
+    "Indium gallium nitride"
+   ]
   },
   {
    "d": "2026-12-08",
@@ -48,7 +68,112 @@
    "s": "強いレーザーパルスが高次高調波を出しつつ電子相関を電場振動より短い時間で溶かし、その痕跡が高調波に残ることを解説。",
    "src": "News & Views",
    "t": "モット絶縁体の「ねじれるバンド」（解説）",
-   "url": "https://www.nature.com/nphoton/articles"
+   "url": "https://www.nature.com/nphoton/articles",
+   "k": [
+    "Mott insulator",
+    "High harmonic generation"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "ポラリトン・バレー",
+   "t": "ひずみをかけた単層WS2で励起子ポラリトンの超高速バレーホール輸送",
+   "orig": "Ultrafast valley Hall dynamics of exciton–polaritons under strain",
+   "s": "単層WS2にひずみを加えて対称性を破ると、励起子ポラリトンがバレーごとに分かれて流れ、そのバレー分布を光で調整できることを示した。",
+   "src": "Article",
+   "issue": "11月 オンライン掲載",
+   "d": "2026-11-30",
+   "url": "https://www.nature.com/articles/s41566-026-02051-6",
+   "k": [
+    "Exciton-polariton",
+    "Valleytronics",
+    "Tungsten disulfide"
+   ]
+  },
+  {
+   "kind": "センシング",
+   "t": "通信用モデムを偏光LiDARに転用（解説）",
+   "orig": "Polarimetric LiDAR from a telecom modem",
+   "s": "通信用のコヒーレントモデムをLiDARとして使い、距離と速度に加えて光の偏光から物体の材質も推定する研究の解説。",
+   "src": "News & Views",
+   "issue": "11月 オンライン掲載",
+   "d": "2026-11-30",
+   "url": "https://www.nature.com/articles/s41566-026-02062-3",
+   "k": [
+    "Lidar",
+    "Polarimetry"
+   ]
+  },
+  {
+   "kind": "光集積",
+   "t": "シリコンチップ上の光処理が化学センシングを助ける（解説）",
+   "orig": "Integrated optical processing aids sensing",
+   "s": "化学センシングとプログラム可能な光処理を1つのシリコンチップに載せ、液体混合物を分類して後段の電子処理を減らす研究の解説。",
+   "src": "News & Views",
+   "issue": "11月 オンライン掲載",
+   "d": "2026-11-30",
+   "url": "https://www.nature.com/articles/s41566-026-02049-0",
+   "k": [
+    "Silicon photonics",
+    "Optical computing"
+   ]
+  },
+  {
+   "kind": "マイクロ波フォトニクス",
+   "t": "ゼプト秒の雑音レベルに達した静かな発振器（解説）",
+   "orig": "Quiet oscillator reaches zeptosecond noise floor",
+   "s": "数THzの基準をカー効果で周波数分周し、タイミング雑音の非常に小さい300 GHz搬送波を得た研究の解説。",
+   "src": "News & Views",
+   "issue": "11月 オンライン掲載",
+   "d": "2026-11-30",
+   "url": "https://www.nature.com/articles/s41566-026-02056-1",
+   "k": [
+    "Kerr effect",
+    "Phase noise",
+    "Frequency comb"
+   ]
+  },
+  {
+   "kind": "超高速電子",
+   "t": "液体が電子の向きを変える（解説）",
+   "orig": "A liquid tips the balance",
+   "s": "レーザーを当てた液体シートを横切る電子が横に曲げられる誘電的な効果を、回折の副作用からタイミング計測の道具に変えた研究の解説。",
+   "src": "News & Views",
+   "issue": "11月 オンライン掲載",
+   "d": "2026-11-30",
+   "url": "https://www.nature.com/articles/s41566-026-02070-3",
+   "k": [
+    "Ultrafast electron diffraction",
+    "Streak camera"
+   ]
+  },
+  {
+   "kind": "量子計測",
+   "t": "エンタングルした光子で光の位相をデジタル化（解説）",
+   "orig": "Entangled photons digitize optical phase",
+   "s": "プログラム可能な光チップでエンタングルした光子を使い、光の位相を3ビットのデジタル値に変換し、同じ光子数の従来干渉計を上回った研究の解説。",
+   "src": "News & Views",
+   "issue": "11月 オンライン掲載",
+   "d": "2026-11-30",
+   "url": "https://www.nature.com/articles/s41566-026-02061-4",
+   "k": [
+    "Quantum metrology",
+    "Quantum entanglement"
+   ]
+  },
+  {
+   "kind": "イメージング",
+   "t": "超解像顕微鏡が計算モデルの「先生」になる（解説）",
+   "orig": "When a super-resolution microscope becomes a teacher",
+   "s": "超解像顕微鏡の画像で計算モデルを学習させ、細胞に優しい回折限界の測定から鮮明な生細胞像を再構成する研究の解説。",
+   "src": "News & Views",
+   "issue": "11月 オンライン掲載",
+   "d": "2026-11-30",
+   "url": "https://www.nature.com/articles/s41566-026-02066-z",
+   "k": [
+    "Super-resolution microscopy",
+    "Deep learning"
+   ]
   },
   {
    "d": "2026-11-25",
@@ -58,7 +183,11 @@
    "s": "12月号の目玉の一つ。液体中を走る高エネルギー電子をレーザーストリーキングで捉えた。",
    "src": "Article",
    "t": "液体中のメガ電子ボルト電子をレーザーでストリーク計測",
-   "url": "https://www.nature.com/articles/s41566-026-02044-5"
+   "url": "https://www.nature.com/articles/s41566-026-02044-5",
+   "k": [
+    "Streak camera",
+    "Ultrafast electron diffraction"
+   ]
   },
   {
    "d": "2026-11-20",
@@ -68,7 +197,11 @@
    "s": "12月号の目玉の一つ。位相推定を量子的なAD変換として行う手法。",
    "src": "Article",
    "t": "位相推定のための量子アナログ・デジタル変換器",
-   "url": "https://www.nature.com/articles/s41566-026-02050-7"
+   "url": "https://www.nature.com/articles/s41566-026-02050-7",
+   "k": [
+    "Analog-to-digital converter",
+    "Quantum metrology"
+   ]
   },
   {
    "d": "2026-11-13",
@@ -78,7 +211,11 @@
    "s": "モット絶縁状態が光で溶ける途中に出る高次高調波を測った研究。上の解説記事の元論文。",
    "src": "Article",
    "t": "モット絶縁状態の超高速融解中の高次高調波発生",
-   "url": "https://www.nature.com/articles/s41566-026-02031-w"
+   "url": "https://www.nature.com/articles/s41566-026-02031-w",
+   "k": [
+    "High harmonic generation",
+    "Mott insulator"
+   ]
   },
   {
    "d": "2026-11-06",
@@ -88,7 +225,11 @@
    "s": "薄膜ニオブ酸リチウムで、光だけで動くメモリスタを実現した。",
    "src": "Article",
    "t": "全光型の薄膜ニオブ酸リチウム・メモリスタ",
-   "url": "https://www.nature.com/articles/s41566-026-02048-1"
+   "url": "https://www.nature.com/articles/s41566-026-02048-1",
+   "k": [
+    "Lithium niobate",
+    "Memristor"
+   ]
   },
   {
    "d": "2026-11-04",
@@ -98,10 +239,11 @@
    "s": "高電流でも効率が落ちにくく明るい、純青色の量子ドットLEDを報告。",
    "src": "Article",
    "t": "効率低下が小さく高輝度な純青色量子ドットLED",
-   "url": "https://www.nature.com/articles/s41566-026-02041-8"
+   "url": "https://www.nature.com/articles/s41566-026-02041-8",
+   "k": [
+    "Quantum dot",
+    "Light-emitting diode"
+   ]
   }
- ],
- "latest": "2026-12-10",
- "tab": "nphoton",
- "updatedAt": "2026-12-11T19:30:00+09:00"
+ ]
 }

@@ -1,5 +1,40 @@
 {
+ "tab": "nanolett",
+ "updatedAt": "2026-12-12T18:31:23+09:00",
+ "latest": "2026-12-11",
  "items": [
+  {
+   "rel": 2,
+   "kind": "非局所メタサーフェス・BIC",
+   "t": "ブリルアン帯折り返しで複数の準BICを独立制御し光論理演算",
+   "orig": "Multimode Optical Logic and Information Encoding Enabled by Brillouin-Zone Folding in Encoded Nonlocal Metasurfaces",
+   "s": "四量体格子のメタサーフェスでブリルアン帯折り返しにより複数の折り返しモードをつくり、1つの自由度による摂動で対称性と放射減衰率を個別に調整して、各共鳴を独立に励起・変調した。共鳴の数やモード選択を論理条件にしてNOT・OR・XORなどのゲートを実現した。",
+   "src": "Letter",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-11",
+   "url": "https://pubs.acs.org/doi/10.1021/acs.nanolett.6c05037",
+   "k": [
+    "Metasurface",
+    "Bound state in the continuum",
+    "Brillouin zone"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "BIC・ポラリトン",
+   "t": "ペロブスカイトBIC励起子ポラリトン凝縮の温度で変わる緩和経路",
+   "orig": "Temperature-Dependent Relaxation Pathways in Perovskite BIC Exciton-Polariton Condensation",
+   "s": "BICに支えられたペロブスカイト励起子ポラリトンの凝縮を4–300 Kで定常・超高速分光により調べ、226 K以上はフォノン散乱、105–226 Kはフォノンボトルネック、105 K以下は励起子リザーバーからの移行が支配する3つの領域を見いだした。",
+   "src": "Letter",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-09",
+   "url": "https://pubs.acs.org/doi/10.1021/acs.nanolett.6c04095",
+   "k": [
+    "Bound state in the continuum",
+    "Exciton-polariton",
+    "Bose–Einstein condensation of polaritons"
+   ]
+  },
   {
    "d": "2026-12-08",
    "issue": "12月 オンライン掲載",
@@ -9,7 +44,76 @@
    "s": "集団共鳴で狭帯域に光を操る非局所メタサーフェスで、幾何位相変調と固有偏光による偏光選択的な結合を組み合わせ、2つの情報チャネルを載せる。",
    "src": "Letter",
    "t": "非局所メタサーフェスで固有偏光と幾何位相を使った狭帯域2チャネル符号化",
-   "url": "https://pubs.acs.org/nalefd/article-abstract/doi/10.1021/acs.nanolett.6c04855/5482660/Narrowband-Dual-Channel-Encoding-via?redirectedFrom=fulltext"
+   "url": "https://pubs.acs.org/nalefd/article-abstract/doi/10.1021/acs.nanolett.6c04855/5482660/Narrowband-Dual-Channel-Encoding-via?redirectedFrom=fulltext",
+   "k": [
+    "Metasurface",
+    "Geometric phase",
+    "Polarization (waves)"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタレンズ・色中心",
+   "t": "SiC一体型の2波長・偏光選択メタレンズで色中心の光を集める",
+   "orig": "Monolithically Integrated Dual Wavelength, Polarization Selective Metalenses in Silicon Carbide",
+   "s": "SiCウェハーに860 nmと1240 nm（シリコン空孔とNV中心の発光）で同時に働くメタレンズを作り込み、光ファイバーへの直接集光と偏光操作を可能にして、両欠陥の光検出磁気共鳴を同時に示した。",
+   "src": "Letter",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-10",
+   "url": "https://pubs.acs.org/doi/10.1021/acs.nanolett.6c03936",
+   "k": [
+    "Metalens",
+    "Silicon carbide",
+    "Optically detected magnetic resonance"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "メタサーフェスでダイヤモンド・ラマンレーザーの波面を自在に制御",
+   "orig": "Arbitrary Wavefront Engineering of Diamond Raman Lasers Using Metasurfaces",
+   "s": "ダイヤモンド・ラマンレーザーにメタサーフェスを組み合わせ、階調表示、多チャネルの渦ビーム、強度比可変の2焦点、多面ホログラムなど任意の波面制御を実現した。",
+   "src": "Letter",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-09",
+   "url": "https://pubs.acs.org/doi/10.1021/acs.nanolett.6c04693",
+   "k": [
+    "Raman laser",
+    "Metasurface",
+    "Diamond"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "ポラリトン",
+   "t": "薄い多層WS2導波路の励起子ポラリトンで書き換え可能な光論理ゲート",
+   "orig": "Reconfigurable Exciton-Polariton Logic Gates in Ultrathin Multilayer WS2 Waveguides",
+   "s": "外部共振器なしに励起子ポラリトンを導波する薄い多層WS2導波路で、モード間の線形干渉によりAND・OR・NOTと連結したNANDゲートを示し、局所光励起で実効屈折率を変えて動作を切り替えた。",
+   "src": "Letter",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-08",
+   "url": "https://pubs.acs.org/doi/10.1021/acs.nanolett.6c04498",
+   "k": [
+    "Exciton-polariton",
+    "Tungsten disulfide",
+    "Logic gate"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "キラルプラズモニクス",
+   "t": "キラルな表面プラズモンで鏡像異性体の識別を強める",
+   "orig": "Enhanced Enantiomer Discrimination with Chiral Surface Plasmons",
+   "s": "分子の電気・磁気双極子を含む量子電磁力学的な扱いで、2次元キラルシートの表面プラズモンがキラル鏡共振器より約1桁高い鏡像異性体の識別因子を示すこと、キラルな反射板でさらに数倍高まることを理論的に示した。",
+   "src": "Letter",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-07",
+   "url": "https://pubs.acs.org/doi/10.1021/acs.nanolett.6c04134",
+   "k": [
+    "Surface plasmon",
+    "Enantiomer",
+    "Chirality (chemistry)"
+   ]
   },
   {
    "d": "2026-12-07",
@@ -20,10 +124,12 @@
    "s": "空間的に規則正しく並んだ蛍光の励起パターンをつくるプラズモニックメタサーフェスで、S/N・光毒性・装置の複雑さの板挟みを緩める生細胞イメージングを目指す。",
    "src": "Letter",
    "t": "プラズモニックメタサーフェスを使った、物理に導かれる自己教師ありの細胞イメージング",
-   "url": "https://pubs.acs.org/nalefd/article-abstract/doi/10.1021/acs.nanolett.6c03149/5482425/Scalable-Plasmonic-Metasurface-Enabled-Physics?redirectedFrom=fulltext"
+   "url": "https://pubs.acs.org/nalefd/article-abstract/doi/10.1021/acs.nanolett.6c03149/5482425/Scalable-Plasmonic-Metasurface-Enabled-Physics?redirectedFrom=fulltext",
+   "k": [
+    "Plasmonics",
+    "Metasurface",
+    "Self-supervised learning"
+   ]
   }
- ],
- "latest": "2026-12-08",
- "tab": "nanolett",
- "updatedAt": "2026-12-11T20:00:00+09:00"
+ ]
 }

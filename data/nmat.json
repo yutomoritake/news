@@ -1,4 +1,7 @@
 {
+ "tab": "nmat",
+ "updatedAt": "2026-12-12T18:31:23+09:00",
+ "latest": "2026-12-09",
  "items": [
   {
    "d": "2026-12-04",
@@ -8,7 +11,13 @@
    "s": "hBN中の電子スピンと近くの核スピンの強い結合を使い、室温でのもつれ、長寿命の量子メモリ、交流磁場センシングの向上を示した。",
    "src": "Article",
    "t": "六方晶窒化ホウ素で室温の量子もつれ",
-   "url": "https://www.nature.com/articles/s41563-026-02805-1"
+   "url": "https://www.nature.com/articles/s41563-026-02805-1",
+   "k": [
+    "Hexagonal boron nitride",
+    "Quantum entanglement",
+    "Hyperfine structure"
+   ],
+   "rel": 1
   },
   {
    "d": "2026-12-04",
@@ -18,7 +27,114 @@
    "s": "hBN中の電子スピンと近くの炭素13核のもつれを扱った上の論文の解説。",
    "src": "News & Views",
    "t": "2次元物質での量子もつれ（解説）",
-   "url": "https://www.nature.com/articles/s41563-026-02807-z"
+   "url": "https://www.nature.com/articles/s41563-026-02807-z",
+   "k": [
+    "Hexagonal boron nitride",
+    "Quantum entanglement"
+   ],
+   "rel": 1
+  },
+  {
+   "kind": "電池材料",
+   "t": "予想外のリチウムイオンのクラスター（解説）",
+   "orig": "Unexpected lithium-ion clusters",
+   "s": "（要旨は未取得）原題からは、リチウムイオンがクラスターをつくるという予想外の発見を紹介する解説記事とわかる。",
+   "src": "News & Views",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-09",
+   "url": "https://www.nature.com/articles/s41563-026-02835-9",
+   "k": [
+    "Lithium-ion battery",
+    "Electrolyte"
+   ]
+  },
+  {
+   "kind": "生体材料",
+   "t": "超荷電したペプチド集合体の高密度イオン雲が神経の発達と伝達を促す",
+   "orig": "Dense ion clouds in supramolecular biomaterials boost neuronal development and neurotransmission",
+   "s": "負に帯電したペプチド両親媒性分子の集合体に小さな有機カチオンを埋め込み、表面に安定な高密度イオン雲をまとわせた。その上で培養した神経は枝分かれが速く、海馬スライスでは活動電位の頻度が上がった。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-09",
+   "url": "https://www.nature.com/articles/s41563-026-02812-2",
+   "k": [
+    "Peptide amphiphile",
+    "Supramolecular chemistry",
+    "Action potential"
+   ]
+  },
+  {
+   "kind": "電気化学触媒",
+   "t": "磁場で水電解が速くなる見かけの効果は磁気抵抗で説明できる",
+   "orig": "Magnetoresistance governs apparent magnetic-field enhancements in water electrolysis catalysed by model thin-film magnetic oxides",
+   "s": "エピタキシャル多層膜をモデル系に、磁場による酸素発生反応の電流増加が磁気抵抗効果と定量的に対応することを示した。磁区の役割は磁気光学カー顕微鏡で調べた。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-08",
+   "url": "https://www.nature.com/articles/s41563-026-02806-0",
+   "k": [
+    "Oxygen evolution reaction",
+    "Magnetoresistance",
+    "Magneto-optic Kerr effect"
+   ]
+  },
+  {
+   "kind": "電気化学触媒",
+   "t": "電極触媒における磁気抵抗の役割（解説）",
+   "orig": "Understanding the role of magnetoresistance in electrocatalysis",
+   "s": "（要旨は未取得）磁場による水電解の促進が磁気抵抗で説明できるとした同号の論文に関する解説。",
+   "src": "News & Views",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-08",
+   "url": "https://www.nature.com/articles/s41563-026-02820-2",
+   "k": [
+    "Magnetoresistance",
+    "Electrocatalyst"
+   ]
+  },
+  {
+   "kind": "2D材料・デバイス",
+   "t": "スライド強誘電体を障壁にした共鳴トンネル接合",
+   "orig": "A sliding ferroelectric resonant tunnel junction",
+   "s": "原子層のスライド強誘電体を障壁、格子をそろえた二層グラフェンを電極にして運動量保存の共鳴トンネルを起こし、分極反転で共鳴電流を切り替えた。1 V未満の読み書き電圧と室温動作を示した。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-07",
+   "url": "https://www.nature.com/articles/s41563-026-02826-w",
+   "k": [
+    "Ferroelectricity",
+    "Resonant-tunneling diode",
+    "Bilayer graphene"
+   ]
+  },
+  {
+   "kind": "電池材料",
+   "t": "Cuイオン注入でLi2CO3とLi2SO4を可逆な正極材料に",
+   "orig": "Cu-ion implantation enables reversible anionic redox of Li2CO3 and Li2SO4 as lithium battery cathodes",
+   "s": "安価なリチウム塩Li2CO3とLi2SO4を硫化銅などと機械化学的に複合化してCu+を取り込ませ、炭酸・硫酸イオンの酸化還元を可逆にし、約3.6 VでLi+を出し入れできるようにした。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-07",
+   "url": "https://www.nature.com/articles/s41563-026-02818-w",
+   "k": [
+    "Lithium-ion battery",
+    "Cathode",
+    "Lithium carbonate"
+   ]
+  },
+  {
+   "kind": "電子顕微鏡",
+   "t": "1回の走査で原子の3次元位置を測る電子タイコグラフィー干渉法",
+   "orig": "Single-scan three-dimensional atomic imaging via electron ptychographic interferometry",
+   "s": "試料を傾けるトモグラフィーを使わず、1回の走査で原子位置を3次元的に決める電子タイコグラフィー干渉法を提案した。2次元材料のような柔らかい系にも向く。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-01",
+   "url": "https://www.nature.com/articles/s41563-026-02817-x",
+   "k": [
+    "Ptychography",
+    "Transmission electron microscopy"
+   ]
   },
   {
    "d": "2026-12-04",
@@ -28,7 +144,12 @@
    "s": "近赤外光で生分解性の電子デバイスを体内で印刷し、手術なしでリアルタイム計測を実現した。",
    "src": "Article",
    "t": "近赤外光の光重合で体内に有機生体電子デバイスを印刷",
-   "url": "https://www.nature.com/articles/s41563-026-02809-x"
+   "url": "https://www.nature.com/articles/s41563-026-02809-x",
+   "k": [
+    "Bioelectronics",
+    "Photopolymer",
+    "Photon upconversion"
+   ]
   },
   {
    "d": "2026-12-04",
@@ -38,7 +159,11 @@
    "s": "ひずみや化学的な合図に応じて網目を組み替え、強くなる適応型高分子ネットワークの解説。",
    "src": "News & Views",
    "t": "変形や化学刺激に応じて組み変わり強くなる高分子（解説）",
-   "url": "https://www.nature.com/articles/s41563-026-02836-8"
+   "url": "https://www.nature.com/articles/s41563-026-02836-8",
+   "k": [
+    "Polymer",
+    "Self-healing material"
+   ]
   },
   {
    "d": "2026-12-03",
@@ -48,10 +173,11 @@
    "s": "カプセルに入れた微生物群を融合させ、区画分けされた生きた材料をつくる。パターン形成や植物による浄化に使える。",
    "src": "Article",
    "t": "微生物の集団をつなげて生きた材料をプログラム組み立て",
-   "url": "https://www.nature.com/articles/s41563-026-02810-4"
+   "url": "https://www.nature.com/articles/s41563-026-02810-4",
+   "k": [
+    "Synthetic biology",
+    "Biofilm"
+   ]
   }
- ],
- "latest": "2026-12-04",
- "tab": "nmat",
- "updatedAt": "2026-12-11T20:00:00+09:00"
+ ]
 }

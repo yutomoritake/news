@@ -1,0 +1,487 @@
+{
+ "tab": "optica",
+ "updatedAt": "2026-12-12T18:31:23+09:00",
+ "latest": "Vol. 14 No. 1",
+ "items": [
+  {
+   "rel": 1,
+   "kind": "構造化光",
+   "t": "液晶テクスチャーから時空間光渦とストークス・スキルミオン",
+   "orig": "Agile spatiospectral and spatiotemporal optical vortices and Stokes skyrmionic patterns from liquid-crystal textures",
+   "s": "（要旨は未取得）原題によると、液晶のテクスチャーを使って、空間–スペクトルおよび時空間の光渦と、偏光（ストークス）のスキルミオン模様を柔軟に生成している。",
+   "src": "Research Article",
+   "issue": "Vol. 14 No. 1（2027年1月号）",
+   "d": "2027-01-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-14-1-18",
+   "k": [
+    "Optical vortex",
+    "Skyrmion",
+    "Liquid crystal"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "近接場・電子顕微鏡",
+   "t": "光誘起近接場電子顕微鏡によるトモグラフィーに向けて",
+   "orig": "Toward photon-induced near-field electron tomography",
+   "s": "（要旨は未取得）原題によると、光で誘起した近接場と電子の相互作用を用いて、近接場を3次元的に再構成するトモグラフィーへの手法を提案している。",
+   "src": "Research Article",
+   "issue": "Vol. 14 No. 1（2027年1月号）",
+   "d": "2027-01-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-14-1-55",
+   "k": [
+    "Photon-induced near-field electron microscopy",
+    "Near-field optics",
+    "Tomography"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタレンズ",
+   "t": "メタレンズだけで組んだ小型ライトシート顕微鏡",
+   "orig": "All-metalens miniature light-sheet microscopy for volumetric fluorescence imaging",
+   "s": "（要旨は未取得）原題によると、メタレンズのみで構成した小型のライトシート顕微鏡で、体積的な蛍光イメージングを行っている。",
+   "src": "Research Article",
+   "issue": "Vol. 14 No. 1（2027年1月号）",
+   "d": "2027-01-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-14-1-65",
+   "k": [
+    "Metalens",
+    "Light sheet fluorescence microscopy"
+   ]
+  },
+  {
+   "kind": "光ファイバー",
+   "t": "多次元の擾乱下で多モードファイバーの光伝送を安定化",
+   "orig": "Stabilized light transmission in multimode fibers under multidimensional perturbations",
+   "s": "（要旨は未取得）原題によると、曲げなど複数種類の擾乱がある状況で、多モードファイバーを通る光の伝送を安定に保つ方法を示している。",
+   "src": "Research Article",
+   "issue": "Vol. 14 No. 1（2027年1月号）",
+   "d": "2027-01-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-14-1-9",
+   "k": [
+    "Multi-mode optical fiber",
+    "Adaptive optics"
+   ]
+  },
+  {
+   "kind": "光ファイバー通信",
+   "t": "光ファイバーリンクの実時間雑音除去の限界を見直す",
+   "orig": "Redefining the limits of real-time noise cancellation in optical fiber links",
+   "s": "（要旨は未取得）原題によると、光ファイバーリンクで生じる位相雑音などを実時間で打ち消す技術の限界を引き上げている。",
+   "src": "Research Article",
+   "issue": "Vol. 14 No. 1（2027年1月号）",
+   "d": "2027-01-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-14-1-42",
+   "k": [
+    "Fiber-optic communication",
+    "Phase noise"
+   ]
+  },
+  {
+   "kind": "画像処理",
+   "t": "暗黙的ニューラル表現によるスペックル雑音除去",
+   "orig": "Implicit neural speckle denoising",
+   "s": "（要旨は未取得）原題によると、暗黙的ニューラル表現を用いてスペックル雑音を除去する手法を提案している。",
+   "src": "Research Article",
+   "issue": "Vol. 14 No. 1（2027年1月号）",
+   "d": "2027-01-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-14-1-75",
+   "k": [
+    "Speckle (interference)",
+    "Neural field"
+   ]
+  },
+  {
+   "kind": "超高速分光",
+   "t": "超高速2D白色光走査共焦点顕微鏡で拡散中の励起子移動を撮る",
+   "orig": "Imaging excitons transfer while they diffuse using an ultrafast 2D-white light scanning confocal microscope",
+   "s": "（要旨は未取得）原題によると、白色光を用いる超高速の走査型共焦点顕微鏡で、拡散しながらエネルギー移動する励起子を画像化している。",
+   "src": "Research Article",
+   "issue": "Vol. 14 No. 1（2027年1月号）",
+   "d": "2027-01-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-14-1-1",
+   "k": [
+    "Exciton",
+    "Confocal microscopy",
+    "Ultrafast laser spectroscopy"
+   ]
+  },
+  {
+   "kind": "テラヘルツ通信",
+   "t": "直接変調テラヘルツレーザーで14 Gb/sの自由空間通信",
+   "orig": "14 Gb/s 32-QAM OFDM free-space communication using a directly modulated terahertz laser",
+   "s": "（要旨は未取得）原題によると、直接変調したテラヘルツレーザーを使い、32値QAMのOFDM方式で毎秒14ギガビットの自由空間通信を行っている。",
+   "src": "Research Article",
+   "issue": "Vol. 14 No. 1（2027年1月号）",
+   "d": "2027-01-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-14-1-33",
+   "k": [
+    "Quantum cascade laser",
+    "Terahertz radiation",
+    "Orthogonal frequency-division multiplexing"
+   ]
+  },
+  {
+   "kind": "単一光子検出",
+   "t": "10 Gcpsを目指す超伝導ナノワイヤ単一光子検出器アレイ",
+   "orig": "Superconducting nanowire single-photon detector array toward 10 Gcps",
+   "s": "（要旨は未取得）原題によると、毎秒100億カウントの計数率を目指した超伝導ナノワイヤ単一光子検出器のアレイを開発している。",
+   "src": "Research Article",
+   "issue": "Vol. 14 No. 1（2027年1月号）",
+   "d": "2027-01-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-14-1-25",
+   "k": [
+    "Superconducting nanowire single-photon detector"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "BIC・光集積",
+   "t": "人工異方性で集積光導波路に連続体中の束縛状態をつくる",
+   "orig": "Artificial anisotropy-induced bound states in the continuum for integrated photonic waveguides",
+   "s": "（要旨は未取得）原題によると、サブ波長構造などで導入した人工的な異方性を利用し、集積フォトニック導波路で連続体中の束縛状態（BIC）を実現している。",
+   "src": "Research Article",
+   "issue": "Vol. 13 No. 12（2026年12月号）",
+   "d": "2026-12-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-13-12-2549",
+   "k": [
+    "Bound state in the continuum",
+    "Waveguide (optics)",
+    "Anisotropy"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "高い空間分解能と位相勾配分解能をもつ複素場メタ顕微鏡",
+   "orig": "Complex-field meta-microscopy with high spatial and phase-gradient resolution",
+   "s": "（要旨は未取得）原題によると、メタサーフェスを用いた顕微鏡で、光の複素振幅を高い空間分解能と位相勾配分解能で測っている。",
+   "src": "Research Article",
+   "issue": "Vol. 13 No. 12（2026年12月号）",
+   "d": "2026-12-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-13-12-2459",
+   "k": [
+    "Metasurface",
+    "Quantitative phase contrast microscopy"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "プラズモニクス",
+   "t": "局在限界に近い半波長プラズモニックナノレーザー",
+   "orig": "Half-wave plasmonic nanolasers near the localization limit",
+   "s": "（要旨は未取得）原題によると、半波長の共振器長をもつプラズモニックナノレーザーで、光閉じ込めの限界に近い動作を示している。",
+   "src": "Research Article",
+   "issue": "Vol. 13 No. 12（2026年12月号）",
+   "d": "2026-12-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-13-12-2415",
+   "k": [
+    "Nanolaser",
+    "Surface plasmon",
+    "Spaser"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "ナノフォトニクス",
+   "t": "ナノ構造共振器からの効率的な光子対発生とその理論",
+   "orig": "Efficient photon-pair emission from a nanostructured resonator and its theoretical description",
+   "s": "（要旨は未取得）原題によると、ナノ構造化した共振器から光子対を効率よく発生させ、その過程を理論的に記述している。",
+   "src": "Research Article",
+   "issue": "Vol. 13 No. 12（2026年12月号）",
+   "d": "2026-12-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-13-12-2401",
+   "k": [
+    "Spontaneous parametric down-conversion",
+    "Optical resonator"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "符号化メタサーフェスによる分光偏光イメージセンサー",
+   "orig": "Encoding-attention network-empowered high-accuracy hyperspectro-polarimetric encoding metasurface image sensor in complex scenes",
+   "s": "（要旨は未取得）原題によると、分光と偏光の情報を符号化するメタサーフェスと注意機構付きニューラルネットワークを組み合わせたイメージセンサーを示している。",
+   "src": "Research Article",
+   "issue": "Vol. 13 No. 12（2026年12月号）",
+   "d": "2026-12-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-13-12-2470",
+   "k": [
+    "Metasurface",
+    "Hyperspectral imaging",
+    "Polarimetry"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "構造化光",
+   "t": "帯域制限された超振動渦でエネルギーを極端に集中し微小操作",
+   "orig": "Extreme energy concentration of band-limited superoscillatory vortices for efficient optical micromanipulation",
+   "s": "（要旨は未取得）原題によると、帯域制限された超振動の光渦でエネルギーを強く集中させ、効率的な光マイクロマニピュレーションに用いている。",
+   "src": "Research Article",
+   "issue": "Vol. 13 No. 12（2026年12月号）",
+   "d": "2026-12-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-13-12-2583",
+   "k": [
+    "Superoscillation",
+    "Optical vortex",
+    "Optical tweezers"
+   ]
+  },
+  {
+   "kind": "量子イメージング",
+   "t": "量子限界での受動的光学超解像（レビュー）",
+   "orig": "Passive optical superresolution at the quantum limit",
+   "s": "（要旨は未取得）原題によると、量子推定理論が与える限界に迫る受動的な光学超解像の手法を概観するレビュー。",
+   "src": "Review",
+   "issue": "Vol. 13 No. 12（2026年12月号）",
+   "d": "2026-12-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-13-12-2379",
+   "k": [
+    "Super-resolution imaging",
+    "Quantum metrology"
+   ]
+  },
+  {
+   "kind": "レーザー安定化",
+   "t": "AlGaAsコーティング室温共振器で周波数不安定度4.2×10^-17のレーザー",
+   "orig": "Laser stabilized to a room-temperature cavity with AlGaAs coatings reaching 4.2 × 10−17 fractional frequency instability",
+   "s": "（要旨は未取得）原題によると、結晶性AlGaAsコーティングをもつ室温の光共振器にレーザーを安定化し、4.2×10^-17の相対周波数不安定度に達している。",
+   "src": "Letter",
+   "issue": "Vol. 13 No. 12（2026年12月号）",
+   "d": "2026-12-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-13-12-2436",
+   "k": [
+    "Fabry–Pérot interferometer",
+    "Laser"
+   ]
+  },
+  {
+   "kind": "非線形光学",
+   "t": "自由空間マルチパス光パラメトリック増幅器",
+   "orig": "Free-space multipass optical parametric amplifier",
+   "s": "（要旨は未取得）原題によると、自由空間で光を何度も往復させる構成の光パラメトリック増幅器を示している。",
+   "src": "Letter",
+   "issue": "Vol. 13 No. 12（2026年12月号）",
+   "d": "2026-12-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-13-12-2579",
+   "k": [
+    "Optical parametric amplifier"
+   ]
+  },
+  {
+   "kind": "生体イメージング",
+   "t": "中心窩型の波面整形で厚い生体組織越しに集光",
+   "orig": "Foveated wavefront shaping for enhanced focusing through thick biological tissue",
+   "s": "（要旨は未取得）原題によると、中心部を重点的に制御する波面整形で、厚い生体組織を通した集光を改善している。",
+   "src": "Research Article",
+   "issue": "Vol. 13 No. 12（2026年12月号）",
+   "d": "2026-12-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-13-12-2484",
+   "k": [
+    "Adaptive optics",
+    "Scattering"
+   ]
+  },
+  {
+   "kind": "X線イメージング",
+   "t": "スパースサンプリングで低線量のX線ブラッグ・タイコグラフィー",
+   "orig": "Dose-efficient X-ray Bragg ptychography imaging via a mixed sparse sampling strategy",
+   "s": "（要旨は未取得）原題によると、混合型のスパースサンプリングでX線ブラッグ・タイコグラフィーに必要な線量を減らしている。",
+   "src": "Research Article",
+   "issue": "Vol. 13 No. 12（2026年12月号）",
+   "d": "2026-12-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-13-12-2408",
+   "k": [
+    "Ptychography",
+    "X-ray crystallography"
+   ]
+  },
+  {
+   "kind": "照明光学",
+   "t": "広がった光源用の小型多素子自由曲面照明光学系をニューラル設計",
+   "orig": "Neural design of compact multi-element freeform illumination optics for extended light sources",
+   "s": "（要旨は未取得）原題によると、ニューラルネットワークを用いて、広がりのある光源向けの小型多素子自由曲面照明光学系を設計している。",
+   "src": "Research Article",
+   "issue": "Vol. 13 No. 12（2026年12月号）",
+   "d": "2026-12-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-13-12-2441",
+   "k": [
+    "Nonimaging optics",
+    "Optical design"
+   ]
+  },
+  {
+   "kind": "計測",
+   "t": "計算的な時間遅延時空間干渉法",
+   "orig": "Computational time-delay spatiotemporal interferometry",
+   "s": "（要旨は未取得）原題によると、時間遅延を利用した計算的な干渉計測で、光の時空間構造を測る方法を示している。",
+   "src": "Research Article",
+   "issue": "Vol. 13 No. 12（2026年12月号）",
+   "d": "2026-12-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-13-12-2516",
+   "k": [
+    "Interferometry",
+    "Ultrashort pulse"
+   ]
+  },
+  {
+   "kind": "量子イメージング",
+   "t": "量子相関を使って蛍光顕微鏡の収差を検出",
+   "orig": "Aberration sensing in fluorescence microscopy using quantum correlations",
+   "s": "（要旨は未取得）原題によると、蛍光の量子相関を利用して、蛍光顕微鏡の光学収差を検出している。",
+   "src": "Research Article",
+   "issue": "Vol. 13 No. 12（2026年12月号）",
+   "d": "2026-12-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-13-12-2573",
+   "k": [
+    "Optical aberration",
+    "Fluorescence microscope",
+    "Photon antibunching"
+   ]
+  },
+  {
+   "kind": "中赤外光源",
+   "t": "大モード面積ZGP導波路で数百mWの中赤外フェムト秒パルス",
+   "orig": "Large-mode-area ZGP waveguide generating hundred-milliwatts mid-infrared femtosecond pulses",
+   "s": "（要旨は未取得）原題によると、大モード面積のZnGeP2導波路で、数百ミリワット級の中赤外フェムト秒パルスを発生させている。",
+   "src": "Research Article",
+   "issue": "Vol. 13 No. 12（2026年12月号）",
+   "d": "2026-12-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-13-12-2495",
+   "k": [
+    "Zinc germanium phosphide",
+    "Ultrashort pulse"
+   ]
+  },
+  {
+   "kind": "半導体レーザー",
+   "t": "アイソレーター不要の高速FMCW用モノリシック量子ドット波長可変レーザー",
+   "orig": "Monolithic quantum-dot tunable lasers for isolator-free MHz-rate FMCW engines",
+   "s": "（要旨は未取得）原題によると、モノリシック量子ドット波長可変レーザーで、光アイソレーターなしにMHz級の周波数変調連続波（FMCW）測距を行っている。",
+   "src": "Research Article",
+   "issue": "Vol. 13 No. 12（2026年12月号）",
+   "d": "2026-12-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-13-12-2604",
+   "k": [
+    "Quantum dot laser",
+    "Continuous-wave radar"
+   ]
+  },
+  {
+   "kind": "ビーム整形",
+   "t": "逆設計したコヒーレントビーム合成アレイで位相切替のビーム整形",
+   "orig": "Inverse-designed coherent beam combination arrays for phase-switchable beam shaping",
+   "s": "（要旨は未取得）原題によると、逆設計したアレイでコヒーレントにビームを合成し、位相の切り替えでビーム形状を変えている。",
+   "src": "Research Article",
+   "issue": "Vol. 13 No. 12（2026年12月号）",
+   "d": "2026-12-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-13-12-2594",
+   "k": [
+    "Beam combining",
+    "Beam shaping"
+   ]
+  },
+  {
+   "kind": "レーザー材料",
+   "t": "空間閉じ込め成長したスズ系ペロブスカイト単結晶で室温DFBレーザー",
+   "orig": "Spatial-confined growth of tin-halide perovskite single crystals for room-temperature distributed feedback lasers",
+   "s": "（要旨は未取得）原題によると、空間的に閉じ込めて成長させたスズハライド・ペロブスカイト単結晶で、室温の分布帰還型レーザーを実現している。",
+   "src": "Research Article",
+   "issue": "Vol. 13 No. 12（2026年12月号）",
+   "d": "2026-12-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-13-12-2559",
+   "k": [
+    "Distributed-feedback laser",
+    "Perovskite (structure)"
+   ]
+  },
+  {
+   "kind": "光コンピューティング",
+   "t": "光ファイバー中の時空間伝搬で再帰型ニューラルネットワークを実装",
+   "orig": "Recurrent neural networks implemented through spatiotemporal light propagation in optical fibers",
+   "s": "（要旨は未取得）原題によると、光ファイバー中を伝わる光の時空間的な振る舞いを利用して、再帰型ニューラルネットワークを実装している。",
+   "src": "Research Article",
+   "issue": "Vol. 13 No. 12（2026年12月号）",
+   "d": "2026-12-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-13-12-2505",
+   "k": [
+    "Recurrent neural network",
+    "Optical fiber",
+    "Optical computing"
+   ]
+  },
+  {
+   "kind": "生体イメージング",
+   "t": "AI支援のハイパースペクトル干渉計で単一細胞の分散を画像化",
+   "orig": "AI-assisted hyperspectral interferometry and single-cell dispersion imaging",
+   "s": "（要旨は未取得）原題によると、AIを援用したハイパースペクトル干渉計測で、単一細胞の屈折率分散を画像化している。",
+   "src": "Research Article",
+   "issue": "Vol. 13 No. 12（2026年12月号）",
+   "d": "2026-12-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-13-12-2450",
+   "k": [
+    "Hyperspectral imaging",
+    "Dispersion (optics)"
+   ]
+  },
+  {
+   "kind": "光検出器",
+   "t": "ゲート制御した多接合の競合で位置と波長を同時に感知",
+   "orig": "Gate-tunable multi-junction competition for position-wavelength fusion perception",
+   "s": "（要旨は未取得）原題によると、ゲートで制御できる多接合構造の競合を利用し、光の入射位置と波長を同時に検出する素子を示している。",
+   "src": "Research Article",
+   "issue": "Vol. 13 No. 12（2026年12月号）",
+   "d": "2026-12-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-13-12-2422",
+   "k": [
+    "Photodetector",
+    "P–n junction"
+   ]
+  },
+  {
+   "kind": "回折光学",
+   "t": "逆サンプリングした角度スペクトルによるチェビシェフ自己結像",
+   "orig": "Chebyshev self-imaging from inverse-sampled angular spectra",
+   "s": "（要旨は未取得）原題によると、角度スペクトルを逆サンプリングすることで、チェビシェフ多項式に基づく自己結像（タルボ効果の一般化）を実現している。",
+   "src": "Research Article",
+   "issue": "Vol. 13 No. 12（2026年12月号）",
+   "d": "2026-12-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-13-12-2566",
+   "k": [
+    "Talbot effect",
+    "Chebyshev polynomials",
+    "Angular spectrum method"
+   ]
+  },
+  {
+   "kind": "量子暗号",
+   "t": "2波長帯の集積光チップによるツインフィールド量子鍵配送",
+   "orig": "Twin-field quantum key distribution with dual-band integrated photonic chips",
+   "s": "（要旨は未取得）原題によると、2つの波長帯で動く集積フォトニックチップを使い、ツインフィールド方式の量子鍵配送を行っている。",
+   "src": "Letter",
+   "issue": "Vol. 13 No. 12（2026年12月号）",
+   "d": "2026-12-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-13-12-2430",
+   "k": [
+    "Quantum key distribution",
+    "Photonic integrated circuit"
+   ]
+  },
+  {
+   "kind": "量子光源",
+   "t": "単一量子エミッターを大規模に評価する自動ベクトル走査分光",
+   "orig": "Automated vector-scanning spectroscopy for large-scale characterization of single quantum emitters",
+   "s": "（要旨は未取得）原題によると、自動化したベクトル走査型の分光で、多数の単一量子エミッターを効率よく評価している。",
+   "src": "Research Article",
+   "issue": "Vol. 13 No. 12（2026年12月号）",
+   "d": "2026-12-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-13-12-2540",
+   "k": [
+    "Single-photon source",
+    "Spectroscopy"
+   ]
+  }
+ ]
+}

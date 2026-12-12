@@ -1,14 +1,308 @@
 {
+ "tab": "prl",
+ "updatedAt": "2026-12-12T18:31:23+09:00",
+ "latest": "Vol. 137 Issue 24",
  "items": [
   {
-   "d": "2026-12-02",
+   "rel": 2,
+   "kind": "バレーフォトニクス",
+   "t": "光のハニカム格子で軌道間結合を使いバレーで制御する軌道角運動量",
+   "orig": "Realization of Valley-Controlled Orbital Angular Momentum via Interorbital Coupling",
+   "s": "（要旨は未取得）原題と分類によると、光のハニカム格子で軌道間結合を利用し、バレー自由度で切り替わる軌道角運動量を実現した。",
+   "src": "Letter",
+   "issue": "Vol. 137 Issue 24（12月第2週）",
+   "d": "2026-12-07",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/clx2-699p",
+   "k": [
+    "Valleytronics",
+    "Orbital angular momentum of light",
+    "Honeycomb lattice"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "トポロジー・プラズモン",
+   "t": "トポロジカルに保護された端と内部の磁気プラズモンの超強結合",
+   "orig": "Ultrastrong Coupling of Topologically Protected Edge and Bulk Magnetoplasmons",
+   "s": "（要旨は未取得）原題によると、トポロジカルに保護されたエッジ磁気プラズモンとバルク磁気プラズモンが超強結合の領域で結合することを報告している。",
+   "src": "Letter",
+   "issue": "Vol. 137 Issue 24（12月第2週）",
+   "d": "2026-12-08",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/jn6t-34hs",
+   "k": [
+    "Magnetoplasmon",
+    "Ultrastrong coupling",
+    "Edge states"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "強結合・共振器",
+   "t": "有機励起子ミラーを入れた微小共振器で強結合から弱結合への異常な転移",
+   "orig": "Unconventional Strong-to-Weak Coupling Transition of an Organic Exciton Mirror in a Microcavity",
+   "s": "（要旨は未取得）原題によると、励起子による反射層（励起子ミラー）として働く有機材料を微小共振器に入れ、通常と異なる強結合から弱結合への移り変わりを調べた。",
+   "src": "Letter",
+   "issue": "Vol. 137 Issue 24（12月第2週）",
+   "d": "2026-12-09",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/9fgl-n9b7",
+   "k": [
+    "Strong coupling",
+    "Optical microcavity",
+    "Exciton"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "フーリエ面イメージング",
+   "t": "超放射する冷却原子雲の集団自然放出モードをフーリエ面で撮る",
+   "orig": "Fourier Imaging of Collective Spontaneous Emission Modes in Superradiant Cold Atomic Clouds",
+   "s": "（要旨は未取得）原題によると、冷却原子雲の超放射で現れる集団的な自然放出モードをフーリエ面イメージングで観測した。",
+   "src": "Letter",
+   "issue": "Vol. 137 Issue 24（12月第2週）",
+   "d": "2026-12-08",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/kk7b-mygv",
+   "k": [
+    "Superradiance",
+    "Fourier optics",
+    "Ultracold atom"
+   ]
+  },
+  {
+   "kind": "宇宙物理",
+   "t": "連星中性子星の合体で乱流ダイナモが働く",
+   "orig": "Turbulent Dynamo Action in Binary Neutron Star Mergers",
+   "s": "連星中性子星の合体シミュレーションで、衝突が非常に強い磁場を素早くつくりうることを示した。",
+   "src": "Editors' Suggestion",
+   "issue": "Vol. 137 Issue 24（12月第2週）",
+   "d": "2026-12-07",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/5x5z-x12x",
+   "k": [
+    "Neutron star merger",
+    "Dynamo theory"
+   ]
+  },
+  {
+   "kind": "宇宙物理",
+   "t": "連星中性子星の合体でマグネターができる",
+   "orig": "Magnetar Formation in Binary Neutron Star Merger",
+   "s": "（要旨は未取得）原題によると、連星中性子星の合体から強い磁場をもつ中性子星（マグネター）が形成される過程を扱っている。",
+   "src": "Editors' Suggestion",
+   "issue": "Vol. 137 Issue 24（12月第2週）",
+   "d": "2026-12-07",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/9jkn-qhrn",
+   "k": [
+    "Magnetar",
+    "Neutron star merger"
+   ]
+  },
+  {
+   "kind": "流体物理",
+   "t": "ナノスケールの電気粘性揚力",
+   "orig": "Nanoscale Electroviscous Lift Force",
+   "s": "壁に沿って滑る帯電粒子に、壁から離れる向きの長距離の力がはたらくことを実験で裏づけた。",
+   "src": "Editors' Suggestion",
+   "issue": "Vol. 137 Issue 24（12月第2週）",
+   "d": "2026-12-10",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/chpr-nmhf",
+   "k": [
+    "Electroviscous effects",
+    "Lift (force)"
+   ]
+  },
+  {
+   "kind": "加速器",
+   "t": "Nb3Sn超伝導空洞で7.1 MeV電子ビームを連続加速",
+   "orig": "First Continuous Wave 7.1 MeV Electron Beam Acceleration with a Nb3Sn Superconducting Radio-Frequency Cryomodule at 4.3 K",
+   "s": "4.3 KのNb3Sn超伝導高周波空洞で電子を連続波で7.1 MeVまで加速し、消費電力と運転コストを下げられることを示した。",
+   "src": "Editors' Suggestion",
+   "issue": "Vol. 137 Issue 24（12月第2週）",
+   "d": "2026-12-10",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/dt7k-27hr",
+   "k": [
+    "Superconducting radio frequency",
+    "Niobium–tin",
+    "Particle accelerator"
+   ]
+  },
+  {
+   "kind": "光検出器",
+   "t": "1つの強誘電体半導体素子で光の強さ・色・偏光を同時に測る",
+   "orig": "Bulk Photovoltaics for Multiparameter Sensing in a Single Micrometer-Scale Ferroelectric Semiconductor Detector",
+   "s": "マイクロメートル級の強誘電体半導体1素子のバルク光起電力効果と機械学習を組み合わせ、光の強度・波長・偏光を測れることを示した。",
+   "src": "Editors' Suggestion",
+   "issue": "Vol. 137 Issue 24（12月第2週）",
+   "d": "2026-12-08",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/pmld-l9gm",
+   "k": [
+    "Bulk photovoltaic effect",
+    "Ferroelectricity",
+    "Photodetector"
+   ]
+  },
+  {
+   "kind": "原子時計",
+   "t": "Ca+とSr+の複数イオン光時計を直接比較",
+   "orig": "Direct Comparison of Multi-Ion Optical Clocks Based on Ca+40 and Sr+88",
+   "s": "複数イオンを使う光時計どうしの周波数を初めて直接比較し、系統誤差を抑えたままイオン数とともに安定度が上がることを示した。",
+   "src": "Editors' Suggestion",
+   "issue": "Vol. 137 Issue 24（12月第2週）",
+   "d": "2026-12-08",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/kny3-9tsz",
+   "k": [
+    "Atomic clock",
+    "Ion trap"
+   ]
+  },
+  {
+   "kind": "超伝導",
+   "t": "電荷で極性を切り替えられるクーパー対ダイオード",
+   "orig": "Charge-Tunable Cooper-Pair Diode",
+   "s": "近接効果を受けたグラフェン上の鉛アイランドで、整流比と極性を静電的に設定できる超伝導ダイオードをつくった。",
+   "src": "Editors' Suggestion",
+   "issue": "Vol. 137 Issue 24（12月第2週）",
+   "d": "2026-12-07",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/fykt-ypf6",
+   "k": [
+    "Superconducting diode",
+    "Cooper pair",
+    "Graphene"
+   ]
+  },
+  {
+   "kind": "統計物理",
+   "t": "弾性界面の有限温度クリープを決める2つの長さ",
+   "orig": "Activation and Avalanche Length Scales in the Finite-Temperature Creep of an Elastic Interface",
+   "s": "乱れた系の弾性界面のクリープで、活性化と雪崩の2つの長さスケールがその時間と空間の広がりを決めることを一つの枠組みで示した。",
+   "src": "Editors' Suggestion",
+   "issue": "Vol. 137 Issue 24（12月第2週）",
+   "d": "2026-12-08",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/51r8-1rnf",
+   "k": [
+    "Creep (deformation)",
+    "Avalanche"
+   ]
+  },
+  {
+   "kind": "物性理論",
+   "t": "ねじれカゴメ二層の高次ファンホーブ特異点とマジック角",
+   "orig": "Twisted Kagome Bilayers: High-Order Van Hove Singularities, Sublattice Interference, Magic Angles, and Possible Topology",
+   "s": "ねじれたカゴメ二層で、高次のマジック角、ねじれ角によるトポロジーの調整、副格子干渉の抑制が起こることを理論的に示した。",
+   "src": "Editors' Suggestion",
+   "issue": "Vol. 137 Issue 24（12月第2週）",
+   "d": "2026-12-08",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/1rvt-4vgs",
+   "k": [
+    "Kagome lattice",
+    "Van Hove singularity",
+    "Magic angle (graphene)"
+   ]
+  },
+  {
+   "kind": "物性理論",
+   "t": "異方性が競合するS=1パイロクロア磁性体の2つのクーロン相",
+   "orig": "S =1 Pyrochlore Magnets with Competing Anisotropies: A Tale of Two Coulomb Phases, Z2 Flux Confinement, and XY-like Transitions",
+   "s": "S=1パイロクロア磁性体に2つのクーロン相が現れ、それらがイジング的なZ2フラックス閉じ込め転移で隔てられると予測した。",
+   "src": "Editors' Suggestion",
+   "issue": "Vol. 137 Issue 24（12月第2週）",
+   "d": "2026-12-07",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/n8y1-q4nw",
+   "k": [
+    "Pyrochlore",
+    "Spin ice",
+    "Phase transition"
+   ]
+  },
+  {
+   "kind": "物性理論",
+   "t": "S=1パイロクロア・スピンアイスの双対性とトポロジカル分類",
+   "orig": "Dualities and Topological Classification of the S=1 Pyrochlore Spin Ice",
+   "s": "S=1パイロクロア・スピンアイスの相図を3次元XY模型とイジング型ループ気体模型に対応づける統一的な枠組みを示した。",
+   "src": "Editors' Suggestion",
+   "issue": "Vol. 137 Issue 24（12月第2週）",
+   "d": "2026-12-07",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/lgvp-ykht",
+   "k": [
+    "Spin ice",
+    "Duality (mathematics)"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "人工ゲージ場",
+   "t": "人工光ゲージ場でチップ上に中赤外のレインボー局在",
+   "orig": "On-Chip Rainbow Localization from Synthetic Photonic Gauge Fields",
+   "s": "孤立したほぼ平坦なバンド上に人工ゲージ場をつくり、チップ上で頑健な中赤外のレインボー局在（波長ごとに異なる位置への光の閉じ込め）を実現した。",
+   "src": "Editors' Suggestion",
    "issue": "Vol. 137 Issue 23（12月第1週）",
-   "kind": "物性",
-   "orig": "Chiral Surface Phonons",
-   "s": "NaCl(001)の最表層で、ブリルアンゾーン内のフォノンの左右の利きをマップした研究（Pols & Spaldin）。表紙にも選ばれた。",
-   "src": "Editors' Suggestion（表紙）",
-   "t": "表面フォノンのカイラリティ（NaCl）",
-   "url": "https://journals.aps.org/prl/issues/137/23"
+   "d": "2026-12-04",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/qcwv-xlg7",
+   "k": [
+    "Synthetic gauge field",
+    "Flat band",
+    "Mid-infrared"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "近接場・スピン",
+   "t": "エバネッセント波のベクトル場は普遍的に右手系のキラリティをもつ",
+   "orig": "Universal Right-Hand Chirality of Evanescent Vector Fields",
+   "s": "源のないエバネッセント波に右手の法則が成り立つことを提案し、複数の波動場に共通するスピン–運動量ロッキングを統一的に説明した。",
+   "src": "Editors' Suggestion",
+   "issue": "Vol. 137 Issue 23（12月第1週）",
+   "d": "2026-12-04",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/x1vs-n287",
+   "k": [
+    "Evanescent field",
+    "Spin–orbit interaction of light",
+    "Chirality (physics)"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "非エルミート物理",
+   "t": "擬エルミートな量子ウォークでのスケールフリー局在",
+   "orig": "Scale-Free Localization in Pseudo-Hermitian Quantum Walk",
+   "s": "（要旨は未取得）原題によると、擬エルミートな量子ウォークで、局在長が系の大きさに比例するスケールフリー局在が現れることを扱っている。",
+   "src": "Letter",
+   "issue": "Vol. 137 Issue 23（12月第1週）",
+   "d": "2026-11-30",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/mqng-hgb1",
+   "k": [
+    "Non-Hermitian quantum mechanics",
+    "Quantum walk",
+    "Pseudo-Hermitian operator"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "時間変調媒質",
+   "t": "支配方程式が時間境界での波の散乱をどう決めるか",
+   "orig": "How Governing Equations Shape the Wave Scattering at Temporal Interfaces",
+   "s": "（要旨は未取得）原題によると、媒質の性質が時間的に急変する「時間境界」での波の散乱が、系を記述する方程式の形によってどう変わるかを論じている。",
+   "src": "Letter",
+   "issue": "Vol. 137 Issue 23（12月第1週）",
+   "d": "2026-12-04",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/hmzs-tcqj",
+   "k": [
+    "Time-varying medium",
+    "Scattering"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "フォノンポラリトン",
+   "t": "フォノンポラリトンと長波長誘電応答の微視的理論",
+   "orig": "Microscopic Theory of Phonon Polaritons and Long-Wavelength Dielectric Response",
+   "s": "（要旨は未取得）原題によると、フォノンポラリトンと長波長での誘電応答を微視的な理論から導いている。",
+   "src": "Letter",
+   "issue": "Vol. 137 Issue 23（12月第1週）",
+   "d": "2026-12-01",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/67y3-r627",
+   "k": [
+    "Phonon polariton",
+    "Permittivity"
+   ]
   },
   {
    "d": "2026-12-01",
@@ -18,7 +312,113 @@
    "s": "新しいタイプの結び目状の光の構造で、微粒子を捕えて動かせることを示した。Physics誌でも紹介。",
    "src": "Editors' Suggestion",
    "t": "強度コースティクスからつくる3次元の光の結び目",
-   "url": "https://journals.aps.org/prl/issues/137/23"
+   "url": "https://journals.aps.org/prl/issues/137/23",
+   "k": [
+    "Caustic (optics)",
+    "Knot theory",
+    "Optical vortex"
+   ],
+   "rel": 1
+  },
+  {
+   "kind": "量子情報",
+   "t": "量子ネットワークのベル非局所性を最小限の測定で示す",
+   "orig": "Minimal Example of Quantum Network Bell Nonlocality",
+   "s": "量子ネットワークの非局所性は、通常のベル試験に必要な4つではなく3つの2値変数の測定で検出できることを示した。",
+   "src": "Editors' Suggestion",
+   "issue": "Vol. 137 Issue 23（12月第1週）",
+   "d": "2026-12-03",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/8dj9-xp98",
+   "k": [
+    "Bell's theorem",
+    "Quantum network"
+   ]
+  },
+  {
+   "kind": "高エネルギー核物理",
+   "t": "光核反応で原子核内パートン分布の変化が位置に依存することを観測",
+   "orig": "Observation of Position-Dependent Modifications of Nuclear Parton Distributions in Photonuclear Pb+Pb Collisions with the ATLAS Detector",
+   "s": "鉛原子核の超周辺衝突から、原子核の縁ではパートン分布の変化が見られない可能性を示し、変化が半径方向の位置に依存することを示唆した。",
+   "src": "Editors' Suggestion",
+   "issue": "Vol. 137 Issue 23（12月第1週）",
+   "d": "2026-12-03",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/gl6b-2lbg",
+   "k": [
+    "Parton (particle physics)",
+    "ATLAS experiment"
+   ]
+  },
+  {
+   "kind": "量子乱流",
+   "t": "3次元量子乱流で中間スケールを飛ばす非局所的なエネルギー輸送",
+   "orig": "Nonlocal Energy Transfer Mechanism in Three-Dimensional Quantum Turbulence",
+   "s": "超流動乱流のシミュレーションで、エネルギーが中間スケールを経ずに大きなスケールから非常に小さなスケールへ直接移ることを示した。",
+   "src": "Editors' Suggestion",
+   "issue": "Vol. 137 Issue 23（12月第1週）",
+   "d": "2026-12-03",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/bfg4-qq4w",
+   "k": [
+    "Quantum turbulence",
+    "Superfluidity"
+   ]
+  },
+  {
+   "kind": "超伝導",
+   "t": "バルク超格子で有限運動量ペアリング状態の巨大な面内臨界磁場",
+   "orig": "Exceedingly Large In-Plane Critical Field of Finite-Momentum Pairing State in Bulk Superlattices",
+   "s": "設計したファンデルワールス超格子で、バルク超伝導体の有限運動量ペアリング状態を明らかにした。",
+   "src": "Editors' Suggestion",
+   "issue": "Vol. 137 Issue 23（12月第1週）",
+   "d": "2026-12-04",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/qtf9-lpgg",
+   "k": [
+    "Fulde–Ferrell–Larkin–Ovchinnikov phase",
+    "Critical field",
+    "Superlattice"
+   ]
+  },
+  {
+   "kind": "物性理論",
+   "t": "菱面体グラフェンで金属的なウィグナー結晶",
+   "orig": "Crystals Caught Doping: Metallic Wigner Crystals in Rhombohedral Graphene",
+   "s": "自己ドープしたウィグナー結晶が金属的になることを示し、広い金属相と逆向きのホール伝導度を説明した。",
+   "src": "Editors' Suggestion",
+   "issue": "Vol. 137 Issue 23（12月第1週）",
+   "d": "2026-11-30",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/qg7j-1z28",
+   "k": [
+    "Wigner crystal",
+    "Graphene"
+   ]
+  },
+  {
+   "kind": "アクティブマター",
+   "t": "磁性流体中で球形アクティブコロイドが磁場を横切って動く",
+   "orig": "Directional Symmetry Breaking of Spherical Active Colloids by Magnetoviscous Coupling",
+   "s": "磁性をもたないアクティブコロイドが、自己推進を保ったまま磁性流体中で磁場を横切る向きに動くことを示した。",
+   "src": "Editors' Suggestion",
+   "issue": "Vol. 137 Issue 23（12月第1週）",
+   "d": "2026-11-30",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/7fjb-5b5z",
+   "k": [
+    "Active matter",
+    "Ferrofluid",
+    "Colloid"
+   ]
+  },
+  {
+   "d": "2026-12-02",
+   "issue": "Vol. 137 Issue 23（12月第1週）",
+   "kind": "物性",
+   "orig": "Chiral Surface Phonons",
+   "s": "NaCl(001)の最表層で、ブリルアンゾーン内のフォノンの左右の利きをマップした研究（Pols & Spaldin）。表紙にも選ばれた。",
+   "src": "Editors' Suggestion（表紙）",
+   "t": "表面フォノンのカイラリティ（NaCl）",
+   "url": "https://journals.aps.org/prl/issues/137/23",
+   "k": [
+    "Phonon",
+    "Chirality (physics)"
+   ]
   },
   {
    "d": "2026-12-08",
@@ -28,7 +428,11 @@
    "s": "単一の微小検出器と機械学習を組み合わせて、光の明るさ・色・偏光を決められる。",
    "src": "Editors' Suggestion",
    "t": "微小な検出器1つで光の明るさ・色・偏光を同時に判定",
-   "url": "https://journals.aps.org/prl/"
+   "url": "https://journals.aps.org/prl/",
+   "k": [
+    "Photodetector",
+    "Bulk photovoltaic effect"
+   ]
   },
   {
    "d": "2026-11-30",
@@ -38,7 +442,12 @@
    "s": "Th229の原子核遷移を固体中で吸収分光して時計にする研究。Physics誌でも紹介。",
    "src": "Editors' Suggestion",
    "t": "Th229の真空紫外吸収分光による固体原子核時計",
-   "url": "https://journals.aps.org/prl/issues/137/23"
+   "url": "https://journals.aps.org/prl/issues/137/23",
+   "k": [
+    "Nuclear clock",
+    "Isotopes of thorium",
+    "Vacuum ultraviolet"
+   ]
   },
   {
    "d": "2026-12-01",
@@ -48,10 +457,11 @@
    "s": "実現不可能な加速度が必要とされてきた現象を、イオンの内部の時計を変調することで再現した。Physics誌でも紹介。",
    "src": "Editors' Suggestion",
    "t": "トラップイオンで時間的ウンルー効果を実証",
-   "url": "https://journals.aps.org/prl/issues/137/23"
+   "url": "https://journals.aps.org/prl/issues/137/23",
+   "k": [
+    "Unruh effect",
+    "Trapped-ion quantum computer"
+   ]
   }
- ],
- "latest": "Vol. 137 Issue 23",
- "tab": "prl",
- "updatedAt": "2026-12-11T19:50:00+09:00"
+ ]
 }

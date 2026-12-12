@@ -1,24 +1,55 @@
 {
+ "tab": "lsa",
+ "updatedAt": "2026-12-12T18:31:23+09:00",
+ "latest": "2026-12-07",
  "items": [
   {
-   "d": "2026-12-07",
-   "issue": "12月 オンライン掲載",
-   "kind": "光集積",
-   "orig": "Towards high-quality heterogeneous photonic integration",
-   "s": "単結晶のナノ膜をファンデルワールス集積すると本来の物性を保ったまま様々な光機能を組み合わせられる、という研究の解説。",
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "点像分布関数を設計したメタサーフェスで撮像と同時に微分演算（解説）",
+   "orig": "Computing while imaging with a PSF-engineered metasurface",
+   "s": "スピン多重化した単一のメタサーフェスで点像分布関数を設計し、像を結ぶと同時に任意次数の空間微分を切り替えて行う研究の解説。",
    "src": "News & Views",
-   "t": "自立単結晶ナノ膜のファンデルワールス集積で異種光集積（解説）",
-   "url": "https://www.nature.com/subjects/optics-and-photonics"
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-03",
+   "url": "https://www.nature.com/articles/s41377-026-02502-3",
+   "k": [
+    "Metasurface",
+    "Point spread function",
+    "Edge detection"
+   ]
   },
   {
-   "d": "2026-12-07",
-   "issue": "12月 オンライン掲載",
-   "kind": "マイクロコム",
-   "orig": "Leashed solitons let one microcomb act as two",
-   "s": "1つのマイクロコムを2つ分として使うソリトンの研究の解説。",
+   "rel": 1,
+   "kind": "トポロジカルメタサーフェス",
+   "t": "トポロジーをプログラムして通信とセンシングを両立（解説）",
+   "orig": "Programming topology for intelligent integrated sensing and communication",
+   "s": "FPGAで駆動するトポロジカルメタサーフェスが自明・非自明な相を動的に切り替え、人の位置検出と指向性無線通信を1つの基板で行う研究の解説。",
    "src": "News & Views",
-   "t": "つながれたソリトンで1つのマイクロコムを2つとして働かせる（解説）",
-   "url": "https://www.nature.com/subjects/optics-and-photonics"
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-02",
+   "url": "https://www.nature.com/articles/s41377-026-02538-5",
+   "k": [
+    "Metasurface",
+    "Topological insulator",
+    "Field-programmable gate array"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "量子センシング",
+   "t": "励起波長の工夫でhBNスピン複合体のODMRコントラストを向上（解説）",
+   "orig": "Excitation-wavelength engineering boosts ODMR contrast in hBN spin complexes",
+   "s": "励起波長を選ぶとhBNの単一スピン複合体の正のODMRコントラストがほぼ3倍になり、2色励起でコントラストと光安定性の釣り合いを調整できる研究の解説。",
+   "src": "News & Views",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-02",
+   "url": "https://www.nature.com/articles/s41377-026-02543-8",
+   "k": [
+    "Optically detected magnetic resonance",
+    "Hexagonal boron nitride",
+    "Quantum sensor"
+   ]
   },
   {
    "d": "2026-12-04",
@@ -28,10 +59,216 @@
    "s": "光の量子スキルミオンのトポロジーともつれの関係を扱った研究の解説。",
    "src": "News & Views",
    "t": "もつれがスキルミオンのトポロジーを動かす（解説）",
-   "url": "https://www.nature.com/subjects/physics"
+   "url": "https://www.nature.com/subjects/physics",
+   "k": [
+    "Skyrmion",
+    "Quantum entanglement"
+   ],
+   "rel": 1
+  },
+  {
+   "kind": "顕微鏡",
+   "t": "ランダム照明超解像顕微鏡の進展と課題（レビュー）",
+   "orig": "Advances and challenges in super-resolution random illumination microscopy",
+   "s": "正弦波照明の代わりにスペックルなどのランダム照明を使う超解像法について、調整の容易さや収差への強さと、検出側の収差・雑音・再構成の課題を整理したレビュー。",
+   "src": "Review",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-05",
+   "url": "https://www.nature.com/articles/s41377-026-02496-y",
+   "k": [
+    "Super-resolution microscopy",
+    "Speckle (interference)"
+   ]
+  },
+  {
+   "kind": "分光",
+   "t": "ニオブ酸リチウム導波路で100 THzを超える可視デュアルコム分光",
+   "orig": "Visible dual-comb spectroscopy across more than 100 THz with lithium niobate nanophotonic waveguides",
+   "s": "ニオブ酸リチウムのナノ光導波路で広帯域光を作り、可視域で100 THzを超える帯域のデュアルコム分光を実現した。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-04",
+   "url": "https://www.nature.com/articles/s41377-026-02517-w",
+   "k": [
+    "Dual-comb spectroscopy",
+    "Lithium niobate",
+    "Frequency comb"
+   ]
+  },
+  {
+   "kind": "プラズモニクス・計測",
+   "t": "表面プラズモン共鳴ホログラフィー顕微鏡で屈折率を高感度に測定（解説）",
+   "orig": "Refractive index measurement with unprecedented sensitivity",
+   "s": "Ag–Au二層膜を最適化した表面プラズモン共鳴ホログラフィー顕微鏡で、2.58×10^-7 RIUの感度で屈折率を測る研究の解説。",
+   "src": "News & Views",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-04",
+   "url": "https://www.nature.com/articles/s41377-026-02588-9",
+   "k": [
+    "Surface plasmon resonance",
+    "Refractive index",
+    "Digital holographic microscopy"
+   ]
+  },
+  {
+   "kind": "生体分光",
+   "t": "表面増強ラマンを簡素化した多発性骨髄腫の液体生検（解説）",
+   "orig": "Stripping down surface-enhanced Raman liquid biopsy for accessible multiple myeloma screening",
+   "s": "銀コートしたアルミ箔に血清2 µLを乾かし小型分光器で読むだけで、多発性骨髄腫患者を平均96%の精度で判別した研究の解説。",
+   "src": "News & Views",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-04",
+   "url": "https://www.nature.com/articles/s41377-026-02582-1",
+   "k": [
+    "Surface-enhanced Raman spectroscopy",
+    "Multiple myeloma",
+    "Liquid biopsy"
+   ]
+  },
+  {
+   "kind": "医用イメージング",
+   "t": "1チップのカラー・近赤外カメラで照明をつけたまま蛍光ガイド手術（解説）",
+   "orig": "Lights-on cancer surgery enabled by a single-chip, dual-gain Color-NIR camera",
+   "s": "フィルターモザイクのsCMOSと2系統ゲインの読み出しで、通常の手術照明下でも解剖像と蛍光像を同時に重ねて撮れるカメラの研究の解説。",
+   "src": "News & Views",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-04",
+   "url": "https://www.nature.com/articles/s41377-026-02569-y",
+   "k": [
+    "Fluorescence image-guided surgery",
+    "Near-infrared spectroscopy"
+   ]
+  },
+  {
+   "kind": "量子光学",
+   "t": "原子コヒーレンスを共有する30本のスクイーズド光アレイ（解説）",
+   "orig": "Squeezed-light array and synchronization via shared atomic coherence and nonlinearity",
+   "s": "1つの原子蒸気セルで30本の偏光スクイーズド光を生成し、熱運動する原子が運ぶ基底状態コヒーレンスが共通の散逸リザーバーとなってスクイーズ特性が同期する研究の解説。",
+   "src": "News & Views",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-03",
+   "url": "https://www.nature.com/articles/s41377-026-02545-6",
+   "k": [
+    "Squeezed coherent state",
+    "Quantum synchronization"
+   ]
+  },
+  {
+   "kind": "光センシング",
+   "t": "光でリチウムイオン電池の内部短絡を事前に検知",
+   "orig": "Operando early warning of internal short circuits in lithium-ion batteries via light-induced thermoelastic gas detection",
+   "s": "レーザー光で発生ガスを高感度に測る分光法（LITES）を電池に組み込み、熱暴走の前兆となる内部短絡を最大14分前に検知した。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-01",
+   "url": "https://www.nature.com/articles/s41377-026-02431-1",
+   "k": [
+    "Lithium-ion battery",
+    "Thermal runaway",
+    "Photoacoustic spectroscopy"
+   ]
+  },
+  {
+   "d": "2026-12-07",
+   "issue": "12月 オンライン掲載",
+   "kind": "光集積",
+   "orig": "Towards high-quality heterogeneous photonic integration",
+   "s": "単結晶のナノ膜をファンデルワールス集積すると本来の物性を保ったまま様々な光機能を組み合わせられる、という研究の解説。",
+   "src": "News & Views",
+   "t": "自立単結晶ナノ膜のファンデルワールス集積で異種光集積（解説）",
+   "url": "https://www.nature.com/subjects/optics-and-photonics",
+   "k": [
+    "Photonic integrated circuit",
+    "Silicon photonics"
+   ]
+  },
+  {
+   "d": "2026-12-07",
+   "issue": "12月 オンライン掲載",
+   "kind": "マイクロコム",
+   "orig": "Leashed solitons let one microcomb act as two",
+   "s": "1つのマイクロコムを2つ分として使うソリトンの研究の解説。",
+   "src": "News & Views",
+   "t": "つながれたソリトンで1つのマイクロコムを2つとして働かせる（解説）",
+   "url": "https://www.nature.com/subjects/optics-and-photonics",
+   "k": [
+    "Soliton (optics)",
+    "Frequency comb"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "ランダムレーザー・偏光",
+   "t": "キラルでないランダムファイバーレーザーに現れる円偏光の非対称",
+   "orig": "Mode resolved self-organized circular polarization asymmetry in a nonchiral random fiber laser",
+   "s": "色素を添加しキラルでない散乱ナノ粒子を含むポリマー光ファイバーのランダムレーザーで、ストークス測定により、しきい値以上の特定モードに正負の円偏光成分S3/S0が自発的に現れることを示した。",
+   "src": "Article",
+   "issue": "11月 オンライン掲載",
+   "d": "2026-11-20",
+   "url": "https://www.nature.com/articles/s41377-026-02534-9",
+   "k": [
+    "Random laser",
+    "Circular polarization",
+    "Stokes parameters"
+   ]
+  },
+  {
+   "kind": "光操作",
+   "t": "ホログラフィックな光パターンで単一細胞の回転を制御（解説）",
+   "orig": "Holographic light patterns steer single-cell rotation via interfacial flows",
+   "s": "ホログラフィックに形づくった光でプラズモニック基板を加熱し、界面の熱浸透流で細胞の回転軸を切り替える研究の解説。",
+   "src": "News & Views",
+   "issue": "11月 オンライン掲載",
+   "d": "2026-11-30",
+   "url": "https://www.nature.com/articles/s41377-026-02501-4",
+   "k": [
+    "Optical tweezers",
+    "Thermo-osmosis",
+    "Holography"
+   ]
+  },
+  {
+   "kind": "光音響イメージング",
+   "t": "外部トラッカーなしでパノラマ光音響マッピング（解説）",
+   "orig": "Panoramic photoacoustic mapping: seeing the big picture without external trackers",
+   "s": "血管自身の形と輝度からプローブの動きを推定し、手持ちで実時間の3次元パノラマ光音響血管像を得る研究の解説。",
+   "src": "News & Views",
+   "issue": "11月 オンライン掲載",
+   "d": "2026-11-30",
+   "url": "https://www.nature.com/articles/s41377-026-02492-2",
+   "k": [
+    "Photoacoustic imaging",
+    "Angiography"
+   ]
+  },
+  {
+   "kind": "可視光通信",
+   "t": "ペロブスカイト超格子アンテナで広視野の高速可視光通信",
+   "orig": "Ultrafast perovskite superlattice antennas for wide-field-of-view visible light communication",
+   "s": "CsPbBr3量子ドット超格子の蛍光アンテナを組み込んだ受信器で、可視光通信の通信容量・視野・受光面積のトレードオフを緩和した。",
+   "src": "Article",
+   "issue": "11月 オンライン掲載",
+   "d": "2026-11-25",
+   "url": "https://www.nature.com/articles/s41377-026-02421-3",
+   "k": [
+    "Visible light communication",
+    "Perovskite (structure)",
+    "Quantum dot"
+   ]
+  },
+  {
+   "kind": "光コンピューティング",
+   "t": "1枚の回折面で符号化器と復号器を共存させて非線形演算",
+   "orig": "Breaking the cascade: compact nonlinear optical computing with single-layer encoder-decoder co-localization",
+   "s": "入力で変わる符号化部と固定の復号部を1枚の位相型回折面に共存させ、コヒーレント干渉と強度検出だけでプログラム可能な非線形演算を実現した。",
+   "src": "Article",
+   "issue": "11月 オンライン掲載",
+   "d": "2026-11-23",
+   "url": "https://www.nature.com/articles/s41377-026-02560-7",
+   "k": [
+    "Optical computing",
+    "Diffraction"
+   ]
   }
- ],
- "latest": "2026-12-07",
- "tab": "lsa",
- "updatedAt": "2026-12-11T20:00:00+09:00"
+ ]
 }

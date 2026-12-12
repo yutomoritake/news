@@ -1,5 +1,40 @@
 {
+ "tab": "ncomms",
+ "updatedAt": "2026-12-12T18:31:23+09:00",
+ "latest": "2026-12-12",
  "items": [
+  {
+   "rel": 2,
+   "kind": "キラルメタサーフェス",
+   "t": "アップコンバージョン発光メタサーフェスで左右円偏光を逆方向に放射",
+   "orig": "Upconversion luminescent metasurfaces for enhanced bidirectional chiral emission",
+   "s": "アップコンバージョン粒子を埋め込んだメタサーフェスを一段階で作製し、左右の円偏光発光を互いに逆向きに放射させた（要旨は未取得、掲載ページの紹介文による）。",
+   "src": "Article",
+   "issue": "12月12日 オンライン掲載",
+   "d": "2026-12-12",
+   "url": "https://www.nature.com/articles/s41467-026-80827-8",
+   "k": [
+    "Metasurface",
+    "Photon upconversion",
+    "Circular polarization"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "3D印刷した体積型自由曲面メタサーフェスでファイバー先端の分光器",
+   "orig": "Metafiber spectrometer enabled by TPP-printed volumetric freeform metasurfaces",
+   "s": "スペクトル再構成の精度をフィッシャー情報と結びつけ、二光子重合で印刷した体積型メタサーフェスで120 µm・分解能15 pmのファイバー分光器を示した（掲載ページの紹介文による）。",
+   "src": "Article",
+   "issue": "12月12日 オンライン掲載",
+   "d": "2026-12-12",
+   "url": "https://www.nature.com/articles/s41467-026-80140-4",
+   "k": [
+    "Metasurface",
+    "Optical spectrometer",
+    "Two-photon absorption"
+   ]
+  },
   {
    "d": "2026-12-11",
    "issue": "12月11日 オンライン掲載",
@@ -9,10 +44,92 @@
    "s": "リング共振器のそばに散乱体を2つ置くと、共鳴の分裂が反射にだけ現れる。調整できる効果で、光の経路制御やセンシングに使える。",
    "src": "Article",
    "t": "散乱体が生むリング共振器のモードカイラリティ",
-   "url": "https://www.nature.com/articles/s41467-026-79768-z"
+   "url": "https://www.nature.com/articles/s41467-026-79768-z",
+   "k": [
+    "Optical ring resonator",
+    "Exceptional point",
+    "Backscatter"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "ミリラジアン刻みのメタサーフェス角度多重化を観測",
+   "orig": "Experimental observation of milliradian-resolved metasurface angular multiplexing",
+   "s": "2枚のメタサーフェスを重ね、約2 mrad刻みの狭い角度範囲に121枚のホログラム像を符号化して切り替えた（掲載ページの紹介文による）。",
+   "src": "Article",
+   "issue": "12月9日 オンライン掲載",
+   "d": "2026-12-09",
+   "url": "https://www.nature.com/articles/s41467-026-80012-x",
+   "k": [
+    "Metasurface",
+    "Holography",
+    "Multiplexing"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "非局所メタサーフェス・キラリティ",
+   "t": "ニオブ酸リチウム非局所メタサーフェスで第二高調波のキラリティを連続制御",
+   "orig": "Continuous control of second-harmonic chirality through lithium niobate nonlocal metasurface",
+   "s": "キラルでないニオブ酸リチウムの非局所メタサーフェスで、ポンプ光の偏光を回すだけで第二高調波の円偏光の向きと度合いを連続的に変えた（掲載ページの紹介文による）。",
+   "src": "Article",
+   "issue": "12月7日 オンライン掲載",
+   "d": "2026-12-07",
+   "url": "https://www.nature.com/articles/s41467-026-80096-5",
+   "k": [
+    "Second-harmonic generation",
+    "Metasurface",
+    "Chirality (electromagnetism)"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "メタサーフェスを使った偏光LiDARで多次元の物体認識",
+   "orig": "Metasurface-empowered polarization LiDAR for multi-dimensional perception",
+   "s": "1台のLiDARで距離・速度・全ストークス偏光を測り、実物体と鏡像などの虚像を区別した（掲載ページの紹介文による）。",
+   "src": "Article",
+   "issue": "12月5日 オンライン掲載",
+   "d": "2026-12-05",
+   "url": "https://www.nature.com/articles/s41467-026-79950-3",
+   "k": [
+    "Lidar",
+    "Metasurface",
+    "Stokes parameters"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "オプトメカニクス",
+   "t": "光に強い量子基底状態にあるオプトメカニカル結晶",
+   "orig": "Optomechanical crystal in light-resilient quantum ground state",
+   "s": "熱的な接続を強めたオプトメカニカル結晶が、宙づりのナノビームよりレーザーによる熱雑音に強く量子基底状態を保つことを示した（掲載ページの紹介文による）。",
+   "src": "Article",
+   "issue": "12月2日 オンライン掲載",
+   "d": "2026-12-02",
+   "url": "https://www.nature.com/articles/s41467-026-79092-6",
+   "k": [
+    "Optomechanics",
+    "Photonic crystal",
+    "Ground state"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "可変メタサーフェス",
+   "t": "電気で切り替えられる可視光用の励起子メタ原子",
+   "orig": "Excitonic electrically tunable metaatoms for visible light",
+   "s": "脱ドープした共役ポリマーの励起子吸収が可視域で負の誘電率（光学的金属性）を生み、異方的ナノ構造が局在表面励起子ポラリトン共鳴を示す。小さなバイアスによる可逆ドープでこれを消せるため、消去・書き換え可能なホログラムを実現した。",
+   "src": "Article",
+   "issue": "11月25日 オンライン掲載",
+   "d": "2026-11-25",
+   "url": "https://www.nature.com/articles/s41467-026-79552-z",
+   "k": [
+    "Metasurface",
+    "Exciton-polariton",
+    "Conductive polymer"
+   ]
   }
- ],
- "latest": "2026-12-11",
- "tab": "ncomms",
- "updatedAt": "2026-12-11T20:00:00+09:00"
+ ]
 }

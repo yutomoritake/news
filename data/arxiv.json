@@ -1,5 +1,182 @@
 {
+ "tab": "arxiv",
+ "updatedAt": "2026-12-12T18:31:23+09:00",
+ "latest": "2026-12-11",
  "items": [
+  {
+   "rel": 2,
+   "kind": "BIC・開放系",
+   "t": "開放構造に閉じ込められた波を3つの整数で分類する「周期表」",
+   "orig": "A periodic table of waves trapped in open structures",
+   "s": "構造の対称性と、その周波数で開いている放射チャネルから決まる3つの整数で、放射しない閉じ込め波が満たすべき条件の数を整理し、最も単純な10区画の表にまとめた。実験済み2区画・計算済み5区画に加え、空白3区画を含む8区画の実現構造を予測し、全波動計算と時間変調共振器模型で裏づけた。",
+   "src": "physics.optics · new",
+   "issue": "12月11日 の新着",
+   "d": "2026-12-11",
+   "url": "https://arxiv.org/abs/2612.15878",
+   "k": [
+    "Bound state in the continuum",
+    "Group theory",
+    "Scattering"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "BIC・理論",
+   "t": "群論的ハミルトニアンでBICのQ値スケーリング則を統一する",
+   "orig": "Group-theoretical Hamiltonian framework for Q-factor scaling and classification of bound states in the continuum",
+   "s": "既約表現に適合した基底でハミルトニアンを書くと、構造の非対称性も面内波数も既約表現間の非対角結合として現れる。これにより別々に知られていたQ値のスケーリング則を「対称性の破れによる交差結合」という一つの機構で説明し、対称性保護BICと偶発的BICも区別できる。",
+   "src": "physics.optics · cross",
+   "issue": "12月11日 の新着",
+   "d": "2026-12-11",
+   "url": "https://arxiv.org/abs/2612.16672",
+   "k": [
+    "Bound state in the continuum",
+    "Q factor",
+    "Group representation"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "準固有モード・数値手法",
+   "t": "通常のFDTD計算から準固有モードと量子化した交換関係を得る",
+   "orig": "Quasinormal modes, regularized quasinormal modes and quantum commutators from ordinary FDTD simulations",
+   "s": "双極子励起のFDTD計算1回をハーモニック・インバージョンとグリーン関数の留数で解析し、固有値ソルバーなしで規格化された準固有モードを得る（正則化モードは追加2回の計算）。1次元系と誘電体球で厳密解と一致し、3次元スラブ中のL3フォトニック結晶共振器では量子化理論がパーセル因子を調整パラメータなしで0.4%以内に再現した。",
+   "src": "physics.optics · new",
+   "issue": "12月11日 の新着",
+   "d": "2026-12-11",
+   "url": "https://arxiv.org/abs/2612.17266",
+   "k": [
+    "Quasinormal mode",
+    "Finite-difference time-domain method",
+    "Purcell effect"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "トポロジカルフォトニクス",
+   "t": "ハニカム型フォトニック結晶の界面モードの頑健性をスペクトルフローで示す",
+   "orig": "Spectral flow and stability of interface modes in honeycomb photonic crystals",
+   "s": "空間対称性を破ったハニカム結晶と時間反転対称性を破ったハニカム結晶の界面を境界積分方程式で解析し、共通バンドギャップを横切るスペクトルフローが±1（符号は時間反転を破る摂動で決まる）になることを示した。ホモトピー不変性から、エルミートで一様楕円型の摂動に対して界面モードが頑健であることを導く。",
+   "src": "physics.optics · new",
+   "issue": "12月11日 の新着",
+   "d": "2026-12-11",
+   "url": "https://arxiv.org/abs/2612.15927",
+   "k": [
+    "Topological photonics",
+    "Photonic crystal",
+    "Spectral flow"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "ポラリトン・フォトニック結晶",
+   "t": "遠方場で打ち消し合うナノ共振器で狭線幅の励起子ポラリトン",
+   "orig": "Subradiant Nanocavity Exciton-Polaritons",
+   "s": "単層MoSe2に結合したフォトニック結晶ナノ共振器で、場の符号が交互に変わるモードの遠方場での相殺により放射を抑えつつ励起子–光子結合を強めた。ポラリトン線幅は0.25 meVと一般的な2D励起子ポラリトンの約1/10で、1パルス約100アトジュールでの全光スイッチングを示した。",
+   "src": "physics.optics · new",
+   "issue": "12月11日 の新着",
+   "d": "2026-12-11",
+   "url": "https://arxiv.org/abs/2612.15919",
+   "k": [
+    "Exciton-polariton",
+    "Photonic crystal",
+    "Molybdenum diselenide"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタマテリアル・光学力",
+   "t": "異方性ENZ多孔質メタマテリアルで光学力の向きと捕捉位置を切り替える",
+   "orig": "Tunable Optical Forces in Anisotropic ENZ Pore Metamaterials",
+   "s": "多孔質ITOメタマテリアルのENZ領域内外で、プラズモンに変調された共振モードが誘電体ナノ粒子にはたらく光学力を形づくる。波長・偏光・入射角で引力と斥力を切り替え捕捉位置を動かせることを、マクスウェル応力テンソル計算で示した。",
+   "src": "physics.optics · new",
+   "issue": "12月11日 の新着",
+   "d": "2026-12-11",
+   "url": "https://arxiv.org/abs/2612.15744",
+   "k": [
+    "Metamaterial",
+    "Optical tweezers",
+    "Indium tin oxide"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "非局所光学",
+   "t": "空間分散をもつ板ではスネルの法則が破れる",
+   "orig": "Breakdown of Snell's law with spatially dispersive materials",
+   "s": "空間分散をもつ誘電体板を通る細い光束は平行に出ず、発散する複数の光束に分かれてスネルの法則の予測から外れる。その起源を解析し、板が十分厚いか光束より十分薄い場合にだけ法則が厳密に成り立つことを示した。",
+   "src": "physics.optics · new",
+   "issue": "12月11日 の新着",
+   "d": "2026-12-11",
+   "url": "https://arxiv.org/abs/2612.15540",
+   "k": [
+    "Snell's law",
+    "Spatial dispersion"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス・吸収",
+   "t": "吸収しないInPメタサーフェスで平坦なInGaAsの通信波長吸収を約90%に",
+   "orig": "Broadband Absorption at Telecom Wavelengths in Planar InGaAs by Monolithically Integrated Nonabsorbing InP Metasurface",
+   "s": "平坦なInGaAs層上に吸収しないInPナノピラーを並べ、反射低減と漏洩・準導波モードへの結合で、1.55 µmの吸収を素の1 µm層の約40%から約87%に高め、1.25–1.65 µmで平均90±5%を得た。",
+   "src": "physics.optics · new",
+   "issue": "12月11日 の新着",
+   "d": "2026-12-11",
+   "url": "https://arxiv.org/abs/2612.15813",
+   "k": [
+    "Metasurface",
+    "Indium gallium arsenide",
+    "Photodetector"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "構造化光",
+   "t": "レーザーパルスの回折は必然的に時空間渦を伴う",
+   "orig": "The diffraction of laser pulses is inherently mediated by space-time vortices",
+   "s": "超短パルスの色に依存する回折だけで、意図的な時空間結合なしに時空間光渦が生じることを焦点場の解析近似で示し、瞳の空間構造から特異点の位置と電荷を求めた。瞳の設計で高次の電荷や時空間のリンク・結び目も作れる。",
+   "src": "physics.optics · new",
+   "issue": "12月11日 の新着",
+   "d": "2026-12-11",
+   "url": "https://arxiv.org/abs/2612.16468",
+   "k": [
+    "Optical vortex",
+    "Ultrashort pulse",
+    "Diffraction"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "プラズモニクス",
+   "t": "プラズモニックナノ共振器で量子ドットのトリオンを反ストークス励起",
+   "orig": "Nanocavity-enabled anti-Stokes initialisation of trions in quantum dots",
+   "s": "プラズモニックナノ共振器中のCdSe/CdS量子ドットで、励起子より最大400 meV低い光で励起しても反ストークス発光が出ることを観測した。励起子下360 meVの狭い励起共鳴、線形のパワー依存、速い減衰から、表面準位を経てトリオン様状態に入る経路を提案した。",
+   "src": "cond-mat.mes-hall · new",
+   "issue": "12月11日 の新着",
+   "d": "2026-12-11",
+   "url": "https://arxiv.org/abs/2612.17341",
+   "k": [
+    "Quantum dot",
+    "Plasmonics",
+    "Photoluminescence"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "集団放射",
+   "t": "強いホッピングをもつ原子鎖での多体亜放射の時間発展",
+   "orig": "Kinetics of many-body subradiance in atom chains with strong hopping",
+   "s": "サブ波長間隔のN個の二準位原子鎖を数値計算し、約0.89N個の光子が寿命の2–2.6倍以内に放出され、その後の亜放射崩壊は指数が約0.42から1/2へ向かうほぼべき乗則になることを示した。",
+   "src": "physics.optics · cross",
+   "issue": "12月11日 の新着",
+   "d": "2026-12-11",
+   "url": "https://arxiv.org/abs/2612.16374",
+   "k": [
+    "Superradiance",
+    "Spontaneous emission"
+   ]
+  },
   {
    "d": "2026-12-10",
    "issue": "12月10日 の新着",
@@ -9,7 +186,12 @@
    "s": "フォトニック結晶スラブのBIC近傍でBlochモードのQ値がどう発散するかは、V点近傍の単位セルの放射強度の振る舞いと一致し、BIC自身の情報から読み取れると示した。",
    "src": "physics.optics · new",
    "t": "BIC近傍のQ値の漸近スケーリングを多重極放射から読む",
-   "url": "https://arxiv.org/abs/2612.14624"
+   "url": "https://arxiv.org/abs/2612.14624",
+   "k": [
+    "Bound state in the continuum",
+    "Q factor",
+    "Multipole expansion"
+   ]
   },
   {
    "d": "2026-12-10",
@@ -20,7 +202,12 @@
    "s": "ブリルアンゾーンの折り畳みで生じるquasi-BICをWS2のA励起子と結合させ、246.5 meVのラビ分裂と、臨界結合での吸収0.5を得た。",
    "src": "physics.optics · 改訂版",
    "t": "バルクWS2メタサーフェスで励起子とゾーン折り畳み由来のquasi-BICが臨界結合",
-   "url": "https://arxiv.org/abs/2610.20103"
+   "url": "https://arxiv.org/abs/2610.20103",
+   "k": [
+    "Exciton-polariton",
+    "Bound state in the continuum",
+    "Tungsten disulfide"
+   ]
   },
   {
    "d": "2026-12-10",
@@ -31,7 +218,12 @@
    "s": "位相型メタサーフェスや回折光学で厳密な自己結像条件を満たし、高NAで多数の面にわたるサブミクロンのスポットの軸方向配列をつくる。",
    "src": "physics.optics · new",
    "t": "非近軸のモンゴメリー効果でサブミクロンのスポット配列をつくる",
-   "url": "https://arxiv.org/abs/2612.13938"
+   "url": "https://arxiv.org/abs/2612.13938",
+   "k": [
+    "Talbot effect",
+    "Metasurface",
+    "Numerical aperture"
+   ]
   },
   {
    "d": "2026-12-10",
@@ -42,7 +234,12 @@
    "s": "回折で多重化したチャネルを使い、エッジ検出やノイズ除去などの畳み込みを明視野像と同時に行う。",
    "src": "physics.optics · new",
    "t": "1枚のメタサーフェスチップで画像処理を並列に実行",
-   "url": "https://arxiv.org/abs/2612.14644"
+   "url": "https://arxiv.org/abs/2612.14644",
+   "k": [
+    "Metasurface",
+    "Optical computing",
+    "Image processing"
+   ]
   },
   {
    "d": "2026-12-10",
@@ -53,7 +250,12 @@
    "s": "レーザーで印刷した種ナノ共振器で空中のミー共鳴を励起して空洞共振器を育て、220〜800 nmの分光符号化を単一材料で実現。",
    "src": "physics.optics · 改訂版",
    "t": "空洞共鳴を使うフェムト秒レーザー印刷で深紫外〜近赤外の分散デバイス",
-   "url": "https://arxiv.org/abs/2603.22034"
+   "url": "https://arxiv.org/abs/2603.22034",
+   "k": [
+    "Mie scattering",
+    "Femtosecond laser",
+    "Ultraviolet"
+   ]
   },
   {
    "d": "2026-12-10",
@@ -64,10 +266,12 @@
    "s": "2次元・3次元の光学メタマテリアルでスピン1/2粒子の振る舞いをブレーン模型として模擬するための光学計量の仮定を提案。",
    "src": "physics.optics · new",
    "t": "回転するメタマテリアル・ブレーン",
-   "url": "https://arxiv.org/abs/2612.14965"
+   "url": "https://arxiv.org/abs/2612.14965",
+   "k": [
+    "Metamaterial",
+    "Brane",
+    "Spin-½"
+   ]
   }
- ],
- "latest": "2026-12-10",
- "tab": "arxiv",
- "updatedAt": "2026-12-11T22:30:00+09:00"
+ ]
 }

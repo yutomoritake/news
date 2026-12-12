@@ -1,4 +1,7 @@
 {
+ "tab": "reviews",
+ "updatedAt": "2026-12-12T18:31:23+09:00",
+ "latest": "2026-12-02",
  "items": [
   {
    "d": "2026-12-02",
@@ -9,7 +12,54 @@
    "s": "Nature Reviews Physicsの最近の号に掲載されたレビュー（Que、Rebanal、Di Bernardoら）。",
    "src": "Nature Reviews Physics",
    "t": "量子物質における励起子秩序",
-   "url": "https://www.nature.com/natrevphys/"
+   "url": "https://www.nature.com/natrevphys/",
+   "k": [
+    "Excitonic insulator",
+    "Exciton"
+   ]
+  },
+  {
+   "kind": "宇宙物理・暗黒物質",
+   "t": "超軽量暗黒物質の進展と現在の制約（レビュー）",
+   "orig": "Ultralight dark matter: Progress and current constraints",
+   "s": "非常に軽いボソン暗黒物質について、理論・シミュレーション・観測からの制約をまとめたレビュー。",
+   "src": "Rev. Mod. Phys. 98, 045003",
+   "issue": "Reviews of Modern Physics 2026年11月",
+   "d": "2026-11-30",
+   "url": "https://journals.aps.org/rmp/abstract/10.1103/j9ly-b6q3",
+   "k": [
+    "Fuzzy cold dark matter",
+    "Dark matter"
+   ]
+  },
+  {
+   "kind": "原子核・計測",
+   "t": "医療と基礎物理のための同位体（コロキウム）",
+   "orig": "Colloquium: Isotopes for medicine and fundamental physics",
+   "s": "同位体の分離・検出法と、医療や量子的な検証実験での利用を紹介する。",
+   "src": "Rev. Mod. Phys. 98, 041001（Colloquium）",
+   "issue": "Reviews of Modern Physics 2026年11月",
+   "d": "2026-11-18",
+   "url": "https://journals.aps.org/rmp/abstract/10.1103/lsdy-ml45",
+   "k": [
+    "Isotope separation",
+    "Nuclear medicine"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "光コンピューティング",
+   "t": "100万スピンへ向かう光イジングマシン（レビュー）",
+   "orig": "Photonic Ising machines towards and beyond a million spins",
+   "s": "光イジングマシンを100万スピン規模に拡張するための構成とアルゴリズムの課題を検討するレビュー。",
+   "src": "Review",
+   "issue": "Nature Reviews Physics 2026年11月",
+   "d": "2026-11-19",
+   "url": "https://www.nature.com/articles/s42254-026-01010-y",
+   "k": [
+    "Ising model",
+    "Optical computing"
+   ]
   },
   {
    "d": "2026-11-16",
@@ -19,10 +69,140 @@
    "s": "暗黒物質粒子の探索は空振りが続くが、その発想がどう生まれ、今の探索をどう形づくっているかを振り返るPerspective。",
    "src": "Nature Reviews Physics · Perspective",
    "t": "ニュートリノと粒子暗黒物質の起源",
-   "url": "https://www.nature.com/natrevphys/articles?type=perspective&year=2026"
+   "url": "https://www.nature.com/natrevphys/articles?type=perspective&year=2026",
+   "k": [
+    "Neutrino",
+    "Dark matter"
+   ]
+  },
+  {
+   "kind": "流体力学",
+   "t": "スケールを越えた流れの粘性変化（レビュー）",
+   "orig": "Viscosity variation in fluid flows across scales",
+   "s": "粘性が空間的・時間的に変わると流れがどう変わるかを、微生物からマントルまで概観する。",
+   "src": "Rev. Mod. Phys. 98, 045002",
+   "issue": "Reviews of Modern Physics 2026年10月",
+   "d": "2026-10-26",
+   "url": "https://journals.aps.org/rmp/abstract/10.1103/dj2s-sj4t",
+   "k": [
+    "Viscosity",
+    "Fluid dynamics"
+   ]
+  },
+  {
+   "kind": "宇宙論",
+   "t": "初期の物質優勢期によるスカラー誘導重力波の増幅（ポルターガイスト機構）",
+   "orig": "Poltergeist mechanism: Enhancement of scalar-induced gravitational waves with early matter-dominated era",
+   "s": "初期宇宙の物質優勢期が急に終わると、スカラー揺らぎが誘導する重力波が増幅される仕組みを解説する。",
+   "src": "Rev. Mod. Phys. 98, 045001",
+   "issue": "Reviews of Modern Physics 2026年10月",
+   "d": "2026-10-07",
+   "url": "https://journals.aps.org/rmp/abstract/10.1103/ddx9-p8rm",
+   "k": [
+    "Primordial gravitational wave",
+    "Matter-dominated era"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "物性・量子幾何",
+   "t": "凝縮系の量子幾何現象（レビュー）",
+   "orig": "Quantum geometry phenomena in condensed matter systems",
+   "s": "量子計量とベリー曲率が固体の多体現象をどう決めるかを概観するレビュー。光学的な応答やバンド幾何の考え方は人工波動系にも通じる。",
+   "src": "Rev. Mod. Phys. 98, 035005",
+   "issue": "Reviews of Modern Physics 2026年9月",
+   "d": "2026-09-22",
+   "url": "https://journals.aps.org/rmp/abstract/10.1103/f78t-ky69",
+   "k": [
+    "Quantum geometric tensor",
+    "Berry phase"
+   ]
+  },
+  {
+   "kind": "高圧物理",
+   "t": "惑星内部を実験室で探る（コロキウム）",
+   "orig": "Colloquium: Laboratory exploration of planetary interiors",
+   "s": "惑星内部の超高圧をレーザーやパルスパワーで再現する実験を紹介する。",
+   "src": "Rev. Mod. Phys. 98, 031004（Colloquium）",
+   "issue": "Reviews of Modern Physics 2026年9月",
+   "d": "2026-09-30",
+   "url": "https://journals.aps.org/rmp/abstract/10.1103/nft2-txrm",
+   "k": [
+    "High pressure",
+    "Planetary core"
+   ]
+  },
+  {
+   "kind": "気候物理",
+   "t": "真鍋氏による地球温暖化のシミュレーションと理解（コロキウム）",
+   "orig": "Colloquium: Manabe's legacy of simulating and understanding global warming",
+   "s": "真鍋淑郎氏が築いた階層的な気候モデルと、それが予測した温暖化のパターンをたどる。",
+   "src": "Rev. Mod. Phys. 98, 031003（Colloquium）",
+   "issue": "Reviews of Modern Physics 2026年9月",
+   "d": "2026-09-28",
+   "url": "https://journals.aps.org/rmp/abstract/10.1103/mfpg-3th9",
+   "k": [
+    "Syukuro Manabe",
+    "Climate model",
+    "Global warming"
+   ]
+  },
+  {
+   "kind": "統計物理",
+   "t": "意見動力学：統計物理とその先（レビュー）",
+   "orig": "Opinion dynamics: Statistical physics and beyond",
+   "s": "集団の意見が合意・分極・分断に至る過程のモデルとデータを概観する。",
+   "src": "Rev. Mod. Phys. 98, 035004",
+   "issue": "Reviews of Modern Physics 2026年9月",
+   "d": "2026-09-10",
+   "url": "https://journals.aps.org/rmp/abstract/10.1103/j1zg-ddqv",
+   "k": [
+    "Opinion dynamics",
+    "Sociophysics"
+   ]
+  },
+  {
+   "kind": "量子暗号",
+   "t": "実用的な量子鍵配送の安全性証明（レビュー）",
+   "orig": "Security proofs for practical QKD: Variations, techniques, gaps, and limitations",
+   "s": "デコイ状態量子鍵配送の安全性証明を整理し、その穴と限界を指摘する。",
+   "src": "Rev. Mod. Phys. 98, 035003",
+   "issue": "Reviews of Modern Physics 2026年9月",
+   "d": "2026-09-08",
+   "url": "https://journals.aps.org/rmp/abstract/10.1103/28rs-frmw",
+   "k": [
+    "Quantum key distribution",
+    "Decoy state"
+   ]
+  },
+  {
+   "kind": "多体物理",
+   "t": "原子気体と2次元半導体のポーラロン（レビュー）",
+   "orig": "Polarons in atomic gases and two-dimensional semiconductors",
+   "s": "極低温気体と原子層半導体のポーラロン物理を比較するレビュー。",
+   "src": "Rev. Mod. Phys. 98, 035002",
+   "issue": "Reviews of Modern Physics 2026年9月",
+   "d": "2026-09-02",
+   "url": "https://journals.aps.org/rmp/abstract/10.1103/4nng-bb9z",
+   "k": [
+    "Polaron",
+    "Ultracold atom",
+    "Transition metal dichalcogenide monolayers"
+   ]
+  },
+  {
+   "kind": "冷却分子",
+   "t": "強い双極子をもつ分子のボース・アインシュタイン凝縮（コロキウム）",
+   "orig": "Colloquium: Strongly dipolar molecular Bose-Einstein condensates: From few- to many-body physics",
+   "s": "強い双極子相互作用をもつ分子凝縮体の作り方と、少数系から多体系までの研究を紹介する。",
+   "src": "Rev. Mod. Phys. 98, 031002（Colloquium）",
+   "issue": "Reviews of Modern Physics 2026年8月",
+   "d": "2026-08-20",
+   "url": "https://journals.aps.org/rmp/abstract/10.1103/r55l-f93m",
+   "k": [
+    "Bose–Einstein condensate",
+    "Ultracold molecule"
+   ]
   }
- ],
- "latest": "2026-12-02",
- "tab": "reviews",
- "updatedAt": "2026-12-11T22:30:00+09:00"
+ ]
 }

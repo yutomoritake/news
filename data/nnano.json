@@ -1,4 +1,7 @@
 {
+ "tab": "nnano",
+ "updatedAt": "2026-12-12T18:31:23+09:00",
+ "latest": "2026-12-11",
  "items": [
   {
    "d": "2026-12-04",
@@ -9,7 +12,120 @@
    "s": "メタサーフェスの折り返しバンドを途中で切ることで競合するモードを抑え、単一モードで指向性のあるレージングを得た。",
    "src": "Article",
    "t": "折り返しバンドの打ち切りで単一モード・指向性のメタサーフェスレージング",
-   "url": "https://www.nature.com/articles/s41565-026-02342-7"
+   "url": "https://www.nature.com/articles/s41565-026-02342-7",
+   "k": [
+    "Metasurface",
+    "Bound state in the continuum",
+    "Laser"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "量子センシング",
+   "t": "分子スピンが表面に現れる（解説）",
+   "orig": "Molecular spins come to the surface",
+   "s": "hBN上のペンタセン集合体が光でスピンを読み書きでき、長いコヒーレンスを保つことで、センサーと試料の近さとコヒーレンスの両立という難題を避けた研究の解説。",
+   "src": "News & Views",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-09",
+   "url": "https://www.nature.com/articles/s41565-026-02344-5",
+   "k": [
+    "Pentacene",
+    "Hexagonal boron nitride",
+    "Quantum sensor"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "量子センシング",
+   "t": "hBN表面に固定した分子スピン量子ビット",
+   "orig": "A surface-scaffolded molecular qubit",
+   "s": "hBN上のペンタセン分子スピン量子ビットが4 Kと室温で長いコヒーレンスを保ち、近くのスピンを高感度に検出できることを示した。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-09",
+   "url": "https://www.nature.com/articles/s41565-026-02324-9",
+   "k": [
+    "Spin qubit",
+    "Pentacene",
+    "Hexagonal boron nitride"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "量子センシング",
+   "t": "2次元hBN上で光学的に読み出せる分子スピン集団",
+   "orig": "Optically addressable molecular spin ensembles on two-dimensional hexagonal boron nitride",
+   "s": "hBN上のペンタセン分子スピン集団が室温まで光学的に安定で長いコヒーレンスを持ち、核スピンや磁性材料のナノスケール検出に使えることを示した。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-09",
+   "url": "https://www.nature.com/articles/s41565-026-02321-y",
+   "k": [
+    "Optically detected magnetic resonance",
+    "Hexagonal boron nitride",
+    "Pentacene"
+   ]
+  },
+  {
+   "kind": "化学",
+   "t": "集合の履歴がペプチドの触媒作用を決める（解説）",
+   "orig": "Assembly history shapes peptide catalysis",
+   "s": "同じ構成要素からできたペプチドナノファイバーでも、その場で集合したか、あらかじめ集合したものを加えたかで触媒の働きが変わることを示した研究の解説。",
+   "src": "News & Views",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-11",
+   "url": "https://www.nature.com/articles/s41565-026-02337-4",
+   "k": [
+    "Peptide",
+    "Catalysis",
+    "Self-assembly"
+   ]
+  },
+  {
+   "kind": "ナノ医療",
+   "t": "フッ素化ペプチドナノ粒子がビメンチン経由で細胞外タンパク質を分解へ導く",
+   "orig": "A fluoropeptide nanoparticle enables extracellular protein degradation through vimentin-mediated lysosomal trafficking",
+   "s": "ビメンチンに富むタンパク質層をまとったナノ粒子が、病気に関わる細胞外タンパク質をリソソームへ運んで分解させることを示した。がん治療への応用が見込まれる。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-11",
+   "url": "https://www.nature.com/articles/s41565-026-02355-2",
+   "k": [
+    "Vimentin",
+    "Lysosome",
+    "Targeted protein degradation"
+   ]
+  },
+  {
+   "kind": "電池材料",
+   "t": "無機アモルファス固体電解質の多面体ネットワーク",
+   "orig": "Halide–polyanion polyhedral networks in inorganic amorphous solid electrolyte solutions for lithium-based batteries",
+   "s": "ハロゲン化物とポリアニオンの多面体がつくるネットワークが、ナノスケールの構造とイオン輸送・力学特性を結びつけることを示し、全固体電池用電解質の設計指針を与えた。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-09",
+   "url": "https://www.nature.com/articles/s41565-026-02345-4",
+   "k": [
+    "Solid-state electrolyte",
+    "Solid-state battery",
+    "Amorphous solid"
+   ]
+  },
+  {
+   "kind": "光触媒",
+   "t": "磁場でランタノイド添加BaTaO2Nの海水分解光触媒を高める",
+   "orig": "Magnetic-field modulation of spin and charge in lanthanide-doped BaTaO2N for thermally assisted photocatalytic seawater splitting",
+   "s": "ランタノイドを添加した光触媒で、磁場をかけると海水からの水素生成が増え、磁気特性と電荷の振る舞いも変わることを示した。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-09",
+   "url": "https://www.nature.com/articles/s41565-026-02350-7",
+   "k": [
+    "Photocatalytic water splitting",
+    "Lanthanide",
+    "Seawater"
+   ]
   },
   {
    "d": "2026-12-04",
@@ -19,7 +135,11 @@
    "s": "ゲルマニウムのスピン量子ビットの集まり同士を、制御線を共有する電子の搬送路でつなぎ、もつれを分配した。モジュール型の量子計算機への一歩。",
    "src": "Article",
    "t": "共有制御のシャトリングでGeスピン量子ビット間にもつれを分配",
-   "url": "https://www.nature.com/articles/s41565-026-02319-6"
+   "url": "https://www.nature.com/articles/s41565-026-02319-6",
+   "k": [
+    "Spin qubit quantum computer",
+    "Quantum entanglement"
+   ]
   },
   {
    "d": "2026-12-04",
@@ -29,7 +149,11 @@
    "s": "ペプチドの繰り返しでαヘモリシンのナノポアを長くし、分子を長く留めて識別能力を上げた。",
    "src": "Article",
    "t": "βバレル型ナノポアを伸ばして分子の引き留めと分解能を向上",
-   "url": "https://www.nature.com/articles/s41565-026-02336-5"
+   "url": "https://www.nature.com/articles/s41565-026-02336-5",
+   "k": [
+    "Nanopore",
+    "Beta barrel"
+   ]
   },
   {
    "d": "2026-12-04",
@@ -39,7 +163,11 @@
    "s": "ペプチドのナノ繊維が反応の途中で構造を変え、新しい触媒活性を発揮する。",
    "src": "Article",
    "t": "反応で構造が変わるペプチドナノ繊維が適応的な触媒に",
-   "url": "https://www.nature.com/articles/s41565-026-02322-x"
+   "url": "https://www.nature.com/articles/s41565-026-02322-x",
+   "k": [
+    "Supramolecular chemistry",
+    "Peptide"
+   ]
   },
   {
    "d": "2026-12-02",
@@ -49,7 +177,11 @@
    "s": "CO2水素化のRu/TiO2触媒で、金属–担体相互作用を決めているのは幾何的な覆いではなく電子的な結合だと示した。",
    "src": "Article",
    "t": "金属と酸化物被膜の動的な電子結合が強い金属–担体相互作用を支配",
-   "url": "https://www.nature.com/articles/s41565-026-02341-8"
+   "url": "https://www.nature.com/articles/s41565-026-02341-8",
+   "k": [
+    "Strong metal-support interaction",
+    "Heterogeneous catalysis"
+   ]
   },
   {
    "d": "2026-12-02",
@@ -59,7 +191,12 @@
    "s": "ペプチド誘導体が腫瘍のミトコンドリア内で集まってパイロトーシスを起こし、抗腫瘍免疫を生む。",
    "src": "Article",
    "t": "ミトコンドリア内で自己集合するナノ粒子が抗腫瘍免疫を誘導",
-   "url": "https://www.nature.com/articles/s41565-026-02304-z"
+   "url": "https://www.nature.com/articles/s41565-026-02304-z",
+   "k": [
+    "Pyroptosis",
+    "Mitochondrion",
+    "Cancer immunotherapy"
+   ]
   },
   {
    "d": "2026-11-30",
@@ -69,7 +206,11 @@
    "s": "酸化還元活性なナノ粒子を電気的に自己集合させ、パルス列の情報を蓄えて処理できる材料をつくった。",
    "src": "Article",
    "t": "散逸的なニューロモーフィック材料の構造可塑性で時系列を処理",
-   "url": "https://www.nature.com/articles/s41565-026-02333-8"
+   "url": "https://www.nature.com/articles/s41565-026-02333-8",
+   "k": [
+    "Neuromorphic computing",
+    "Dissipative system"
+   ]
   },
   {
    "d": "2026-11-30",
@@ -79,10 +220,11 @@
    "s": "超分子材料でつくったデバイスが軽い加熱で柔らかくなり再び固まるため、炎症した皮膚からの計測がよくなった。",
    "src": "Article",
    "t": "固体と液体を行き来する素材で形に合わせられる生体電子デバイス",
-   "url": "https://www.nature.com/articles/s41565-026-02318-7"
+   "url": "https://www.nature.com/articles/s41565-026-02318-7",
+   "k": [
+    "Bioelectronics",
+    "Phase transition"
+   ]
   }
- ],
- "latest": "2026-12-04",
- "tab": "nnano",
- "updatedAt": "2026-12-11T20:00:00+09:00"
+ ]
 }
