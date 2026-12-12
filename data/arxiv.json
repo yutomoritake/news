@@ -1,0 +1,73 @@
+{
+ "items": [
+  {
+   "d": "2026-12-10",
+   "issue": "12月10日 の新着",
+   "kind": "BIC・フォトニック結晶",
+   "orig": "Asymptotic scaling of Q-factors near bound states in the continuum: A multipolar radiation perspective",
+   "rel": 2,
+   "s": "フォトニック結晶スラブのBIC近傍でBlochモードのQ値がどう発散するかは、V点近傍の単位セルの放射強度の振る舞いと一致し、BIC自身の情報から読み取れると示した。",
+   "src": "physics.optics · new",
+   "t": "BIC近傍のQ値の漸近スケーリングを多重極放射から読む",
+   "url": "https://arxiv.org/abs/2612.14624"
+  },
+  {
+   "d": "2026-12-10",
+   "issue": "12月10日 の新着",
+   "kind": "BIC・ポラリトン",
+   "orig": "Self-hybridized polariton critical coupling between excitons and Brillouin zone folding induced quasi-bound states in the continuum in bulk WS2 metasurfaces",
+   "rel": 2,
+   "s": "ブリルアンゾーンの折り畳みで生じるquasi-BICをWS2のA励起子と結合させ、246.5 meVのラビ分裂と、臨界結合での吸収0.5を得た。",
+   "src": "physics.optics · 改訂版",
+   "t": "バルクWS2メタサーフェスで励起子とゾーン折り畳み由来のquasi-BICが臨界結合",
+   "url": "https://arxiv.org/abs/2610.20103"
+  },
+  {
+   "d": "2026-12-10",
+   "issue": "12月10日 の新着",
+   "kind": "メタサーフェス・回折",
+   "orig": "Synthesis of sub-micron spot arrays via the non-paraxial Montgomery effect",
+   "rel": 2,
+   "s": "位相型メタサーフェスや回折光学で厳密な自己結像条件を満たし、高NAで多数の面にわたるサブミクロンのスポットの軸方向配列をつくる。",
+   "src": "physics.optics · new",
+   "t": "非近軸のモンゴメリー効果でサブミクロンのスポット配列をつくる",
+   "url": "https://arxiv.org/abs/2612.13938"
+  },
+  {
+   "d": "2026-12-10",
+   "issue": "12月10日 の新着",
+   "kind": "メタサーフェス応用",
+   "orig": "Versatile Parallel Image Processing with Single-Chip Optical Processor",
+   "rel": 1,
+   "s": "回折で多重化したチャネルを使い、エッジ検出やノイズ除去などの畳み込みを明視野像と同時に行う。",
+   "src": "physics.optics · new",
+   "t": "1枚のメタサーフェスチップで画像処理を並列に実行",
+   "url": "https://arxiv.org/abs/2612.14644"
+  },
+  {
+   "d": "2026-12-10",
+   "issue": "12月10日 の新着",
+   "kind": "ミー共鳴・加工",
+   "orig": "Mie-lithography: void-resonance-assisted femtosecond laser printing for deep-ultraviolet to near-infrared nano dispersion devices",
+   "rel": 1,
+   "s": "レーザーで印刷した種ナノ共振器で空中のミー共鳴を励起して空洞共振器を育て、220〜800 nmの分光符号化を単一材料で実現。",
+   "src": "physics.optics · 改訂版",
+   "t": "空洞共鳴を使うフェムト秒レーザー印刷で深紫外〜近赤外の分散デバイス",
+   "url": "https://arxiv.org/abs/2603.22034"
+  },
+  {
+   "d": "2026-12-10",
+   "issue": "12月10日 の新着",
+   "kind": "メタマテリアル理論",
+   "orig": "Spinning metamaterial branes",
+   "rel": 1,
+   "s": "2次元・3次元の光学メタマテリアルでスピン1/2粒子の振る舞いをブレーン模型として模擬するための光学計量の仮定を提案。",
+   "src": "physics.optics · new",
+   "t": "回転するメタマテリアル・ブレーン",
+   "url": "https://arxiv.org/abs/2612.14965"
+  }
+ ],
+ "latest": "2026-12-10",
+ "tab": "arxiv",
+ "updatedAt": "2026-12-11T22:30:00+09:00"
+}

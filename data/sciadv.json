@@ -1,0 +1,28 @@
+{
+ "items": [
+  {
+   "d": "2026-12-09",
+   "issue": "Vol. 12 No. 50（12月9日号）",
+   "kind": "BIC・ポラリトン",
+   "orig": "Enhanced light-matter coupling and nonlinearities of moiré excitons from a bound state in the continuum",
+   "rel": 2,
+   "s": "モアレヘテロ構造の励起子を連続体中の束縛状態（BIC）の光モードと組み合わせて強結合を実現。単層より大きい密度依存シフトを観測し、低電力のポラリトン回路への道を示した。",
+   "src": "Research Article",
+   "t": "BICを使ってモアレ励起子の光との結合と非線形性を増強",
+   "url": "https://www.science.org/doi/10.1126/sciadv.aeh1594"
+  },
+  {
+   "d": "2026-12-04",
+   "issue": "Vol. 12 No. 49（12月4日号）",
+   "kind": "物性理論",
+   "orig": "Spin liquids in spin-1 pyrochlore magnets: Nematic Coulomb phase, intrinsic spin glass, and its realization in NaCaNi2F7",
+   "s": "スピン1のパイロクロア磁性体で、ネマティックなクーロン相や内在的なスピングラスを論じ、NaCaNi2F7での実現を示す。",
+   "src": "Research Article",
+   "t": "スピン1パイロクロア磁性体のスピン液体：ネマティッククーロン相とNaCaNi2F7",
+   "url": "https://www.science.org/doi/10.1126/sciadv.aec1947"
+  }
+ ],
+ "latest": "Vol. 12 No. 50",
+ "tab": "sciadv",
+ "updatedAt": "2026-12-11T20:00:00+09:00"
+}

@@ -1,0 +1,28 @@
+{
+ "items": [
+  {
+   "d": "2026-12-02",
+   "issue": "Nature Reviews Physics（最近の号）",
+   "kind": "物性",
+   "orig": "Excitonic order in quantum materials",
+   "rel": 1,
+   "s": "Nature Reviews Physicsの最近の号に掲載されたレビュー（Que、Rebanal、Di Bernardoら）。",
+   "src": "Nature Reviews Physics",
+   "t": "量子物質における励起子秩序",
+   "url": "https://www.nature.com/natrevphys/"
+  },
+  {
+   "d": "2026-11-16",
+   "issue": "Nature Reviews Physics 2026年11月",
+   "kind": "素粒子・科学史",
+   "orig": "Neutrinos and the origins of particle dark matter",
+   "s": "暗黒物質粒子の探索は空振りが続くが、その発想がどう生まれ、今の探索をどう形づくっているかを振り返るPerspective。",
+   "src": "Nature Reviews Physics · Perspective",
+   "t": "ニュートリノと粒子暗黒物質の起源",
+   "url": "https://www.nature.com/natrevphys/articles?type=perspective&year=2026"
+  }
+ ],
+ "latest": "2026-12-02",
+ "tab": "reviews",
+ "updatedAt": "2026-12-11T22:30:00+09:00"
+}

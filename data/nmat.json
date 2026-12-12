@@ -1,0 +1,57 @@
+{
+ "items": [
+  {
+   "d": "2026-12-04",
+   "issue": "12月 オンライン掲載",
+   "kind": "量子物質",
+   "orig": "Room-temperature quantum entanglement in a van der Waals material",
+   "s": "hBN中の電子スピンと近くの核スピンの強い結合を使い、室温でのもつれ、長寿命の量子メモリ、交流磁場センシングの向上を示した。",
+   "src": "Article",
+   "t": "六方晶窒化ホウ素で室温の量子もつれ",
+   "url": "https://www.nature.com/articles/s41563-026-02805-1"
+  },
+  {
+   "d": "2026-12-04",
+   "issue": "12月 オンライン掲載",
+   "kind": "量子物質",
+   "orig": "Quantum entanglement in two-dimensional materials",
+   "s": "hBN中の電子スピンと近くの炭素13核のもつれを扱った上の論文の解説。",
+   "src": "News & Views",
+   "t": "2次元物質での量子もつれ（解説）",
+   "url": "https://www.nature.com/articles/s41563-026-02807-z"
+  },
+  {
+   "d": "2026-12-04",
+   "issue": "12月 オンライン掲載",
+   "kind": "バイオエレクトロニクス",
+   "orig": "Photopolymerization-based in vivo printing of organic bioelectronics",
+   "s": "近赤外光で生分解性の電子デバイスを体内で印刷し、手術なしでリアルタイム計測を実現した。",
+   "src": "Article",
+   "t": "近赤外光の光重合で体内に有機生体電子デバイスを印刷",
+   "url": "https://www.nature.com/articles/s41563-026-02809-x"
+  },
+  {
+   "d": "2026-12-04",
+   "issue": "12月 オンライン掲載",
+   "kind": "高分子",
+   "orig": "When polymers learn to adapt",
+   "s": "ひずみや化学的な合図に応じて網目を組み替え、強くなる適応型高分子ネットワークの解説。",
+   "src": "News & Views",
+   "t": "変形や化学刺激に応じて組み変わり強くなる高分子（解説）",
+   "url": "https://www.nature.com/articles/s41563-026-02836-8"
+  },
+  {
+   "d": "2026-12-03",
+   "issue": "12月 オンライン掲載",
+   "kind": "生体材料",
+   "orig": "Programmable assembly of living materials via microbial consortia",
+   "s": "カプセルに入れた微生物群を融合させ、区画分けされた生きた材料をつくる。パターン形成や植物による浄化に使える。",
+   "src": "Article",
+   "t": "微生物の集団をつなげて生きた材料をプログラム組み立て",
+   "url": "https://www.nature.com/articles/s41563-026-02810-4"
+  }
+ ],
+ "latest": "2026-12-04",
+ "tab": "nmat",
+ "updatedAt": "2026-12-11T20:00:00+09:00"
+}

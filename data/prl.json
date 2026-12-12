@@ -1,0 +1,57 @@
+{
+ "items": [
+  {
+   "d": "2026-12-02",
+   "issue": "Vol. 137 Issue 23（12月第1週）",
+   "kind": "物性",
+   "orig": "Chiral Surface Phonons",
+   "s": "NaCl(001)の最表層で、ブリルアンゾーン内のフォノンの左右の利きをマップした研究（Pols & Spaldin）。表紙にも選ばれた。",
+   "src": "Editors' Suggestion（表紙）",
+   "t": "表面フォノンのカイラリティ（NaCl）",
+   "url": "https://journals.aps.org/prl/issues/137/23"
+  },
+  {
+   "d": "2026-12-01",
+   "issue": "Vol. 137 Issue 23（12月第1週）",
+   "kind": "光学",
+   "orig": "Three-Dimensional Optical Knots from Intensity Caustics",
+   "s": "新しいタイプの結び目状の光の構造で、微粒子を捕えて動かせることを示した。Physics誌でも紹介。",
+   "src": "Editors' Suggestion",
+   "t": "強度コースティクスからつくる3次元の光の結び目",
+   "url": "https://journals.aps.org/prl/issues/137/23"
+  },
+  {
+   "d": "2026-12-08",
+   "issue": "Vol. 137 Issue 23（12月第1週）",
+   "kind": "光検出器",
+   "orig": "Tiny Detector Has Triple Vision（Physics誌の紹介記事）",
+   "s": "単一の微小検出器と機械学習を組み合わせて、光の明るさ・色・偏光を決められる。",
+   "src": "Editors' Suggestion",
+   "t": "微小な検出器1つで光の明るさ・色・偏光を同時に判定",
+   "url": "https://journals.aps.org/prl/"
+  },
+  {
+   "d": "2026-11-30",
+   "issue": "Vol. 137 Issue 23（12月第1週）",
+   "kind": "原子核・計測",
+   "orig": "Solid-State Nuclear Clock Based on VUV Absorption Spectroscopy of Th229",
+   "s": "Th229の原子核遷移を固体中で吸収分光して時計にする研究。Physics誌でも紹介。",
+   "src": "Editors' Suggestion",
+   "t": "Th229の真空紫外吸収分光による固体原子核時計",
+   "url": "https://journals.aps.org/prl/issues/137/23"
+  },
+  {
+   "d": "2026-12-01",
+   "issue": "Vol. 137 Issue 23（12月第1週）",
+   "kind": "原子・量子",
+   "orig": "Experimental Demonstration of the Timelike Unruh Effect with a Trapped-Ion System",
+   "s": "実現不可能な加速度が必要とされてきた現象を、イオンの内部の時計を変調することで再現した。Physics誌でも紹介。",
+   "src": "Editors' Suggestion",
+   "t": "トラップイオンで時間的ウンルー効果を実証",
+   "url": "https://journals.aps.org/prl/issues/137/23"
+  }
+ ],
+ "latest": "Vol. 137 Issue 23",
+ "tab": "prl",
+ "updatedAt": "2026-12-11T19:50:00+09:00"
+}

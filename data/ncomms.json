@@ -1,0 +1,18 @@
+{
+ "items": [
+  {
+   "d": "2026-12-11",
+   "issue": "12月11日 オンライン掲載",
+   "kind": "非エルミート光学",
+   "orig": "Scattering-induced mode chirality in ring resonators",
+   "rel": 2,
+   "s": "リング共振器のそばに散乱体を2つ置くと、共鳴の分裂が反射にだけ現れる。調整できる効果で、光の経路制御やセンシングに使える。",
+   "src": "Article",
+   "t": "散乱体が生むリング共振器のモードカイラリティ",
+   "url": "https://www.nature.com/articles/s41467-026-79768-z"
+  }
+ ],
+ "latest": "2026-12-11",
+ "tab": "ncomms",
+ "updatedAt": "2026-12-11T20:00:00+09:00"
+}

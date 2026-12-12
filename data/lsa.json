@@ -1,0 +1,37 @@
+{
+ "items": [
+  {
+   "d": "2026-12-07",
+   "issue": "12月 オンライン掲載",
+   "kind": "光集積",
+   "orig": "Towards high-quality heterogeneous photonic integration",
+   "s": "単結晶のナノ膜をファンデルワールス集積すると本来の物性を保ったまま様々な光機能を組み合わせられる、という研究の解説。",
+   "src": "News & Views",
+   "t": "自立単結晶ナノ膜のファンデルワールス集積で異種光集積（解説）",
+   "url": "https://www.nature.com/subjects/optics-and-photonics"
+  },
+  {
+   "d": "2026-12-07",
+   "issue": "12月 オンライン掲載",
+   "kind": "マイクロコム",
+   "orig": "Leashed solitons let one microcomb act as two",
+   "s": "1つのマイクロコムを2つ分として使うソリトンの研究の解説。",
+   "src": "News & Views",
+   "t": "つながれたソリトンで1つのマイクロコムを2つとして働かせる（解説）",
+   "url": "https://www.nature.com/subjects/optics-and-photonics"
+  },
+  {
+   "d": "2026-12-04",
+   "issue": "12月 オンライン掲載",
+   "kind": "量子光学・構造化光",
+   "orig": "Entanglement sets skyrmionic topology in motion",
+   "s": "光の量子スキルミオンのトポロジーともつれの関係を扱った研究の解説。",
+   "src": "News & Views",
+   "t": "もつれがスキルミオンのトポロジーを動かす（解説）",
+   "url": "https://www.nature.com/subjects/physics"
+  }
+ ],
+ "latest": "2026-12-07",
+ "tab": "lsa",
+ "updatedAt": "2026-12-11T20:00:00+09:00"
+}

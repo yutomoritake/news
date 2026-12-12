@@ -1,0 +1,107 @@
+{
+ "items": [
+  {
+   "d": "2026-12-10",
+   "issue": "12月 オンライン掲載",
+   "kind": "量子通信",
+   "orig": "Long-distance coherent quantum communication network surpassing the repeaterless network capacity bound",
+   "s": "単一光子を飛ぶ量子ビットに使う位相コヒーレント方式で、ネットワークとして中継器なしの容量限界を上回る長距離通信を示した。",
+   "src": "Article",
+   "t": "中継器なし容量限界を超える長距離コヒーレント量子通信ネットワーク",
+   "url": "https://www.nature.com/articles/s41566-026-02060-5"
+  },
+  {
+   "d": "2026-12-07",
+   "issue": "12月 オンライン掲載",
+   "kind": "レーザー",
+   "orig": "Dynamic saturable absorber for low-pump-power, high-pulse-power mid-infrared Q-switched fibre lasers",
+   "s": "VO2の電子バンド構造を動的に変えて2.8μmで最大93.2%の変調深さを得た。電池駆動の持ち運べる試作機も作った。",
+   "src": "Article",
+   "t": "VO2の動的可飽和吸収体で低励起・高パルス出力の中赤外Qスイッチファイバーレーザー",
+   "url": "https://www.nature.com/articles/s41566-026-02052-5"
+  },
+  {
+   "d": "2026-12-07",
+   "issue": "12月 オンライン掲載",
+   "kind": "発光材料",
+   "orig": "Reversible and non-volatile photoluminescence modulation through cation migration in layered protonated GaN",
+   "s": "層間に残るCa2+を電場で動かし、2.45 eVと1.95 eVの2つの発光状態を可逆に長時間切り替えた。",
+   "src": "Article",
+   "t": "層状プロトン化GaNで、陽イオン移動による可逆・不揮発の発光切り替え",
+   "url": "https://www.nature.com/nphoton/"
+  },
+  {
+   "d": "2026-12-02",
+   "issue": "12月 オンライン掲載",
+   "kind": "ディスプレイ",
+   "orig": "Wafer-scale ultrahigh-efficiency InGaN red micro-light-emitting diodes with reversed efficiency size effect for microdisplays",
+   "s": "小さくするほど効率が上がる逆サイズ効果を示す赤色マイクロLEDを作り、0.39インチのマイクロディスプレイも試作した。",
+   "src": "Article",
+   "t": "ウエハースケールの超高効率InGaN赤色マイクロLED",
+   "url": "https://www.nature.com/nphoton/articles"
+  },
+  {
+   "d": "2026-12-08",
+   "issue": "12月 オンライン掲載",
+   "kind": "超高速物性",
+   "orig": "Buckling bands in a Mott insulator",
+   "s": "強いレーザーパルスが高次高調波を出しつつ電子相関を電場振動より短い時間で溶かし、その痕跡が高調波に残ることを解説。",
+   "src": "News & Views",
+   "t": "モット絶縁体の「ねじれるバンド」（解説）",
+   "url": "https://www.nature.com/nphoton/articles"
+  },
+  {
+   "d": "2026-11-25",
+   "issue": "11月 オンライン掲載",
+   "kind": "加速器・超高速",
+   "orig": "Laser-induced streaking of megaelectronvolt electrons in a liquid medium",
+   "s": "12月号の目玉の一つ。液体中を走る高エネルギー電子をレーザーストリーキングで捉えた。",
+   "src": "Article",
+   "t": "液体中のメガ電子ボルト電子をレーザーでストリーク計測",
+   "url": "https://www.nature.com/articles/s41566-026-02044-5"
+  },
+  {
+   "d": "2026-11-20",
+   "issue": "11月 オンライン掲載",
+   "kind": "量子計測",
+   "orig": "Quantum analogue-to-digital converter for phase estimation",
+   "s": "12月号の目玉の一つ。位相推定を量子的なAD変換として行う手法。",
+   "src": "Article",
+   "t": "位相推定のための量子アナログ・デジタル変換器",
+   "url": "https://www.nature.com/articles/s41566-026-02050-7"
+  },
+  {
+   "d": "2026-11-13",
+   "issue": "11月 オンライン掲載",
+   "kind": "超高速物性",
+   "orig": "High-harmonic generation during ultrafast melting of a Mott insulating state",
+   "s": "モット絶縁状態が光で溶ける途中に出る高次高調波を測った研究。上の解説記事の元論文。",
+   "src": "Article",
+   "t": "モット絶縁状態の超高速融解中の高次高調波発生",
+   "url": "https://www.nature.com/articles/s41566-026-02031-w"
+  },
+  {
+   "d": "2026-11-06",
+   "issue": "11月 オンライン掲載",
+   "kind": "光デバイス",
+   "orig": "All-optical thin-film lithium niobate memristor",
+   "s": "薄膜ニオブ酸リチウムで、光だけで動くメモリスタを実現した。",
+   "src": "Article",
+   "t": "全光型の薄膜ニオブ酸リチウム・メモリスタ",
+   "url": "https://www.nature.com/articles/s41566-026-02048-1"
+  },
+  {
+   "d": "2026-11-04",
+   "issue": "11月 オンライン掲載",
+   "kind": "発光デバイス",
+   "orig": "Pure-blue quantum-dot light-emitting diodes with minimal efficiency roll-off and high brightness",
+   "s": "高電流でも効率が落ちにくく明るい、純青色の量子ドットLEDを報告。",
+   "src": "Article",
+   "t": "効率低下が小さく高輝度な純青色量子ドットLED",
+   "url": "https://www.nature.com/articles/s41566-026-02041-8"
+  }
+ ],
+ "latest": "2026-12-10",
+ "tab": "nphoton",
+ "updatedAt": "2026-12-11T19:30:00+09:00"
+}

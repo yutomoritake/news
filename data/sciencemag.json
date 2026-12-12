@@ -1,0 +1,96 @@
+{
+ "items": [
+  {
+   "d": "2026-12-10",
+   "issue": "Vol. 394 No. 6829（12月10日号）",
+   "kind": "医学・神経",
+   "orig": "A tumor-to-brainstem circuit drives sympathetic outflow and myelopoiesis in BAP1-deficient cancers",
+   "s": "BAP1を欠くがんで、腫瘍・脳・体のあいだに悪性化を進める悪循環ができる仕組みを示した。リンク先は同号の解説記事（Perspective）。",
+   "src": "Research Article",
+   "t": "腫瘍から脳幹への神経回路が交感神経と骨髄造血を動かす",
+   "url": "https://www.science.org/doi/10.1126/science.aen3852"
+  },
+  {
+   "d": "2026-12-10",
+   "issue": "Vol. 394 No. 6829（12月10日号）",
+   "kind": "生化学",
+   "orig": "Coupling of electron-bifurcation modules powers aromatic ring reduction",
+   "s": "嫌気性生物がエネルギーを大量に要する芳香環の還元を、X字型のエネルギー地形でどう賄っているかを明らかにした。リンク先は解説記事。",
+   "src": "Research Article",
+   "t": "電子分岐モジュールの連結が芳香環の還元を駆動する",
+   "url": "https://www.science.org/doi/10.1126/science.aen2301"
+  },
+  {
+   "d": "2026-12-10",
+   "issue": "Vol. 394 No. 6829（12月10日号）",
+   "kind": "医学",
+   "orig": "Androgen deprivation induces prostate epithelial ferroptosis",
+   "s": "ホルモン療法のあと前立腺がん細胞が死ぬ、予想外の仕組みを示した。リンク先は解説記事。",
+   "src": "Research Article",
+   "t": "アンドロゲン除去で前立腺上皮にフェロトーシスが起きる",
+   "url": "https://www.science.org/doi/10.1126/science.aen3292"
+  },
+  {
+   "d": "2026-12-10",
+   "issue": "Vol. 394 No. 6829（12月10日号）",
+   "kind": "神経科学",
+   "orig": "Decoupling the molecular origins of epilepsy and cognitive dysfunction in mTORC1-mediated disease",
+   "s": "同じ遺伝子変異の下流で、発作と認知機能の障害が別々の経路から生じることを示した。リンク先は解説記事。",
+   "src": "Research Article",
+   "t": "mTORC1関連疾患で、てんかんと認知障害の分子的な起源を切り分ける",
+   "url": "https://www.science.org/doi/10.1126/science.aen2719"
+  },
+  {
+   "d": "2026-12-03",
+   "issue": "Vol. 394 No. 6828（12月3日号）",
+   "kind": "物理・計算",
+   "orig": "Compute-in-physics with a memristor dynamic system for combinatorial optimization",
+   "s": "メモリスタ素子のダイナミクスそのものを計算に使い、組合せ最適化問題を解く手法。",
+   "src": "Research Article",
+   "t": "メモリスタの動的システムで組合せ最適化を物理的に解く",
+   "url": "https://www.science.org/journal/science/research"
+  },
+  {
+   "d": "2026-12-03",
+   "issue": "Vol. 394 No. 6828（12月3日号）",
+   "kind": "材料",
+   "orig": "A universal platform for semiconducting hydrogels and circuits",
+   "s": "柔らかいハイドロゲルを半導体として使い、回路まで組める共通の作り方を示した。",
+   "src": "Research Article",
+   "t": "半導体ハイドロゲルと回路をつくる汎用的な手法",
+   "url": "https://www.science.org/journal/science/research"
+  },
+  {
+   "d": "2026-12-03",
+   "issue": "Vol. 394 No. 6828（12月3日号）",
+   "kind": "神経科学",
+   "orig": "Cephalopod brain expansion is driven by neurogenic organs outside the central nervous system",
+   "s": "イカやタコの大きな脳が、中枢神経系の外にある器官でつくられた神経細胞によって育つことを示した。",
+   "src": "Research Article",
+   "t": "頭足類の脳の大型化は中枢神経の外の神経新生器官が担う",
+   "url": "https://www.science.org/journal/science/research"
+  },
+  {
+   "d": "2026-12-03",
+   "issue": "Vol. 394 No. 6828（12月3日号）",
+   "kind": "考古学",
+   "s": "インドネシア東部のタニンバル諸島で見つかった2種のワラビーの遺骸から、人が100km以上の外洋を越えて生きたまま運んだことがわかった。資源の乏しい島への移住を支えた可能性がある。",
+   "src": "Research（表紙）",
+   "t": "4万2000年前、人は生きたワラビーを海を越えて島へ運んだ（表紙の研究）",
+   "url": "https://www.science.org/journal/science/research"
+  },
+  {
+   "d": "2026-12-03",
+   "issue": "Vol. 394 No. 6828（12月3日号）",
+   "kind": "進化生物学",
+   "orig": "A trove of antiviral TRIM family E3 ligases in reptiles",
+   "s": "爬虫類のゲノムに、ウイルスに対抗するTRIMファミリーのE3リガーゼが数多く見つかった。",
+   "src": "Research Article",
+   "t": "爬虫類に抗ウイルス性TRIM型E3リガーゼが大量にある",
+   "url": "https://www.science.org/journal/science/research"
+  }
+ ],
+ "latest": "Vol. 394 No. 6829",
+ "tab": "sciencemag",
+ "updatedAt": "2026-12-11T19:30:00+09:00"
+}

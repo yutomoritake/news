@@ -1,0 +1,237 @@
+{
+ "items": [
+  {
+   "d": "2026-12-09",
+   "issue": "12月9日 オンライン掲載",
+   "kind": "物理・物性",
+   "orig": "Electric and magnetic multipoles in g-wave altermagnet CrSb",
+   "s": "アルターマグネットCrSbの電気多極子と磁気多極子を実空間で直接とらえ、アルターマグネティズムの実空間での指紋を示した。",
+   "src": "Article",
+   "t": "g波アルターマグネットCrSbで電気・磁気の多極子を直接観測",
+   "url": "https://www.nature.com/articles/s41586-026-11344-3"
+  },
+  {
+   "d": "2026-12-09",
+   "issue": "12月9日 オンライン掲載",
+   "kind": "物理・アト秒",
+   "orig": "Attosecond interferometry of electron recollision in solutions",
+   "s": "高次高調波分光で、水・エタノール・水溶液の中での電子の再衝突のタイミングをアト秒スケールで測定した。",
+   "src": "Article",
+   "t": "溶液中の電子再衝突をアト秒干渉計で測る",
+   "url": "https://www.nature.com/articles/s41586-026-11387-6"
+  },
+  {
+   "d": "2026-12-09",
+   "issue": "12月9日 オンライン掲載",
+   "kind": "天文",
+   "orig": "Superbubble breakout shapes the Milky Way and the Radcliffe Wave",
+   "s": "3次元のダストマップから、恒星活動が銀河円盤を超泡に分けていることを示し、ラドクリフ波など近傍のガス構造の成因を説明しうるとした。",
+   "src": "Article",
+   "t": "超泡の噴出が天の川銀河とラドクリフ波を形づくる",
+   "url": "https://www.nature.com/articles/s41586-026-11364-z"
+  },
+  {
+   "d": "2026-12-09",
+   "issue": "12月9日 オンライン掲載",
+   "kind": "エネルギー",
+   "orig": "Perovskite/silicon tandem solar modules for automotive photovoltaics",
+   "s": "ワイドギャップのペロブスカイトを分子的に安定化する方法で、車載向けの高性能タンデムモジュールを実現した。",
+   "src": "Article",
+   "t": "車載用ペロブスカイト／シリコン・タンデム太陽電池モジュール",
+   "url": "https://www.nature.com/articles/s41586-026-11296-8"
+  },
+  {
+   "d": "2026-12-09",
+   "issue": "12月9日 オンライン掲載",
+   "kind": "デバイス",
+   "orig": "Microscopic light-emitting diode integration by fluidic self-assembly",
+   "s": "溶けたはんだの受け口を並べた基板に、流体中で微小LEDを自己組織的に配置し、過去最高の歩留まりを得た。",
+   "src": "Article",
+   "t": "流体中の自己組織化で微小LEDを基板に並べる",
+   "url": "https://www.nature.com/articles/s41586-026-11402-w"
+  },
+  {
+   "d": "2026-12-09",
+   "issue": "12月9日 オンライン掲載",
+   "kind": "化学",
+   "orig": "Diffusion-limited redox catalysis in covalently constrained protein interfaces",
+   "s": "ジスルフィドでつないだ銅中心をもつタンパク質を設計し、そのうち1種で拡散律速の速さの酸化還元触媒を実現した。",
+   "src": "Article",
+   "t": "共有結合で拘束したタンパク質界面で拡散律速の酸化還元触媒",
+   "url": "https://www.nature.com/articles/s41586-026-11414-6"
+  },
+  {
+   "d": "2026-12-09",
+   "issue": "12月9日 オンライン掲載",
+   "kind": "人類学",
+   "orig": "The oldest known elephant butchery event",
+   "s": "約260万年前のエチオピアで、人類がゾウの死骸のそばで石器を作り、他の肉食動物を退けながら解体していたことを示した。",
+   "src": "Article",
+   "t": "知られている最古のゾウ解体の痕跡",
+   "url": "https://www.nature.com/articles/s41586-026-11386-7"
+  },
+  {
+   "d": "2026-12-09",
+   "issue": "12月9日 オンライン掲載",
+   "kind": "生態学",
+   "orig": "The contribution of animal pollinators to world crops",
+   "s": "893件の研究のメタ解析で、動物による送粉が9割近い作物で収量か品質を高めていることがわかった。",
+   "src": "Article",
+   "t": "世界の作物への動物の送粉者の貢献",
+   "url": "https://www.nature.com/articles/s41586-026-11389-4"
+  },
+  {
+   "d": "2026-12-09",
+   "issue": "12月9日 オンライン掲載",
+   "kind": "疫学",
+   "orig": "Rapid global growth and intensification of dengue since 1990",
+   "s": "世界のデング熱の記録を再構成したところ、報告症例数は1990年から約34倍に増えていた。",
+   "src": "Article",
+   "t": "1990年以降、デング熱が世界で急拡大",
+   "url": "https://www.nature.com/articles/s41586-026-11419-1"
+  },
+  {
+   "d": "2026-12-09",
+   "issue": "12月9日 オンライン掲載",
+   "kind": "遺伝学",
+   "orig": "Lineages leading to European dog breeds diverged by the high Middle Ages",
+   "s": "51頭の古代犬のゲノムから欧州の犬種の起源をたどり、公式に認められる何世紀も前に成立していた犬種もあることを示した。",
+   "src": "Article",
+   "t": "欧州の犬種の系統は中世盛期までに分かれていた",
+   "url": "https://www.nature.com/articles/s41586-026-11383-w"
+  },
+  {
+   "d": "2026-12-09",
+   "issue": "12月9日 オンライン掲載",
+   "kind": "がん生物学",
+   "orig": "Collateral mutagenesis funnels varied DNA damage types into signature SBS5",
+   "s": "SBS5はDNA損傷とともに増え、さまざまな損傷をきっかけとしたDNA合成のエラーから生じるらしいことを示した。",
+   "src": "Article",
+   "t": "変異シグネチャーSBS5の起源はDNA合成の誤り",
+   "url": "https://www.nature.com/articles/s41586-026-11407-5"
+  },
+  {
+   "d": "2026-12-09",
+   "issue": "12月9日 オンライン掲載",
+   "kind": "生物物理",
+   "orig": "Multiscale wrinkling and folding dynamics in epithelial shells",
+   "s": "細胞骨格の収縮性、粘弾性、形状の組み合わせが、上皮組織の多スケールのしわと折りたたみを生むことを示した。",
+   "src": "Article",
+   "t": "上皮組織が多段階にしわを寄せ折りたたまれる動力学",
+   "url": "https://www.nature.com/articles/s41586-026-11377-8"
+  },
+  {
+   "d": "2026-12-09",
+   "issue": "12月9日 オンライン掲載",
+   "kind": "工学",
+   "orig": "The safety and scalability trade-off over 20 years of autonomous driving",
+   "s": "自動運転開発の20年を振り返り、安全性と規模拡大の両立の難しさを検証した。",
+   "src": "Article",
+   "t": "自動運転20年の「安全性とスケーラビリティ」のトレードオフ",
+   "url": "https://www.nature.com/articles/s41586-026-11374-x"
+  },
+  {
+   "d": "2026-12-09",
+   "issue": "12月9日 オンライン掲載",
+   "kind": "医学",
+   "orig": "Bridging the surgical gap in an FDA IDE transcontinental telesurgery trial",
+   "s": "FDAの規制下の試験で、決められた安全策のもとなら大陸をまたぐロボット手術が安全かつ再現性よく行えることを示した。",
+   "src": "Article",
+   "t": "米国とアンゴラを結ぶ大陸間遠隔ロボット手術の臨床試験",
+   "url": "https://www.nature.com/articles/s41586-026-11441-3"
+  },
+  {
+   "d": "2026-12-09",
+   "issue": "12月9日 オンライン掲載",
+   "kind": "神経科学",
+   "orig": "Age-dependent cGAS–STING activation impairs microglial amyloid clearance",
+   "s": "加齢に伴うcGAS–STINGシグナルがミクログリアのアミロイドβ除去を損ない、これを阻害するとアルツハイマー病モデルで回復した。",
+   "src": "Article",
+   "t": "加齢によるcGAS–STING活性化がミクログリアのアミロイド除去を妨げる",
+   "url": "https://www.nature.com/articles/s41586-026-11362-1"
+  },
+  {
+   "d": "2026-12-09",
+   "issue": "12月9日 オンライン掲載",
+   "kind": "神経科学",
+   "orig": "FGF induces reversible oligodendrocyte disease states and myelin damage",
+   "s": "FGF1とFGF2のシグナルがオリゴデンドロサイトを可逆的な病的状態にし、多発性硬化症モデルを悪化させることを示した。",
+   "src": "Article",
+   "t": "FGFがオリゴデンドロサイトを可逆的な病的状態に導きミエリンを傷つける",
+   "url": "https://www.nature.com/articles/s41586-026-11415-5"
+  },
+  {
+   "d": "2026-12-09",
+   "issue": "12月9日 オンライン掲載",
+   "kind": "免疫学",
+   "orig": "Young donor extracellular vesicles enhance mRNA vaccination in aged mice",
+   "s": "若いドナーのマクロファージ由来の細胞外小胞が樹状細胞を一時的に強め、高齢マウスのワクチン応答を改善した。",
+   "src": "Article",
+   "t": "若いドナーの細胞外小胞が高齢マウスのmRNAワクチン効果を高める",
+   "url": "https://www.nature.com/articles/s41586-026-11131-0"
+  },
+  {
+   "d": "2026-12-09",
+   "issue": "12月9日 オンライン掲載",
+   "kind": "免疫学",
+   "orig": "Phosphatidylethanolamine lipids secreted by CD8+ T cells mediate cytotoxic immunity",
+   "s": "CD8+ T細胞が出す円錐形のホスファチジルエタノールアミンが、腫瘍細胞や感染細胞を攻撃する免疫の実行役として働く。",
+   "src": "Article",
+   "t": "CD8+ T細胞が分泌する脂質が細胞傷害性免疫を担う",
+   "url": "https://www.nature.com/articles/s41586-026-11400-y"
+  },
+  {
+   "d": "2026-12-09",
+   "issue": "12月9日 オンライン掲載",
+   "kind": "免疫学",
+   "orig": "Paralogue screens reveal RNF19A–RNF19B as redundant suppressors of tumour immunity",
+   "s": "パラログを対象にしたCRISPRスクリーンで、抗腫瘍免疫を重複して抑える因子としてRNF19AとRNF19Bを同定した。",
+   "src": "Article",
+   "t": "RNF19AとRNF19Bが重複して腫瘍免疫を抑える",
+   "url": "https://www.nature.com/articles/s41586-026-11404-8"
+  },
+  {
+   "d": "2026-12-09",
+   "issue": "12月9日 オンライン掲載",
+   "kind": "免疫学",
+   "orig": "Lipid kinase PI5P4Kγ suppresses dendritic cell-driven anti-tumour immunity",
+   "s": "樹状細胞でPI5P4Kγを欠くとT細胞応答が強まり腫瘍が減った。選択的な分解剤でも同様の効果があった。",
+   "src": "Article",
+   "t": "脂質キナーゼPI5P4Kγが樹状細胞による抗腫瘍免疫を抑える",
+   "url": "https://www.nature.com/articles/s41586-026-11130-1"
+  },
+  {
+   "d": "2026-12-09",
+   "issue": "12月9日 オンライン掲載",
+   "kind": "免疫学",
+   "orig": "Ordered Pyrin inflammasome assembly is licensed by regulated condensation",
+   "s": "14-3-3が外れるとPyrinが動的な凝縮体をつくり、それが繊維の形成とシグナル分子の呼び込みを促すことを示した。",
+   "src": "Article",
+   "t": "Pyrinインフラマソームの秩序だった形成は凝縮体が許可する",
+   "url": "https://www.nature.com/articles/s41586-026-11408-4"
+  },
+  {
+   "d": "2026-12-09",
+   "issue": "12月9日 オンライン掲載",
+   "kind": "分子生物学",
+   "orig": "Trans-branching controls polyubiquitin chain signalling in DNA replication",
+   "s": "PCNAにつくポリユビキチン鎖の枝分かれが複製ストレス時の信号に序列をつくり、BRCA1–USP1の合成致死を説明しうるとした。",
+   "src": "Article",
+   "t": "ユビキチン鎖の枝分かれがDNA複製時のシグナルを制御する",
+   "url": "https://www.nature.com/articles/s41586-026-11384-9"
+  },
+  {
+   "d": "2026-12-09",
+   "issue": "12月9日 オンライン掲載",
+   "kind": "ウイルス学",
+   "orig": "Polo-like kinase 3 restricts HIV-1 translation in resting CD4+ T cells",
+   "s": "PLK3を休止期T細胞でHIV-1の翻訳を制御する宿主因子として同定し、潜伏ウイルス根絶の標的になりうるとした。",
+   "src": "Article",
+   "t": "PLK3が休止期CD4+ T細胞でのHIV-1翻訳を抑える",
+   "url": "https://www.nature.com/articles/s41586-026-11412-8"
+  }
+ ],
+ "latest": "2026-12-09",
+ "tab": "nature",
+ "updatedAt": "2026-12-11T19:30:00+09:00"
+}

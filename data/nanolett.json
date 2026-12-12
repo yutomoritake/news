@@ -1,0 +1,29 @@
+{
+ "items": [
+  {
+   "d": "2026-12-08",
+   "issue": "12月 オンライン掲載",
+   "kind": "非局所メタサーフェス",
+   "orig": "Narrowband Dual-Channel Encoding via Eigenpolarization and Geometric Phase Modulation in Nonlocal Metasurfaces",
+   "rel": 2,
+   "s": "集団共鳴で狭帯域に光を操る非局所メタサーフェスで、幾何位相変調と固有偏光による偏光選択的な結合を組み合わせ、2つの情報チャネルを載せる。",
+   "src": "Letter",
+   "t": "非局所メタサーフェスで固有偏光と幾何位相を使った狭帯域2チャネル符号化",
+   "url": "https://pubs.acs.org/nalefd/article-abstract/doi/10.1021/acs.nanolett.6c04855/5482660/Narrowband-Dual-Channel-Encoding-via?redirectedFrom=fulltext"
+  },
+  {
+   "d": "2026-12-07",
+   "issue": "12月 オンライン掲載",
+   "kind": "プラズモニクス",
+   "orig": "Scalable Plasmonic Metasurface-Enabled Physics-Guided Self-Supervised Cellular Imaging",
+   "rel": 1,
+   "s": "空間的に規則正しく並んだ蛍光の励起パターンをつくるプラズモニックメタサーフェスで、S/N・光毒性・装置の複雑さの板挟みを緩める生細胞イメージングを目指す。",
+   "src": "Letter",
+   "t": "プラズモニックメタサーフェスを使った、物理に導かれる自己教師ありの細胞イメージング",
+   "url": "https://pubs.acs.org/nalefd/article-abstract/doi/10.1021/acs.nanolett.6c03149/5482425/Scalable-Plasmonic-Metasurface-Enabled-Physics?redirectedFrom=fulltext"
+  }
+ ],
+ "latest": "2026-12-08",
+ "tab": "nanolett",
+ "updatedAt": "2026-12-11T20:00:00+09:00"
+}

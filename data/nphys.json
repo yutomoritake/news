@@ -1,0 +1,117 @@
+{
+ "items": [
+  {
+   "d": "2026-12-09",
+   "issue": "12月 オンライン掲載",
+   "kind": "量子光学",
+   "orig": "Observation of quantum entanglement between free electrons and photons",
+   "s": "電子顕微鏡を使い、自由電子とそれが生む光子のあいだの量子もつれを示した。電子と光子のもつれはこれまで観測されていなかった。",
+   "src": "Article",
+   "t": "自由電子と光子の量子もつれを初めて観測",
+   "url": "https://www.nature.com/nphys/research-articles"
+  },
+  {
+   "d": "2026-12-07",
+   "issue": "12月 オンライン掲載",
+   "kind": "量子・重力波",
+   "orig": "Conditional squeezing of a mechanical oscillator approaching the quantum regime",
+   "s": "MavalvalaらMITのグループによる、力学振動子を量子領域に近づける条件付きスクイージングの実験。",
+   "src": "Article",
+   "t": "量子領域に迫る力学振動子の条件付きスクイージング",
+   "url": "https://www.nature.com/articles/s41567-026-03537-4"
+  },
+  {
+   "d": "2026-12-08",
+   "issue": "12月 オンライン掲載",
+   "kind": "物性",
+   "orig": "Surface affairs in rhombohedral graphene",
+   "s": "厚い菱面体グラフェンの上下の表面状態が磁性と超伝導を抱え、両面が同時に超伝導になりうるという実験を解説。",
+   "src": "News & Views",
+   "t": "菱面体グラフェンの表面状態で磁性と超伝導（解説）",
+   "url": "https://www.nature.com/nphys/reviews-and-analysis"
+  },
+  {
+   "d": "2026-12-04",
+   "issue": "12月 オンライン掲載",
+   "kind": "天体物理・重力",
+   "orig": "A singular system",
+   "s": "軌道がぎりぎり束縛された中性子星の連星で、近星点通過のたびに出る重力波が将来観測できるかもしれない。極めて離心率の大きいミリ秒パルサーの論文の解説。",
+   "src": "News & Views",
+   "t": "ぎりぎり束縛された中性子星連星、一般相対論の検証に有望（解説）",
+   "url": "https://www.nature.com/nphys/reviews-and-analysis"
+  },
+  {
+   "d": "2026-12-03",
+   "issue": "12月 オンライン掲載",
+   "kind": "量子光学・超伝導回路",
+   "orig": "Superstrong dynamics and directional emission of a giant atom in a structured bath",
+   "s": "トランズモン量子ビットを構造化した環境に結合させて巨大原子をつくり、空間反転対称性を破って超強結合領域と方向性のある光子放射を実現した。",
+   "src": "Article",
+   "t": "構造化された環境中の「巨大原子」の超強結合と方向性放射",
+   "url": "https://www.nature.com/nphys/research-articles"
+  },
+  {
+   "d": "2026-11-25",
+   "issue": "11月 オンライン掲載",
+   "kind": "量子情報",
+   "orig": "Coherent manipulation of interacting electron qubits on solid neon",
+   "s": "固体ネオン上の電子は高品質な単一量子ビットとして知られていたが、今回2量子ビットゲートを示した。",
+   "src": "Article",
+   "t": "固体ネオン上の電子量子ビットで相互作用を使ったコヒーレント操作",
+   "url": "https://www.nature.com/articles/s41567-026-03529-4"
+  },
+  {
+   "d": "2026-11-25",
+   "issue": "11月 オンライン掲載",
+   "kind": "物性",
+   "orig": "Supersolid crystals of dipolar excitons in a lattice",
+   "s": "これまで弱く相互作用する系でしか見られなかった超固体を、強相関の励起子格子で複数の相として見つけた。",
+   "src": "Article",
+   "t": "格子中の双極子励起子がつくる超固体結晶",
+   "url": "https://www.nature.com/articles/s41567-026-03522-x"
+  },
+  {
+   "d": "2026-11-24",
+   "issue": "11月 オンライン掲載",
+   "kind": "物性",
+   "orig": "Rich quantum phase diagram revealed in semimetallic rhombohedral graphene",
+   "s": "単一の平坦バンドに注目してきた従来研究に対し、菱面体六層グラフェンで多くの相関現象を見つけた。",
+   "src": "Article",
+   "t": "半金属的な菱面体グラフェンの豊かな量子相図",
+   "url": "https://www.nature.com/articles/s41567-026-03456-4"
+  },
+  {
+   "d": "2026-11-16",
+   "issue": "11月 オンライン掲載",
+   "kind": "量子情報",
+   "orig": "Extension of coherence time beyond breakeven point using only drives and dissipation",
+   "s": "自律的な誤り訂正で、ボソン論理量子ビットのコヒーレンスを同じ系の最良の物理量子ビットより長くした。",
+   "src": "Article",
+   "t": "駆動と散逸だけでコヒーレンス時間を損益分岐点超えに",
+   "url": "https://www.nature.com/articles/s41567-026-03528-5"
+  },
+  {
+   "d": "2026-11-16",
+   "issue": "11月 オンライン掲載",
+   "kind": "量子情報",
+   "orig": "Extending qubit lifetime beyond break-even and enhancing quantum sensing by autonomous quantum error correction",
+   "s": "測定を使わない誤り訂正でボソン論理量子ビットの寿命を最良の物理量子ビットより伸ばし、センシングへの利点も示した。上の論文と同日掲載。",
+   "src": "Article",
+   "t": "自律的誤り訂正で量子ビット寿命を損益分岐超え、量子センシングも向上",
+   "url": "https://www.nature.com/articles/s41567-026-03493-z"
+  },
+  {
+   "d": "2026-11-12",
+   "issue": "11月 オンライン掲載",
+   "kind": "量子情報理論",
+   "orig": "Optimal learning of quantum channels in diamond distance",
+   "s": "未知の量子チャネルを指定の精度で学習するのに必要な使用回数の最適値を求めた。",
+   "src": "Article",
+   "t": "ダイヤモンド距離での量子チャネルの最適な学習",
+   "url": "https://www.nature.com/articles/s41567-026-03499-7"
+  }
+ ],
+ "latest": "2026-12-09",
+ "tab": "nphys",
+ "updatedAt": "2026-12-11T19:40:00+09:00"
+}
