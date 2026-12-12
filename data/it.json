@@ -1,5 +1,20 @@
 {
+ "tab": "it",
+ "updatedAt": "2026-12-12T17:55:24+09:00",
  "items": [
+  {
+   "t": "OpenAIが「GPT-6.3 Astra」公開 動画・音声を直接理解",
+   "s": "OpenAIが最上位モデル「GPT-6.3 Astra」を発表した。動画や音声を直接理解でき、1日以上の自律動作が可能という。同じ料金で前の6.2の約3倍使えるとし、サム・アルトマンCEOは「我々は復活した」と述べた。",
+   "src": "ITmedia NEWS",
+   "d": "2026-12-12",
+   "url": "https://news.yahoo.co.jp/articles/e4114f5120f18f7691422636868f9d455d36e6e7",
+   "k": [
+    "OpenAI",
+    "サム・アルトマン",
+    "ChatGPT",
+    "大規模言語モデル"
+   ]
+  },
   {
    "d": "2026-12-11",
    "k": [
@@ -76,7 +91,5 @@
    "t": "グーグル在籍14年のエンジニアが退職、AI開発の速さに警鐘",
    "url": "https://news.yahoo.co.jp/articles/eba4bef7149d6ece02ecc95eb47a4d9fac3c2766"
   }
- ],
- "tab": "it",
- "updatedAt": "2026-12-12T11:53:43+09:00"
+ ]
 }
