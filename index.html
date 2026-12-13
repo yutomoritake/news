@@ -51,6 +51,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .gear svg{width:22px;height:22px}
 .gear.spin svg{animation:spin 1s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
 </style>
+<div class="bar">
 <header class="wrap top">
   <h1 class="vh">ニュース</h1>
   <div><p class="today" id="today"></p><div class="upd" id="upd">読み込み中…</div></div>
@@ -60,18 +61,20 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 </header>
 
 <style>
-.tabs{position:fixed;left:0;right:0;bottom:0;z-index:5;background:var(--card);border-top:1px solid var(--line);box-shadow:0 -1px 6px rgba(0,0,0,.06);padding-bottom:env(safe-area-inset-bottom)}
+.bar{position:sticky;top:0;z-index:5;background:light-dark(#fcfcfc,#16191d);box-shadow:0 1px 6px rgba(0,0,0,.07)}
+.tabs{background:var(--card);border-bottom:1px solid var(--line)}
 .tabs::before{content:"";display:block;height:3px;background:var(--grad)}
 .tabs .row{display:flex;overflow-x:auto;scrollbar-width:none;padding:0 6px}
 .tabs .row::-webkit-scrollbar{display:none}
 .tab{flex:none;height:46px;padding:0 13px;font-size:15.5px;color:light-dark(#4b525c,#b6bcc6);position:relative;white-space:nowrap;font-weight:500}
 .tab[aria-selected=true]{color:var(--blue);font-weight:700}
-.tab[aria-selected=true]::after{content:"";position:absolute;left:10px;right:10px;top:0;height:3px;border-radius:0 0 3px 3px;background:var(--grad)}
+.tab[aria-selected=true]::after{content:"";position:absolute;left:10px;right:10px;bottom:0;height:3px;border-radius:3px 3px 0 0;background:var(--grad)}
 </style>
 <nav class="tabs" aria-label="ジャンル"><div class="wrap row" id="tabs" role="tablist"></div></nav>
+</div>
 
 <style>
-#feed{min-height:70vh;padding-bottom:calc(150px + env(safe-area-inset-bottom));touch-action:pan-y;background:var(--card);box-shadow:0 0 0 1px var(--line)}
+#feed{min-height:70vh;padding-bottom:calc(90px + env(safe-area-inset-bottom));touch-action:pan-y;background:var(--card);box-shadow:0 0 0 1px var(--line)}
 .lead{display:block;padding:22px 16px 20px;background:var(--soft);border-bottom:1px solid var(--line)}
 .kick{font-size:13px;color:var(--blue);font-weight:700;margin:0 0 6px}
 .lead h2{font-size:clamp(22px,5.6vw,28px);line-height:1.4;margin:0 0 10px;text-wrap:balance;color:var(--blue)}
@@ -138,9 +141,9 @@ ul.list{list-style:none;margin:0;padding:0}
 .in.back{transition:transform .2s ease}
 .gone{transition:height .22s ease,opacity .22s ease;opacity:0}
 .ar{min-height:40px;padding:0 14px;margin:12px 0 0 8px;border-radius:20px;border:1px solid var(--line);color:var(--sub);font-size:14px;background:var(--card)}
-.toast{position:fixed;left:50%;bottom:calc(124px + env(safe-area-inset-bottom));transform:translateX(-50%);white-space:nowrap;z-index:30;display:none;align-items:center;gap:14px;background:#2d2d2d;color:#fff;border-radius:12px;padding:10px 16px;font-size:14px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.toast{position:fixed;left:50%;bottom:calc(76px + env(safe-area-inset-bottom));transform:translateX(-50%);white-space:nowrap;z-index:30;display:none;align-items:center;gap:14px;background:#2d2d2d;color:#fff;border-radius:12px;padding:10px 16px;font-size:14px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
 .toast.on{display:flex}
-.undo{position:fixed;right:max(14px,calc(50vw - 380px + 14px));bottom:calc(66px + env(safe-area-inset-bottom));z-index:6;display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 16px 0 12px;border-radius:22px;background:var(--card);color:var(--blue);border:1px solid var(--line);box-shadow:0 3px 10px rgba(0,0,0,.16);font-size:14px;font-weight:700}
+.undo{position:fixed;right:max(14px,calc(50vw - 380px + 14px));bottom:calc(18px + env(safe-area-inset-bottom));z-index:6;display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 16px 0 12px;border-radius:22px;background:var(--card);color:var(--blue);border:1px solid var(--line);box-shadow:0 3px 10px rgba(0,0,0,.16);font-size:14px;font-weight:700}
 .undo:disabled{color:var(--sub);opacity:.55;box-shadow:0 1px 4px rgba(0,0,0,.1);cursor:default}
 .undo svg{width:18px;height:18px}
 
