@@ -1,6 +1,6 @@
 {
  "tab": "prl",
- "updatedAt": "2026-12-12T18:31:23+09:00",
+ "updatedAt": "2026-12-13T16:52:28+09:00",
  "latest": "Vol. 137 Issue 24",
  "items": [
   {
@@ -17,6 +17,38 @@
     "Valleytronics",
     "Orbital angular momentum of light",
     "Honeycomb lattice"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "波動・散乱理論",
+   "t": "ブラックホールの準固有モード展開が収束する領域の幾何学的起源を解明",
+   "orig": "Bouncing Singularities in the Schwarzschild Geometry: A Geometric Origin of the Quasinormal Mode Convergence Region",
+   "s": "シュワルツシルト時空の遅延グリーン関数を準固有モード（QNM）で展開したときの収束性を解析し、収束域の境界が複素時間面の「跳ね返り特異点」、すなわち中心特異点で反射するヌル測地線で決まることを解析的に示した。",
+   "src": "Letter",
+   "issue": "Vol. 137 Issue 24（12月第2週）",
+   "d": "2026-12-09",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/t72y-3nnp",
+   "k": [
+    "Quasinormal mode",
+    "Schwarzschild metric",
+    "Green's function"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "量子光学",
+   "t": "共振器と強結合した多体系に揺らぎ誘起の双安定性が普遍的に現れる",
+   "orig": "Fluctuation-Induced Bistability in the Dissipative Dynamics of Generic Cavity-Matter Quantum Systems",
+   "s": "共振器モードと強く結合したスピン・フェルミオン・ボソンの多体系で、光子遷移と多体エネルギー尺度の共鳴により揺らぎ誘起の双安定性が統計性によらず生じることを、ドレスト状態レート方程式とテンソルネットワーク計算で示した。",
+   "src": "Letter",
+   "issue": "Vol. 137 Issue 24（12月第2週）",
+   "d": "2026-12-09",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/w3wn-gy7y",
+   "k": [
+    "Optical bistability",
+    "Cavity quantum electrodynamics",
+    "Open quantum system"
    ]
   },
   {

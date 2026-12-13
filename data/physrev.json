@@ -1,8 +1,134 @@
 {
  "tab": "physrev",
- "updatedAt": "2026-12-12T18:31:23+09:00",
- "latest": "2026-12-09",
+ "updatedAt": "2026-12-13T16:52:28+09:00",
+ "latest": "2026-12-11",
  "items": [
+  {
+   "rel": 2,
+   "kind": "BIC",
+   "t": "横方向PT対称散乱系ではBICが閾値なしの動的不安定性を生む",
+   "orig": "Thresholdless dynamical instability in transverse PT-symmetric scattering systems: The hidden role of bound states in the continuum",
+   "s": "鏡映対称性で守られたBICを持つ散乱系に利得・損失のPT対称摂動を加えると、BICが時間的に成長する束縛状態に変わり、成長率は利得損失強度の2乗に比例するため、連続体との結合が正なら任意の小さな利得損失で不安定化することを3・4サイト模型で示した。",
+   "src": "Phys. Rev. A 114, 062216",
+   "issue": "12月 掲載",
+   "d": "2026-12-11",
+   "url": "https://journals.aps.org/pra/abstract/10.1103/b5ww-s2l4",
+   "k": [
+    "Bound state in the continuum",
+    "PT symmetry",
+    "Non-Hermitian quantum mechanics"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "BIC",
+   "t": "分散関係の零点・極値の分岐でBICの構造摂動を記述する理論",
+   "orig": "Structural perturbation theory for bound states in the continuum via bifurcation of zeros and extrema of the dispersion relation",
+   "s": "周期構造の複素分散k(β)でIm[k]の実零点・極値が構造摂動でどう動くかをテイラー展開とピュイズー級数で追う理論を構築し、PT対称摂動で伝搬型スーパーBIC（4次零点）が2つのBICまたは2つのレーザー閾値モードに分裂することなどを示した。",
+   "src": "Phys. Rev. A 114, 063509",
+   "issue": "12月 掲載",
+   "d": "2026-12-09",
+   "url": "https://journals.aps.org/pra/abstract/10.1103/51kf-cxw7",
+   "k": [
+    "Bound state in the continuum",
+    "Perturbation theory",
+    "Puiseux series"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "準固有モード",
+   "t": "準固有モード結合理論の精度はモード完全性で決まることを数値で厳密検証",
+   "orig": "Impact of mode completeness on the accuracy of the coupling theory of quasinormal modes: A strict numerical demonstration",
+   "s": "損失・分散のある光ナノ共振器のQNM結合理論について、等価表面電流またはPMLで生成した正則化QNM（RQNM）の基底を用い、接触した2枚の1次元スラブ共振器で検証。ほぼ完全なRQNM基底なら固有モードと励起場を正確に再現し、物理QNMだけでは精度が出ないことを示した。",
+   "src": "Phys. Rev. A 114, 063507",
+   "issue": "12月 掲載",
+   "d": "2026-12-08",
+   "url": "https://journals.aps.org/pra/abstract/10.1103/8y3b-j27m",
+   "k": [
+    "Quasinormal mode",
+    "Perfectly matched layer",
+    "Optical resonator"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "2原子単位胞の二層原子格子で無反射・2π位相のホイヘンス面を実現する設計",
+   "orig": "Simpler engineering route to atomic Huygens' surfaces for wave-front shaping",
+   "s": "単位胞に2原子をもつ二層正方格子の原子配列が、サイトごとのエネルギーシフトなしにほぼ無反射・全2π位相の透過を実現できることを提案。電気双極子遷移のみでも奇パリティの非局所応答が磁気双極子＋電気四重極として働くことを2モード模型と結合双極子計算で示した。",
+   "src": "Phys. Rev. A 114, 063708",
+   "issue": "12月 掲載",
+   "d": "2026-12-10",
+   "url": "https://journals.aps.org/pra/abstract/10.1103/2v79-d1pn",
+   "k": [
+    "Huygens–Fresnel principle",
+    "Metasurface",
+    "Metamaterial"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "トポロジカルフォトニクス",
+   "t": "ジャイロ磁性フォトニック結晶で対をもたない2次縮退点とチャーン数−2相を観測",
+   "orig": "Unpaired quadratic degeneracy in two-dimensional gyromagnetic photonic crystals",
+   "s": "単位胞に3本のジャイロ磁性ロッドを置いたマイクロ波フォトニック結晶で、ロッド回転によりK′点に対をもたない2次節点を生成・消滅させ、ギャップチャーン数−2の相への転移と2本のカイラルエッジ状態をマイクロ波測定で確認し、トポロジカル合分波器も構成した。",
+   "src": "Phys. Rev. A 114, 063510",
+   "issue": "12月 掲載",
+   "d": "2026-12-10",
+   "url": "https://journals.aps.org/pra/abstract/10.1103/ks18-hywz",
+   "k": [
+    "Photonic crystal",
+    "Chern class",
+    "Topological insulator"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "非エルミート光学",
+   "t": "非エルミート合成次元フォトニック格子でフロケ・コーナー応答を虚ゲージで制御",
+   "orig": "Complex-gauge control of anomalous Floquet corner responses in a non-Hermitian physical-synthetic photonic lattice",
+   "s": "周波数合成次元をもつ共振器アレイの非エルミート・フロケ格子で、0モードとπモードのコーナー状態の干渉信号が、スペクトルを変えない一様な虚ゲージ（非相反結合）の空間的重み付けにより局所検出で消えうることを示し、トポロジカルなコーナーモードが必ずしも観測可能な応答を保証しないと結論した。",
+   "src": "Phys. Rev. A 114, 062209",
+   "issue": "12月 掲載",
+   "d": "2026-12-07",
+   "url": "https://journals.aps.org/pra/abstract/10.1103/dtzc-rfhm",
+   "k": [
+    "Floquet theory",
+    "Topological insulator",
+    "Non-Hermitian quantum mechanics"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "トポロジカルフォトニクス",
+   "t": "双極子型と四重極型の高次トポロジーが共存する系をレーザー描画導波路で提案",
+   "orig": "Coexistence of dipolar and quadrupolar higher-order topology",
+   "s": "これまで排他的と考えられてきた双極子型と四重極型の2次元高次トポロジカル絶縁体が同時に現れる模型を提示し、エバネッセント結合したレーザー描画光導波路アレイでの実装をフルウェーブ数値計算で裏付けた。",
+   "src": "Phys. Rev. A 114, 063508",
+   "issue": "12月 掲載",
+   "d": "2026-12-10",
+   "url": "https://journals.aps.org/pra/abstract/10.1103/9qb4-5qpd",
+   "k": [
+    "Topological insulator",
+    "Waveguide (optics)"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "プラズモニクス",
+   "t": "金属–誘電体多層膜の表面プラズモンを使った構造化照明顕微鏡の理論",
+   "orig": "Plasmon-assisted structured-illumination microscopy in metal-dielectric multilayer structures",
+   "s": "金属–誘電体多層膜（特に強く閉じ込めたギャッププラズモンをもつMDM構造）の減衰する表面プラズモンと外部光の干渉で作る構造化励起を理論化し、位相ステップ画像の同時再構成で近接蛍光体を通常の広視野像より分離でき、閉じ込めと伝搬損失のトレードオフがあることを示した。",
+   "src": "Phys. Rev. A 114, 063705",
+   "issue": "12月 掲載",
+   "d": "2026-12-07",
+   "url": "https://journals.aps.org/pra/abstract/10.1103/pk8h-hm67",
+   "k": [
+    "Surface plasmon polariton",
+    "Super-resolution microscopy"
+   ]
+  },
   {
    "rel": 1,
    "kind": "弾性波メタマテリアル",

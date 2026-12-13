@@ -1,8 +1,25 @@
 {
  "tab": "ncomms",
- "updatedAt": "2026-12-12T18:31:23+09:00",
- "latest": "2026-12-12",
+ "updatedAt": "2026-12-13T16:52:28+09:00",
+ "latest": "2026-12-13",
  "items": [
+  {
+   "rel": 1,
+   "kind": "マイクロ共振器",
+   "t": "小型スパイラル微小共振器でKerrソリトンを決定論的・安定に生成",
+   "orig": "Kerr soliton generation in ultra-compact photonic devices",
+   "s": "密に巻いたスパイラル型微小共振器で、繰り返し16 GHzまでのKerrソリトン光コムを決定論的かつ安定に発生させた。実験で確かめた熱モデルから熱的不安定性がソリトン動力学を支配することを示し、高速帰還で不安定なソリトン状態も安定化して状態間を制御よく遷移させた。",
+   "src": "Article",
+   "issue": "12月13日 オンライン掲載",
+   "d": "2026-12-13",
+   "url": "https://www.nature.com/articles/s41467-026-78956-1",
+   "k": [
+    "Soliton (optics)",
+    "Frequency comb",
+    "Optical microcavity",
+    "Kerr effect"
+   ]
+  },
   {
    "rel": 2,
    "kind": "キラルメタサーフェス",
@@ -17,6 +34,38 @@
     "Metasurface",
     "Photon upconversion",
     "Circular polarization"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "構造化光",
+   "t": "光スカーミオンのトポロジーはランダム媒質を通しても崩れない",
+   "orig": "Seeing through randomness with topological light",
+   "s": "直交偏光の2つのLaguerre–Gaussビームで作る光スカーミオンを、SLM上のランダム位相マスクや生物・無機の散乱試料に通し、媒質の測定や補正なしでスカーミオン数がほぼ保たれることを示した。OAMで7割超のクロストークが出る条件でも影響は小さく、画像伝送の忠実度も大きく上回った（arXiv版の要旨による）。",
+   "src": "Article",
+   "issue": "12月12日 オンライン掲載",
+   "d": "2026-12-12",
+   "url": "https://www.nature.com/articles/s41467-026-79755-4",
+   "k": [
+    "Skyrmion",
+    "Orbital angular momentum of light",
+    "Structured light",
+    "Scattering"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "波面制御",
+   "t": "2つの面を組み合わせた構成で複素波面を設計する",
+   "orig": "Complex wavefront engineering via a dual-plane architecture",
+   "s": "題名によれば、2つの面からなる構成を使って光の複素波面（振幅と位相）を設計・制御する研究。nature.com の「ナノフォトニクス・プラズモニクス」分類に入っている。要旨は取得できず、詳細は未確認。",
+   "src": "Nature Communications Article",
+   "issue": "12月12日 オンライン掲載",
+   "d": "2026-12-12",
+   "url": "https://www.nature.com/articles/s41467-026-79949-w",
+   "k": [
+    "Wavefront",
+    "Phase (waves)"
    ]
   },
   {

@@ -1,8 +1,24 @@
 {
  "tab": "nphys",
- "updatedAt": "2026-12-12T18:31:23+09:00",
+ "updatedAt": "2026-12-13T16:52:28+09:00",
  "latest": "2026-12-09",
  "items": [
+  {
+   "rel": 1,
+   "kind": "量子光学",
+   "t": "光子の量子スカーミオンのトポロジーはエンタングルメントより長く残る（解説）",
+   "orig": "Quantum skyrmion topology outlives entanglement",
+   "s": "Nature Physics の News & Views。題名によれば、光子の量子スカーミオンが持つトポロジーが、エンタングルメントが失われた後も残ることを扱った研究を紹介する解説。要旨は取得できず、詳細は未確認。",
+   "src": "Nature Physics News & Views",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-04",
+   "url": "https://www.nature.com/articles/s41567-026-03546-3",
+   "k": [
+    "Skyrmion",
+    "Quantum entanglement",
+    "Photon"
+   ]
+  },
   {
    "d": "2026-12-03",
    "issue": "12月 オンライン掲載",

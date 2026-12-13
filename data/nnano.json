@@ -1,6 +1,6 @@
 {
  "tab": "nnano",
- "updatedAt": "2026-12-12T18:31:23+09:00",
+ "updatedAt": "2026-12-13T16:52:28+09:00",
  "latest": "2026-12-11",
  "items": [
   {
@@ -65,6 +65,22 @@
     "Optically detected magnetic resonance",
     "Hexagonal boron nitride",
     "Pentacene"
+   ]
+  },
+  {
+   "kind": "強誘電体・材料",
+   "t": "粒界の整合性を設計してハフニア系薄膜の強誘電性を安定化",
+   "orig": "Engineering grain-boundary commensurability for ferroelectric stabilization in hafnia-based films",
+   "s": "ハフニア系薄膜で隣り合う結晶粒の境界を整合的にそろえることで幾何学的なフラストレーションを減らし、デバイスでの強誘電性を約6割高めた。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-08",
+   "url": "https://www.nature.com/articles/s41565-026-02354-3",
+   "k": [
+    "Hafnium(IV) oxide",
+    "Ferroelectricity",
+    "Grain boundary",
+    "Thin film"
    ]
   },
   {

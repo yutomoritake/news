@@ -1,6 +1,6 @@
 {
  "tab": "nanolett",
- "updatedAt": "2026-12-12T18:31:23+09:00",
+ "updatedAt": "2026-12-13T16:52:28+09:00",
  "latest": "2026-12-11",
  "items": [
   {
@@ -49,6 +49,40 @@
     "Metasurface",
     "Geometric phase",
     "Polarization (waves)"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "量子光学",
+   "t": "2Dペロブスカイトナノ結晶超格子で超放射が有限領域に局在",
+   "orig": "Intrinsic Localization of Superradiance in Two-Dimensional Perovskite Nanocrystal Superlattices",
+   "s": "2次元CsPbBr3ナノ結晶超格子の単一励起超放射を形態と粒径を変えて計算した。超格子が共鳴波長の半分程度になると、最も明るい状態は長さ数十粒子、縦横比約2の楕円状領域に局在する。屈曲部では角に局在し、正方・中空・二量体格子でも同様だった。",
+   "src": "Letter",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-08",
+   "url": "https://pubs.acs.org/doi/10.1021/acs.nanolett.6c03105",
+   "k": [
+    "Superradiance",
+    "Nanocrystal",
+    "Superlattice",
+    "Perovskite (structure)"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "ナノフォトニクス",
+   "t": "高フィネス微小共振器で数個のナノ結晶の吸収を定量分光",
+   "orig": "Quantitative Absorption Spectroscopy at the Few-Nanocrystal Limit",
+   "s": "ナノ試料を高フィネスの光マイクロ共振器に入れ、ppm感度のハイパースペクトル消光イメージングを実現した。3個程度のCsPbBr3ナノキューブから波長ごとの吸収断面積を求め、単一粒子で460 nmにて(8.1±0.8)×10⁻¹⁴ cm²を得た。AFMや低温発光と同じ試料で対応づけた。",
+   "src": "Letter",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-08",
+   "url": "https://pubs.acs.org/doi/10.1021/acs.nanolett.6c04709",
+   "k": [
+    "Optical cavity",
+    "Absorption cross section",
+    "Hyperspectral imaging",
+    "Nanocrystal"
    ]
   },
   {

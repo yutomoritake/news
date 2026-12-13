@@ -1,0 +1,91 @@
+{
+ "tab": "optj",
+ "updatedAt": "2026-12-13T16:52:28+09:00",
+ "latest": "2026-12-10",
+ "items": [
+  {
+   "rel": 2,
+   "kind": "BIC",
+   "t": "液晶で反転対称性を破り準BIC・Fanoモードの放射ポートを選択制御",
+   "orig": "Reciprocal Radiative Routing and Port-Selective Excitation of Quasi-BIC-Fano Modes via Liquid-Crystal-Induced Inversion-Symmetry Breaking",
+   "s": "液晶を埋め込んだ二層格子で1550 nm付近に準BICとFanoモードの対を作った。上下の液晶屈折率差で反転対称性を破り、準BIC放射の90%超を一方のポートへ、Fano放射の約70%を他方へ振り分けた。液晶調整で準BICの放射Qも約2桁変わる。",
+   "src": "Nanophotonics 15(23), e70398",
+   "issue": "12月 掲載",
+   "d": "2026-12-10",
+   "url": "https://doi.org/10.1002/nap2.70398",
+   "k": [
+    "Bound state in the continuum",
+    "Fano resonance",
+    "Liquid crystal",
+    "Diffraction grating"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "BIC",
+   "t": "非対称放射下のファブリ・ペローBICと放射不均衡による高Q域の拡大",
+   "orig": "Radiative-Imbalance Engineering of Fabry-Pérot Bound States in the Continuum",
+   "s": "FP-BICは上下非対称な放射のもとでも存続し、共鳴が鏡側へ強く放射するとスペーサー厚の離調に対する放射損失の増加が緩やかになって高Q動作範囲が広がると示した。トポロジカル電荷で存続を確認し、遅延帰還を含む時間結合モード理論で全波計算を再現した。",
+   "src": "Nanophotonics 15(23), e70400",
+   "issue": "12月 掲載",
+   "d": "2026-12-09",
+   "url": "https://doi.org/10.1002/nap2.70400",
+   "k": [
+    "Bound state in the continuum",
+    "Fabry–Pérot interferometer",
+    "Q factor",
+    "Coupled mode theory"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "局所屈折率整合TiO2二量体メタサーフェスで超広色域の構造色",
+   "orig": "Ultra-Wide-Color-Gamut With Dielectric Localized-Index-Matched Dimer Metasurfaces",
+   "s": "SiO2基板上のTiO2ナノ共振器二量体に局所的なSiO2屈折率整合層を載せた。二量体化による集団共鳴で反射線幅を20.58 nmから3.81 nmに狭め、非共鳴反射も約0.007まで抑えた。磁気双極子と電気四重極が主の格子支援共鳴により、Rec.2020比112%の色域を得た。",
+   "src": "Nanophotonics 15(23), e70393",
+   "issue": "11月 掲載",
+   "d": "2026-11-30",
+   "url": "https://doi.org/10.1002/nap2.70393",
+   "k": [
+    "Structural coloration",
+    "Metasurface",
+    "Titanium dioxide",
+    "Multipole expansion"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "分散性の時間変調メタサーフェスを扱うFloquet-Bloch理論",
+   "orig": "Floquet-Bloch Theory for Dispersive Time-Varying Metasurfaces",
+   "s": "空間周期性、非断熱な時間変調、物質分散を因果的な構成関係で一体に扱うFloquet-Bloch理論を作り、散乱応答と固有モード構造を求めて全波計算で検証した。励起子メタサーフェスの非対称な高調波生成や、メタサーフェス型光時間結晶の運動量バンドギャップに適用した。",
+   "src": "Nanophotonics 15(23), e70386",
+   "issue": "11月 掲載",
+   "d": "2026-11-30",
+   "url": "https://doi.org/10.1002/nap2.70386",
+   "k": [
+    "Floquet theory",
+    "Bloch's theorem",
+    "Metasurface"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "離れた面で領域ごとに偏光を変換するJones行列メタサーフェス",
+   "orig": "Jones-Matrix Metasurface for Remote Multidomain Polarization Control",
+   "s": "空間変化するJones行列に角スペクトル伝搬演算子を作用させ、素子から離れた目標面の複数領域で別々の偏光変換を行うメタサーフェスを提案した。微分可能なニューラル代理モデルによる逆設計で、偏光子、半波長板、1/4波長板の働きを同時に持たせた。",
+   "src": "Nanophotonics 15(23), e70372",
+   "issue": "11月 掲載",
+   "d": "2026-11-26",
+   "url": "https://doi.org/10.1002/nap2.70372",
+   "k": [
+    "Jones calculus",
+    "Metasurface",
+    "Waveplate",
+    "Polarizer"
+   ]
+  }
+ ]
+}

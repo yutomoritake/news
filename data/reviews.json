@@ -1,8 +1,54 @@
 {
  "tab": "reviews",
- "updatedAt": "2026-12-12T18:31:23+09:00",
- "latest": "2026-12-02",
+ "updatedAt": "2026-12-13T16:52:28+09:00",
+ "latest": "2026-12-08",
  "items": [
+  {
+   "kind": "天文・科学社会",
+   "t": "ルービン天文台と、データが豊富な時代の新しい「道徳経済」",
+   "orig": "The Rubin Observatory and the emerging moral economy of data abundance",
+   "s": "Nature Reviews Physics の Perspective。題名によれば、ルービン天文台が生む大量データをめぐり、データの共有や利用に関する新しい規範（道徳経済）を論じる。要旨は取得できず、詳細は未確認。",
+   "src": "Nature Reviews Physics Perspective",
+   "issue": "Nature Reviews Physics 2026年12月",
+   "d": "2026-12-08",
+   "url": "https://www.nature.com/articles/s42254-026-01009-5",
+   "k": [
+    "Vera C. Rubin Observatory",
+    "Big data",
+    "Open data"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "光のコヒーレンス",
+   "t": "「構造化コヒーレンス」：離散モード間のコヒーレンスを資源とみなすチュートリアル",
+   "orig": "Structured coherence—a modern perspective on optical coherence as a resource: a tutorial",
+   "s": "偏光や空間モードなど離散自由度での部分コヒーレンスをコヒーレンス行列で定式化するチュートリアル。2モード系から結合した2つの2値自由度へ進み、コヒーレンスランクやエントロピー交換、cross-purity を導入して、集積フォトニクスでの活用を論じる。",
+   "src": "Advances in Optics and Photonics 18(4), 775–895（Tutorial）",
+   "issue": "Advances in Optics and Photonics 2026年12月",
+   "d": "2026-12-04",
+   "url": "https://opg.optica.org/aop/abstract.cfm?uri=aop-18-4-775",
+   "k": [
+    "Coherence (physics)",
+    "Polarization (waves)",
+    "Degree of coherence"
+   ]
+  },
+  {
+   "kind": "生体光学",
+   "t": "生体光学における偏光解消：測定法・機構とがん評価への応用のレビュー",
+   "orig": "Depolarization in biomedical optics: a scattered field of measurements, mechanisms, and utility in cancer assessment",
+   "s": "生体組織で偏光解消がイメージングのコントラストになる機構を整理し、測定法と解析指標、ファントムや組織での応用をまとめたレビュー。最後に、がん評価など臨床応用へ偏光計測を進めるための課題を示す。",
+   "src": "Advances in Optics and Photonics 18(4), 732–770（Review）",
+   "issue": "Advances in Optics and Photonics 2026年12月",
+   "d": "2026-11-25",
+   "url": "https://opg.optica.org/aop/abstract.cfm?uri=aop-18-4-732",
+   "k": [
+    "Polarimetry",
+    "Polarization (waves)",
+    "Biophotonics"
+   ]
+  },
   {
    "d": "2026-12-02",
    "issue": "Nature Reviews Physics（最近の号）",
