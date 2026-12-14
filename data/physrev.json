@@ -1,8 +1,24 @@
 {
  "tab": "physrev",
- "updatedAt": "2026-12-13T16:52:28+09:00",
+ "updatedAt": "2026-12-14T16:42:54+09:00",
  "latest": "2026-12-11",
  "items": [
+  {
+   "rel": 2,
+   "kind": "BIC・強結合",
+   "t": "vdW積層メタサーフェスで複数のquasi-BICと励起子を強結合させる",
+   "orig": "Engineering multiple QBICs-exciton strong coupling in van der Waals heterostructure metasurfaces",
+   "s": "バルクWS2のメタサーフェスに3層MoS2を重ね、対称性保護型とトロイダル双極子型の2種類のBICを両材料の励起子と室温で強結合させる設計を示した。構造の調整でラビ分裂は約43〜165 meVとなり、WSe2にも同じ手法が使える。",
+   "src": "Phys. Rev. B 114, 365401",
+   "issue": "12月 掲載",
+   "d": "2026-12-01",
+   "url": "https://journals.aps.org/prb/abstract/10.1103/5n35-zhqr",
+   "k": [
+    "Bound state in the continuum",
+    "Exciton-polariton",
+    "Tungsten disulfide"
+   ]
+  },
   {
    "rel": 2,
    "kind": "BIC",
@@ -143,6 +159,22 @@
     "Coherent perfect absorber",
     "Flexural wave",
     "Metamaterial"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "導波路QED・BIC",
+   "t": "巨大原子が生むダブロン型の連続体中束縛状態",
+   "orig": "Doublon bound states in the continuum through giant atoms",
+   "s": "構造化導波路と複数点で結合する「巨大原子」で、干渉と相互作用により2光子が閉じ込められるダブロン型BICが生じることを理論で示した。離れた原子間の散逸のない相互作用や、3準位巨大原子の仮想2光子放出の動力学にも現れる。",
+   "src": "Phys. Rev. Research 8, 043165",
+   "issue": "11月 掲載",
+   "d": "2026-11-17",
+   "url": "https://journals.aps.org/prresearch/abstract/10.1103/1zkl-j8tk",
+   "k": [
+    "Bound state in the continuum",
+    "Bose–Hubbard model",
+    "Two-photon physics"
    ]
   },
   {

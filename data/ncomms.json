@@ -1,8 +1,24 @@
 {
  "tab": "ncomms",
- "updatedAt": "2026-12-13T16:52:28+09:00",
+ "updatedAt": "2026-12-14T16:42:54+09:00",
  "latest": "2026-12-13",
  "items": [
+  {
+   "rel": 1,
+   "kind": "プラズモニクス・量子センシング",
+   "t": "多粒子プラズモン系による頑健でスケーラブルな量子センシング",
+   "orig": "Scalable quantum sensing with robust multiparticle plasmonic systems",
+   "s": "表面プラズモンが運ぶ量子的な光の信号を使うと、古典的な測定では見逃す水素を検出でき、雑音や損失があっても検出が100倍以上速くなることを示した。多粒子プラズモン系による拡張可能なセンシング基盤として提案する。",
+   "src": "Article",
+   "issue": "12月13日 オンライン掲載",
+   "d": "2026-12-13",
+   "url": "https://www.nature.com/articles/s41467-026-79931-6",
+   "k": [
+    "Surface plasmon polariton",
+    "Quantum sensor",
+    "Hydrogen sensor"
+   ]
+  },
   {
    "rel": 1,
    "kind": "マイクロ共振器",

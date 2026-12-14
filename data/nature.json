@@ -1,8 +1,40 @@
 {
  "tab": "nature",
- "updatedAt": "2026-12-12T18:31:23+09:00",
+ "updatedAt": "2026-12-14T16:42:54+09:00",
  "latest": "2026-12-09",
  "items": [
+  {
+   "rel": 1,
+   "kind": "量子フォトニクス",
+   "t": "異種材料の組み合わせでチップサイズの量子フォトニック回路へ",
+   "orig": "Quantum-photonic circuits made at chip size by combining materials",
+   "s": "半導体材料と窒化ケイ素（SiN）を組み合わせることで、量子フォトニック回路を小さなチップ上に作れるようになる可能性を解説した記事。",
+   "src": "News & Views",
+   "issue": "12月9日 オンライン掲載",
+   "d": "2026-12-09",
+   "url": "https://www.nature.com/articles/d41586-026-03933-z",
+   "k": [
+    "Integrated quantum photonics",
+    "Silicon nitride",
+    "Photonic integrated circuit"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "極薄のメタレンズが医療やスマホの光学を変える可能性（特集）",
+   "orig": "Breakthrough ‘metalens’ tech could transform medicine — and your phone",
+   "s": "メタマテリアルでつくる極薄レンズ（メタレンズ）が光学系を小さく鮮明にする可能性を取材した特集記事。結晶化を書き換えられる高分子で焦点を変える超音波メタレンズの研究にも触れ、医療画像やロボット、スマホへの応用を紹介する。",
+   "src": "News Feature",
+   "issue": "12月9日 オンライン掲載",
+   "d": "2026-12-09",
+   "url": "https://www.nature.com/articles/d41586-026-03962-8",
+   "k": [
+    "Metalens",
+    "Metamaterial",
+    "Medical ultrasound"
+   ]
+  },
   {
    "kind": "気候科学",
    "t": "大西洋子午面循環が弱まっても欧州の大部分は寒冷化しにくい",
