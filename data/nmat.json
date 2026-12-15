@@ -1,7 +1,7 @@
 {
  "tab": "nmat",
- "updatedAt": "2026-12-12T18:31:23+09:00",
- "latest": "2026-12-09",
+ "updatedAt": "2026-12-15T16:52:47+09:00",
+ "latest": "2026-12-14",
  "items": [
   {
    "d": "2026-12-04",
@@ -33,6 +33,22 @@
     "Quantum entanglement"
    ],
    "rel": 1
+  },
+  {
+   "kind": "物性・デバイス",
+   "t": "高抵抗・低電流で動くHfO2メモリスタアレイで低消費電力のインメモリ計算",
+   "orig": "Low-energy in-memory computing with high-resistance and low-current memristor arrays",
+   "s": "インメモリ計算の規模拡大を妨げている高抵抗メモリスタの不足に対し、Ru:Pt/HfO2/Pt素子が高抵抗状態で安定動作することを示し、高抵抗・低電流で動くウェハスケールのアレイも作製した。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-14",
+   "url": "https://www.nature.com/articles/s41563-026-02821-1",
+   "k": [
+    "Memristor",
+    "In-memory processing",
+    "Hafnium(IV) oxide",
+    "Resistive random-access memory"
+   ]
   },
   {
    "kind": "電池材料",

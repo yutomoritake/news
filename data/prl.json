@@ -1,8 +1,102 @@
 {
  "tab": "prl",
- "updatedAt": "2026-12-13T16:52:28+09:00",
- "latest": "Vol. 137 Issue 24",
+ "updatedAt": "2026-12-15T16:52:47+09:00",
+ "latest": "Vol. 137 Issue 25",
  "items": [
+  {
+   "rel": 1,
+   "kind": "プラズモニクス",
+   "t": "プラズモン干渉で電子線のコヒーレンスを探る：広がった電子波は干渉せず",
+   "orig": "Studying Electron Beam Coherence Using Plasmon Interference",
+   "s": "カソードルミネッセンス（CL）の角度分布で電子線励起の干渉性を調べた。デフォーカスした電子線によるSi3N4薄膜のCLは非干渉の和になる一方、1個の電子のエバネッセント場で励起した離れたプラズモン散乱体どうしのCLは干渉することを示した。",
+   "src": "Editors' Suggestion",
+   "issue": "Vol. 137 Issue 25（12月第3週）",
+   "d": "2026-12-14",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/v1p9-kgcy",
+   "k": [
+    "Cathodoluminescence",
+    "Surface plasmon",
+    "Coherence (physics)"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "ポラリトン",
+   "t": "励起子ポラリトン凝縮体の連続時間結晶を弱い制御光でコヒーレント制御",
+   "orig": "Coherent Control of a Polariton Continuous Time Crystal",
+   "s": "GaAs系マイクロ共振器中のスピン偏極ポラリトン凝縮体が示す自励GHz振動（連続時間結晶）に弱い制御光を当て、周波数引き込み・注入同期・位相固定を実現。フォノンを介した反作用も加わり、線幅が狭まりコヒーレンスが向上した。",
+   "src": "Letter",
+   "issue": "Vol. 137 Issue 25（12月第3週）",
+   "d": "2026-12-14",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/44jl-1b99",
+   "k": [
+    "Polariton",
+    "Time crystal",
+    "Injection locking",
+    "Optical microcavity"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "波動散乱",
+   "t": "非ユニタリ散乱で到達できる出力コヒーレンススペクトルを完全に特定",
+   "orig": "Coherence Spectrum Transformation in Nonunitary Wave Scattering",
+   "s": "損失のある（非ユニタリな）線形系で波を散乱させたとき、出力のコヒーレンススペクトルとして実現できるものを、行列式の等式とHornの不等式による必要十分条件で特定した。入力へのユニタリ制御で条件を満たす任意のスペクトルを作れることも示した。",
+   "src": "Letter",
+   "issue": "Vol. 137 Issue 25（12月第3週）",
+   "d": "2026-12-14",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/rsth-77hz",
+   "k": [
+    "Coherence (physics)",
+    "Scattering matrix",
+    "Non-Hermitian quantum mechanics"
+   ]
+  },
+  {
+   "kind": "プラズマ物理",
+   "t": "磁化ライナー爆縮のらせん構造は軸方向磁束の圧縮が起源",
+   "orig": "Experimental Evidence Linking Magnetic Flux Compression to Helical Structure Formation in Axially Magnetized Liner Implosions",
+   "s": "MagLIF型の軸方向磁化ライナー爆縮で現れる約10°のらせん状不安定構造について、その角度が印加磁場の強さではなく周囲の軸方向磁束量で決まることを実験で示した。周囲の低密度プラズマを含むMHD計算が傾向を再現した。",
+   "src": "Editors' Suggestion",
+   "issue": "Vol. 137 Issue 25（12月第3週）",
+   "d": "2026-12-14",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/51q9-c4zd",
+   "k": [
+    "Magnetized liner inertial fusion",
+    "Rayleigh–Taylor instability",
+    "Magnetohydrodynamics"
+   ]
+  },
+  {
+   "kind": "物性",
+   "t": "数層hBNの閉じ込めフォノン線幅をヘリウム3スピンエコーで測定",
+   "orig": "Intrinsic Linewidths of Confined Phonons in Few-Layer hBN",
+   "s": "ヘリウム3スピンエコー分光で数層hBN表面の層間シアーフォノンの固有線幅を測定。層数が4から2に減ると線幅が約1桁広がり、温度依存性はほぼ見られなかった。閉じ込めがフォノン減衰を強く左右することを示した。",
+   "src": "Editors' Suggestion",
+   "issue": "Vol. 137 Issue 25（12月第3週）",
+   "d": "2026-12-14",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/87mf-3g22",
+   "k": [
+    "Hexagonal boron nitride",
+    "Phonon",
+    "Helium atom scattering"
+   ]
+  },
+  {
+   "kind": "アクティブマター",
+   "t": "マイクロスイマーが二成分流体に泡状の双連続エマルションを作る",
+   "orig": "Microswimmers Create Bicontinuous Emulsions in Binary Fluids",
+   "s": "相分離する二成分流体中のマイクロスイマーを流体シミュレーションで調べ、自己推進（ソース双極子）と力双極子による能動的な混合が協働して動的な双連続構造を安定化することを示した。推進が強すぎると再び相分離する。",
+   "src": "Editors' Suggestion",
+   "issue": "Vol. 137 Issue 25（12月第3週）",
+   "d": "2026-12-14",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/mxyd-lntr",
+   "k": [
+    "Active matter",
+    "Emulsion",
+    "Phase separation"
+   ]
+  },
   {
    "rel": 2,
    "kind": "バレーフォトニクス",

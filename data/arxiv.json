@@ -1,8 +1,157 @@
 {
  "tab": "arxiv",
- "updatedAt": "2026-12-12T18:31:23+09:00",
- "latest": "2026-12-11",
+ "updatedAt": "2026-12-15T16:52:47+09:00",
+ "latest": "2026-12-15",
  "items": [
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "MgF2ナノ構造で遠紫外120〜150 nm帯のメタレンズを設計",
+   "orig": "MgF$_2$ metaoptics for FUV applications",
+   "s": "バルクMgF2基板上のナノ構造MgF2層・膜を用い、波長120〜150 nmの遠紫外で動く色収差型と広帯域アクロマート型のメタレンズを数値設計した。厚い透過光学系の吸収損失と色分散を抑えられると提案している。",
+   "src": "physics.optics · new",
+   "issue": "12月15日 の新着",
+   "d": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.19304",
+   "k": [
+    "Metasurface",
+    "Metalens",
+    "Ultraviolet"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "非エルミート光学",
+   "t": "時間遅れコヒーレント帰還で共振器系に例外点を任意パラメータで作る",
+   "orig": "Feedback control of exceptional points and topological phases",
+   "s": "光共振器と補助ボソンモードの結合系に、利得と位相シフトを持つ時間遅れコヒーレント帰還を加える理論。精密なパラメータ調整なしに例外点を生成でき、例外点が固有値曲面で幾何的に特徴づけられるトポロジカル相を分けることを示した。",
+   "src": "cond-mat.mtrl-sci · new（quant-ph にもクロスリスト）",
+   "issue": "12月15日 の新着",
+   "d": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.19278",
+   "k": [
+    "Exceptional point",
+    "Non-Hermitian quantum mechanics",
+    "Feedback"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "トポロジカルフォトニクス",
+   "t": "チャーン絶縁体のカイラル端状態とディラック共振器を混成し渦固有モードを実現",
+   "orig": "Photonic Chern-Dirac cavity",
+   "s": "チャーン絶縁体内側のカイラル端状態をディラックコーン領域の縮退モードと混成させ、量子化軌道角運動量を持つ非縮退の渦固有状態を作った。マイクロ波フォトニック結晶の11×11セル共振器で近接場走査し、2π・4πの位相巻きを観測した。",
+   "src": "physics.optics · new",
+   "issue": "12月14日 の新着",
+   "d": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.18006",
+   "k": [
+    "Topological insulator",
+    "Photonic crystal",
+    "Dirac cone",
+    "Orbital angular momentum of light"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "BIC",
+   "t": "低屈折率格子とDBRで作る半導体ウエハ集積の対称性保護BIC共振器でレーザー発振",
+   "orig": "Semiconductor Wafer-Integrated Bound-State-in-the-Continuum Cavities Validated by Lasing",
+   "s": "DBRで回折次数への漏れを抑え、基板より低屈折率の格子でも対称性保護BICで高Qを得る設計を示した。GaAs/AlAs DBR・InGaAs量子井戸上のSiO2格子で10 Kのレーザー発振（線幅40 pm）を確認し、格子形状で波長を約5 nm調整した。",
+   "src": "physics.optics · new",
+   "issue": "12月14日 の新着",
+   "d": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.17650",
+   "k": [
+    "Bound state in the continuum",
+    "Distributed Bragg reflector",
+    "Laser",
+    "Diffraction grating"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "非エルミート物理",
+   "t": "高次例外点まで含む非エルミート縮退の普遍的位相不変量「次数」を構成",
+   "orig": "Stratification Topology of Non-Hermitian Degeneracies: A Universal Degree and Its Shadows",
+   "s": "対称性のない非エルミート縮退をジョルダン型の階層で分類し、高次例外点まで保存される整数の「次数」を与えた。周囲の固有値ブレイド・分数量子化ベリー位相・チャーン数がその「影」となり、単一ループの固有値追跡でEP3などを検出できると論じる。",
+   "src": "cond-mat.mes-hall · new",
+   "issue": "12月14日 の新着",
+   "d": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.17533",
+   "k": [
+    "Exceptional point",
+    "Non-Hermitian quantum mechanics",
+    "Braid group",
+    "Berry phase"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "近接場光学",
+   "t": "AIエージェントが計画したs-SNOM測定でhBN双曲型共振器の局所状態密度を探る",
+   "orig": "Agentic Probe of Hyperbolic Cavities: From Theory to Experiment",
+   "s": "AIエージェント群が仮説立案から実験計画・解析までを担い、hBN双曲型平面共振器近傍の光学的局所状態密度をs-SNOMで調べた。探針を離すときの散乱信号の減衰が周波数に依存することを測定し、高波数モードの寄与の違いとして電磁気モデルで説明した。",
+   "src": "physics.optics · new",
+   "issue": "12月14日 の新着",
+   "d": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.17752",
+   "k": [
+    "Near-field scanning optical microscope",
+    "Hexagonal boron nitride",
+    "Hyperbolic metamaterial",
+    "Density of states"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "非エルミート物理",
+   "t": "結合1本の弱い非相反性で格子全体に広がる「スプラッシュ状態」を理論提案",
+   "orig": "Non-Hermitian splash states: harnessing degenerate states as a global ultra-strong amplifier",
+   "s": "格子の結合1本だけを弱く非相反にすると、全初期状態が格子を横切る直線状の状態へ向かう現象を理論で示した。サイズとともに縮退度が増す準位が成長率を高め、スキン効果と違い閾値も局在長もない。メタマテリアルでの検出を提案。",
+   "src": "cond-mat.mes-hall · new",
+   "issue": "12月14日 の新着",
+   "d": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.17553",
+   "k": [
+    "Non-Hermitian quantum mechanics",
+    "Metamaterial",
+    "Lattice model (physics)"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "人工波動系",
+   "t": "共振器マグノニクスで「特異点ネクサス」を動的に周回し決定論的なカイラル状態移行",
+   "orig": "Dynamically encircling a singularity nexus for chiral state transfer",
+   "s": "マイクロ波共振器とYIG球の非線形共振器マグノニクス系で、安定状態の曲面が合流する「特異点ネクサス」を動的に周回し、定常状態間の決定論的なカイラル状態移行を実験で示した。例外点周回でなく大域幾何に由来すると論じる。",
+   "src": "quant-ph · new",
+   "issue": "12月14日 の新着",
+   "d": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.18454",
+   "k": [
+    "Magnon",
+    "Yttrium iron garnet",
+    "Exceptional point",
+    "Microwave cavity"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "量子光学",
+   "t": "構造化光浴中の2光子自然放出を厳密に解き2光子の連続体中束縛状態を発見",
+   "orig": "Non-Markovian two-photon emission and bound-states in structured baths",
+   "s": "二重励起エミッタが構造化光浴やジャイアント原子配置で2光子を放出する過程を厳密に記述した。バンドギャップ中の2光子束縛状態、片方の光子だけ残る半束縛状態、1光子に対応物のない2光子の連続体中束縛状態を見いだした。",
+   "src": "quant-ph · new",
+   "issue": "12月14日 の新着",
+   "d": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.17602",
+   "k": [
+    "Bound state in the continuum",
+    "Spontaneous emission",
+    "Photonic crystal"
+   ]
+  },
   {
    "rel": 2,
    "kind": "BIC・開放系",

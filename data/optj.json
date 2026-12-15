@@ -1,7 +1,7 @@
 {
  "tab": "optj",
- "updatedAt": "2026-12-13T16:52:28+09:00",
- "latest": "2026-12-10",
+ "updatedAt": "2026-12-15T16:52:47+09:00",
+ "latest": "2026-12-12",
  "items": [
   {
    "rel": 2,
@@ -35,6 +35,23 @@
     "Fabry–Pérot interferometer",
     "Q factor",
     "Coupled mode theory"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "メタ・ピンホールで全ストークス偏光を測る走査型共焦点顕微鏡",
+   "orig": "Full-Stokes Polarization Scanning Confocal Microscopy Enabled by a Meta-Pinhole",
+   "s": "共焦点顕微鏡のピンホールをメタサーフェス製の「メタ・ピンホール」に置き換え、通常のレーザー走査のまま散乱面の全ストークス偏光像を取得した。偏光情報により、通常の共焦点像では見えない微小欠陥を識別できることを示した。",
+   "src": "Nanophotonics 15(23), e70405 · Research Article",
+   "issue": "12月 掲載",
+   "d": "2026-12-12",
+   "url": "https://doi.org/10.1002/nap2.70405",
+   "k": [
+    "Metasurface",
+    "Stokes parameters",
+    "Confocal microscopy",
+    "Polarimetry"
    ]
   },
   {

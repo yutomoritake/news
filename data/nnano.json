@@ -1,7 +1,7 @@
 {
  "tab": "nnano",
- "updatedAt": "2026-12-13T16:52:28+09:00",
- "latest": "2026-12-11",
+ "updatedAt": "2026-12-15T16:52:47+09:00",
+ "latest": "2026-12-14",
  "items": [
   {
    "d": "2026-12-04",
@@ -17,6 +17,88 @@
     "Metasurface",
     "Bound state in the continuum",
     "Laser"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "一体型の広帯域アクロマティック・メタレンズアレイで単一ショット4次元ライトフィールド撮像",
+   "orig": "Single-shot four-dimensional light-field imaging with a monolithic broadband achromatic metalens array",
+   "s": "一体構造で作った広帯域・色収差補正のメタレンズアレイを用い、1回の撮影で4次元ライトフィールド（位置と方向の情報）を取得する撮像を扱う研究。要旨は未取得で、原題からわかる範囲の紹介。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-14",
+   "url": "https://www.nature.com/articles/s41565-026-02346-3",
+   "k": [
+    "Metalens",
+    "Light field camera",
+    "Chromatic aberration",
+    "Metasurface"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "ナノフォトニクス・ポラリトン",
+   "t": "窒化ホウ素ナノ共振器の双曲型ささやき回廊モードを近接場で可視化",
+   "orig": "Near-field imaging of hyperbolic whispering-gallery modes in boron nitride nanocavities",
+   "s": "窒化ホウ素のナノ共振器に生じる双曲型のささやき回廊モードを近接場顕微法で実空間イメージングした研究。要旨は未取得で、原題からわかる範囲の紹介。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-14",
+   "url": "https://www.nature.com/articles/s41565-026-02338-3",
+   "k": [
+    "Whispering-gallery wave",
+    "Boron nitride",
+    "Hyperbolic metamaterial",
+    "Near-field scanning optical microscope"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "ナノ光学・2次元半導体",
+   "t": "ゲート付き単層半導体からの発光を原子分解能で観測",
+   "orig": "Atomically resolved light emission from gated monolayer semiconductors",
+   "s": "ゲート電圧をかけた単層半導体からの発光を原子スケールの分解能で捉えた研究。要旨は未取得で、原題からわかる範囲の紹介。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-14",
+   "url": "https://www.nature.com/articles/s41565-026-02334-7",
+   "k": [
+    "Transition metal dichalcogenide monolayers",
+    "Exciton",
+    "Field-effect transistor"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "一体型で色収差のないメタレンズを実現する道筋（解説）",
+   "orig": "A monolithic route to achromatic metalenses",
+   "s": "一体構造による色収差補正メタレンズの作製に関する News & Views。同日掲載のメタレンズアレイ論文に関連する解説とみられるが、本文は未確認。",
+   "src": "News & Views",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-14",
+   "url": "https://www.nature.com/articles/s41565-026-02357-0",
+   "k": [
+    "Metalens",
+    "Chromatic aberration",
+    "Metasurface"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "ナノフォトニクス・ポラリトン",
+   "t": "2次元材料中の超閉じ込め光モードを超高分解能で観る（解説）",
+   "orig": "Ultramicroscopy of superconfined photonic modes in 2D materials",
+   "s": "2次元材料に強く閉じ込められた光学モードを高分解能顕微法で観測することを扱う短い解説記事。本文・要旨は未取得で、原題からわかる範囲の紹介。",
+   "src": "解説（News & Views と推定）",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-14",
+   "url": "https://www.nature.com/articles/s41565-026-02352-5",
+   "k": [
+    "Polariton",
+    "Two-dimensional materials",
+    "Near-field scanning optical microscope"
    ]
   },
   {
@@ -65,6 +147,50 @@
     "Optically detected magnetic resonance",
     "Hexagonal boron nitride",
     "Pentacene"
+   ]
+  },
+  {
+   "kind": "ナノ材料・メモリ",
+   "t": "10nm以下のSnSナノピラーを低温成長し多値メモリに応用",
+   "orig": "Low-temperature growth of sub-10 nm SnS nanopillars for multilevel memory",
+   "s": "スケーラブルな低温プロセスでナノサイズのSnSメモリスタを作製し、安定した抵抗切り替えと多段階のコンダクタンス設定ができることを示した。ニューロモルフィック用ハードウェアへの応用を想定している。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-14",
+   "url": "https://www.nature.com/articles/s41565-026-02347-2",
+   "k": [
+    "Tin(II) sulfide",
+    "Memristor",
+    "Neuromorphic computing"
+   ]
+  },
+  {
+   "kind": "ナノ光学",
+   "t": "欠けた原子と失われた光子：欠陥と発光をめぐる解説",
+   "orig": "Missing atoms, missing photons",
+   "s": "原子の欠損（欠陥）と光子の関係を題材にした短い解説記事。本文・要旨は未取得で、原題からわかる範囲の紹介。",
+   "src": "解説（News & Views と推定）",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-14",
+   "url": "https://www.nature.com/articles/s41565-026-02356-1",
+   "k": [
+    "Crystallographic defect",
+    "Photon"
+   ]
+  },
+  {
+   "kind": "ナノ材料",
+   "t": "半導体をナノスケールで押し出し成形する（解説）",
+   "orig": "Extruding semiconductors at the nanoscale",
+   "s": "半導体をナノスケールで押し出すように成長・成形する手法を扱う短い解説記事。本文・要旨は未取得で、原題からわかる範囲の紹介。",
+   "src": "解説（News & Views と推定）",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-14",
+   "url": "https://www.nature.com/articles/s41565-026-02358-z",
+   "k": [
+    "Extrusion",
+    "Semiconductor",
+    "Nanotechnology"
    ]
   },
   {

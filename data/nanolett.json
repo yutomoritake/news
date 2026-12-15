@@ -1,7 +1,7 @@
 {
  "tab": "nanolett",
- "updatedAt": "2026-12-13T16:52:28+09:00",
- "latest": "2026-12-11",
+ "updatedAt": "2026-12-15T16:52:47+09:00",
+ "latest": "2026-12-14",
  "items": [
   {
    "rel": 2,
@@ -49,6 +49,57 @@
     "Metasurface",
     "Geometric phase",
     "Polarization (waves)"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "キラルプラズモニクス",
+   "t": "光で誘起するキラリティ：アキラルなプラズモン構造を回折限界以下で非対称化",
+   "orig": "Photoinduced Chirality on Achiral Plasmonic Nanostructures under the Diffraction Limit",
+   "s": "偏光など照明条件で決まる近接場パターンに沿って金属表面を光化学的に変形させ、アキラルなプラズモン共振器の鏡映対称性を破る手法の研究を概観する。回折限界以下の特徴をもつキラル構造の作製法としての特性と限界を整理している。",
+   "src": "Letter",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-14",
+   "url": "https://pubs.acs.org/doi/10.1021/acs.nanolett.6c04594",
+   "k": [
+    "Chirality",
+    "Surface plasmon",
+    "Circular dichroism",
+    "Photocatalysis"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "フォノンポラリトン",
+   "t": "表面フォノンポラリトンが多原子分子の熱放射解離を最大225倍加速（理論）",
+   "orig": "Surface Phonon Polaritons Enhance Polyatomic Radiative Thermal Dissociation",
+   "s": "周囲の熱赤外光の吸収で進む分子の放射解離を、状態密度を取り込んだマスター方程式で扱い、Au/MgO平面共振器中の(H2O)2Cl−に適用した。MgO表面フォノンポラリトンによる近接場状態密度の増大で、解離速度が最大225倍になると予測した。",
+   "src": "Letter",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-14",
+   "url": "https://pubs.acs.org/doi/10.1021/acs.nanolett.6c04264",
+   "k": [
+    "Surface phonon polariton",
+    "Density of states",
+    "Reststrahlen effect",
+    "Thermal radiation"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタマテリアル・熱放射",
+   "t": "チョウの鱗粉に倣った伸縮メタスキンで可視色と赤外放射率を同時制御",
+   "orig": "Dynamic Metaskins Inspired by Lepidopteran Scales for a Compatible Modulation toward Visible and Thermal Infrared Regions",
+   "s": "微細リブとナノラメラが共存する鱗粉の階層構造を模したエラストマー製メタスキンを作製した。80°まで見える構造色を示しつつ、伸張ひずみで8〜14 µm帯の赤外放射率を0.35連続的に変えられることを示した。",
+   "src": "Letter",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-14",
+   "url": "https://pubs.acs.org/doi/10.1021/acs.nanolett.6c03512",
+   "k": [
+    "Metamaterial",
+    "Structural coloration",
+    "Emissivity",
+    "Lepidoptera"
    ]
   },
   {

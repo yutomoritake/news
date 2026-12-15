@@ -1,8 +1,25 @@
 {
  "tab": "nphoton",
- "updatedAt": "2026-12-12T18:31:23+09:00",
- "latest": "2026-12-10",
+ "updatedAt": "2026-12-15T16:52:47+09:00",
+ "latest": "2026-12-14",
  "items": [
+  {
+   "rel": 1,
+   "kind": "エキシトン・ポラリトン",
+   "t": "ペロブスカイト微小共振器でポラリトン凝縮体の無回折流を光で切り替え",
+   "orig": "Optically reconfigurable canalization of exciton–polaritons in a non-hyperbolic perovskite",
+   "s": "複屈折性CsPbBr3結晶を平面微小共振器に入れ、双曲型・平坦・放物型と移り変わる異方的バンドを利用して、非共鳴励起したポラリトン凝縮体を20倍超に平行化した無回折流（カナリゼーション）を実現。励起スポット径で双曲型と放物型の領域を切り替え、伝搬を光で再構成できることを示した。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-14",
+   "url": "https://www.nature.com/articles/s41566-026-02053-4",
+   "k": [
+    "Exciton-polariton",
+    "Optical microcavity",
+    "Birefringence",
+    "Hyperbolic metamaterial"
+   ]
+  },
   {
    "d": "2026-12-10",
    "issue": "12月 オンライン掲載",

@@ -1,8 +1,24 @@
 {
  "tab": "physrev",
- "updatedAt": "2026-12-14T16:42:54+09:00",
- "latest": "2026-12-11",
+ "updatedAt": "2026-12-15T16:52:47+09:00",
+ "latest": "2026-12-14",
  "items": [
+  {
+   "rel": 2,
+   "kind": "非エルミート光学",
+   "t": "受動フォトニック分子で例外点周回を時間的にプログラム",
+   "orig": "Temporally programmable exceptional point encircling in a non-Hermitian photonic molecule",
+   "s": "中央に吸収ミラーを共有する2つの損失共振器からなる受動フォトニック分子で、超モード間の損失差によって利得なしで例外点を固定した。片側だけの時間変調でFloquet的な周回経路を作り、入力にほぼよらないキラルなモード切替と方向依存の周波数変換を示した。",
+   "src": "Phys. Rev. A 114, 063511",
+   "issue": "12月 掲載",
+   "d": "2026-12-14",
+   "url": "https://journals.aps.org/pra/abstract/10.1103/88rd-3lvy",
+   "k": [
+    "Exceptional point",
+    "Non-Hermitian quantum mechanics",
+    "Floquet theory"
+   ]
+  },
   {
    "rel": 2,
    "kind": "BIC・強結合",
@@ -65,6 +81,72 @@
     "Quasinormal mode",
     "Perfectly matched layer",
     "Optical resonator"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "BIC",
+   "t": "散乱ゼロと共鳴極の合体が生む合成BICと散乱特異点の転移",
+   "orig": "Scattering-singularity transition mediated by synthetic bound states in the continuum",
+   "s": "3モードの共振器マグノニクス系で散乱行列のゼロと共鳴極を複素周波数面で近づけて合体させ、その点に合成BICが現れて2つの散乱相を分けることを示した。モード重なりを約2 mm（λ/15）変えるだけで反射優位から透過優位へ切り替わった。",
+   "src": "Phys. Rev. B 114, 324409",
+   "issue": "12月 掲載",
+   "d": "2026-12-14",
+   "url": "https://journals.aps.org/prb/abstract/10.1103/r1sc-cbbv",
+   "k": [
+    "Bound state in the continuum",
+    "Scattering matrix",
+    "Magnonics"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "トポロジカルフォトニクス",
+   "t": "カゴメ格子のディラック点対消滅とその障害をオイラー数と四元数電荷で説明",
+   "orig": "Dirac points annihilation and its obstruction characterized by Euler number and quaternionic charges in kagome lattice",
+   "s": "時間反転対称な3バンドのカゴメ格子模型で、ディラック点が対消滅できる場合と位相的に妨げられる場合を、部分領域の「パッチ」オイラー数とホモトピー論による四元数電荷で分類した。フォトニック格子で対消滅を制御する1パラメータの手順も提案した。",
+   "src": "Phys. Rev. B 114",
+   "issue": "12月 掲載",
+   "d": "2026-12-14",
+   "url": "https://journals.aps.org/prb/abstract/10.1103/fk3s-t1ws",
+   "k": [
+    "Kagome lattice",
+    "Dirac cone",
+    "Topological order",
+    "Quaternion group"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "非エルミート物理",
+   "t": "PT対称二量体：雑音で非破れ相から逃げ出し、非線形減衰で安定化",
+   "orig": "Noise-induced escape and nonlinear-damping stabilization in a parity-time dimer",
+   "s": "利得と損失が釣り合う結合共振器（PT二量体）にDuffing非線形性と雑音を入れると、PT非破れ相は引き込みのない有限領域に限られ、ゆらぎで暴走解へ逃げることを示した。利得側に2光子損失を加えると双安定な安定状態が回復する。",
+   "src": "Phys. Rev. Research 8, 043251",
+   "issue": "12月 掲載",
+   "d": "2026-12-14",
+   "url": "https://journals.aps.org/prresearch/abstract/10.1103/nmhm-p7hv",
+   "k": [
+    "PT-symmetry",
+    "Non-Hermitian quantum mechanics",
+    "Duffing equation"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "ポラリトン",
+   "t": "励起子ポラリトンの3次分極のスペクトル位相を多次元分光で追跡",
+   "orig": "Spectral phase of the third-order polarization of exciton-polaritons",
+   "s": "楔形GaAs系マイクロ共振器で多次元コヒーレント分光を行い、デチューニングと偏光配置を変えて四光波混合の振幅とスペクトル位相を分離測定した。反交差を挟んで上・下ポラリトンの位相分散の符号が反転することを示した。",
+   "src": "Phys. Rev. B 114, 345412",
+   "issue": "12月 掲載",
+   "d": "2026-12-14",
+   "url": "https://journals.aps.org/prb/abstract/10.1103/zjr1-3hsd",
+   "k": [
+    "Polariton",
+    "Exciton",
+    "Four-wave mixing",
+    "Optical microcavity"
    ]
   },
   {

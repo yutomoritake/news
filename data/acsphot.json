@@ -1,8 +1,25 @@
 {
  "tab": "acsphot",
- "updatedAt": "2026-12-12T18:31:23+09:00",
- "latest": "2026-11-10",
+ "updatedAt": "2026-12-15T16:52:47+09:00",
+ "latest": "2026-12-02",
  "items": [
+  {
+   "rel": 1,
+   "kind": "トポロジカルフォトニクス",
+   "t": "ランダム置換「ドーピング」でスピン・バレーホール相を誘起するトポロジカル光合金",
+   "orig": "Time-Reversal Invariant Topological Photonic Alloy",
+   "s": "平行平板導波路のフォトニック結晶にランダムな置換型の乱れを入れ、局所的なミラー対称性の破れで量子スピンホール転移、面内対称性の破れで量子バレーホール転移を起こした。反射位相の巻き数でトポロジーを確認し、系が大きくなると転移に要するドープ濃度がゼロに近づくことを示した。",
+   "src": "Article · ACS Photonics 13(23), 7042（12月2日号）",
+   "issue": "12月 オンライン掲載",
+   "url": "https://pubs.acs.org/apchd5/article-abstract/13/23/7042/5470501/Time-Reversal-Invariant-Topological-Photonic-Alloy",
+   "k": [
+    "Topological insulator",
+    "Quantum spin Hall effect",
+    "Valleytronics",
+    "Photonic crystal"
+   ],
+   "d": "2026-12-02"
+  },
   {
    "rel": 1,
    "kind": "量子センシング・NV中心",
