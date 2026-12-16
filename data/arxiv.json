@@ -1,8 +1,199 @@
 {
  "tab": "arxiv",
- "updatedAt": "2026-12-15T16:52:47+09:00",
- "latest": "2026-12-15",
+ "updatedAt": "2026-12-16T16:35:52+09:00",
+ "latest": "2026-12-16",
  "items": [
+  {
+   "rel": 2,
+   "kind": "非エルミート光学",
+   "t": "利得・損失を持つPT対称ブルースター・メタサーフェスで例外点と角度固定の縮退点",
+   "orig": "Parity-Time Symmetric Brewster Metasurfaces",
+   "s": "利得と損失を釣り合わせたPT対称メタサーフェスにブルースター効果を組み合わせ、例外点と二重縮退（ダイアボリック）点が現れることを示した。ブルースター角上の縮退点は利得・損失の強さを変えても角度が動かず、漏れの少ない透過を頑健に保てるとする。",
+   "src": "physics.optics · new",
+   "issue": "12月16日 の新着",
+   "d": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.24150",
+   "k": [
+    "Exceptional point",
+    "Brewster's angle",
+    "Metasurface"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "非エルミート物理",
+   "t": "例外点でのスペクトル応答と固有状態応答を結ぶ幾何学的な因子分解",
+   "orig": "Geometric factorization of spectral and eigenstate response at exceptional points",
+   "s": "例外点近傍で、摂動に対する固有値のずれと固有ベクトルの変化の主要項が、規格化した右固有状態の計量という幾何学量で結びつくことを導いた。純粋状態ではこの計量が量子フィッシャー情報を与えることも示した。",
+   "src": "physics.optics · cross",
+   "issue": "12月16日 の新着",
+   "d": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.24321",
+   "k": [
+    "Exceptional point",
+    "Fisher information",
+    "Non-Hermitian quantum mechanics"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "トポロジカル音響",
+   "t": "実空間で重なり位相空間でだけ分かれるギャップ内モードを音響格子で観測",
+   "orig": "Observation of phase-space topology",
+   "s": "音響格子で、実空間では同じ場所に重なりながら位相空間でのみ分離する、互いに逆向きのカイラリティを持つギャップ内モードを測定した。再構成した位相空間シンボルの巻き数が、囲まれたモードのカイラリティと一致することを確かめた。",
+   "src": "cond-mat.mes-hall · new",
+   "issue": "12月16日 の新着",
+   "d": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.24860",
+   "k": [
+    "Phase space",
+    "Winding number",
+    "Acoustic metamaterial"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "時間フォトニック結晶",
+   "t": "強い時間的乱れが時間フォトニック結晶をトポロジカル相へ転移させる",
+   "orig": "Disorder induced topological phase transition in time photonic crystals",
+   "s": "誘電率を時間的に周期変調した時間フォトニック結晶に強い時間的乱れを加えると、自明な相が非自明な相へ移る時間版のトポロジカル・アンダーソン絶縁体になることを示した。時間端状態の誘起や周波数選択的な増幅につながるとする。",
+   "src": "physics.optics · new",
+   "issue": "12月16日 の新着",
+   "d": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.23628",
+   "k": [
+    "Photonic crystal",
+    "Anderson localization",
+    "Topological insulator"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "時間変調メディア",
+   "t": "カイラル対称な時間的乱れが生む時間版ダイソン異常とトポロジカル界面状態",
+   "orig": "Temporal topology and Dyson anomaly in disordered chiral time-varying media",
+   "s": "カイラル対称性を持つ時間的乱れを含む時変媒質を解析し、増幅されるスペクトルの中に透過の落ち込み（時間版ダイソン異常）と、乱れが誘起するトポロジカル界面状態が現れることを示した。これらの痕跡はカイラル対称性が崩れても残るという。",
+   "src": "physics.optics · new",
+   "issue": "12月16日 の新着",
+   "d": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.24590",
+   "k": [
+    "Anderson localization",
+    "Topological insulator"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "フォトニック結晶",
+   "t": "不確定性原理でブロッホ波の有効長を定義、バンドギャップが保たれる最小長",
+   "orig": "Defining the Effective Length of Bloch Waves via the Uncertainty Principle",
+   "s": "不確定性原理を用いて、周期構造を短くしたときにフォトニックバンドギャップがつながって消える最小の長さ（ブロッホ波の有効長）を閉じた式で与えた。フォトニック結晶とファイバーブラッググレーティングの計算、およびグレーティングの実験で確かめた。",
+   "src": "physics.optics · new",
+   "issue": "12月16日 の新着",
+   "d": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.23258",
+   "k": [
+    "Bloch's theorem",
+    "Photonic crystal",
+    "Fiber Bragg grating",
+    "Uncertainty principle"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "ナノフォトニクス",
+   "t": "光ナノファイバー上のナノ構造で発光体とファイバーの結合を強め向きを揃える",
+   "orig": "Nanostructures on optical nanofibers for enhanced and directional emitter-waveguide coupling",
+   "s": "細く引き伸ばした光ナノファイバー上にプラズモニック・アンテナや誘電体構造を載せる設計を計算し、アンテナは発光を増強してファイバー内へ優先的に送り、誘電体構造は導波モードへの結合率を素のファイバーの約30%から約70%に高めることを示した。",
+   "src": "physics.optics · new",
+   "issue": "12月16日 の新着",
+   "d": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.24088",
+   "k": [
+    "Optical fiber",
+    "Purcell effect",
+    "Surface plasmon"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "双曲型材料",
+   "t": "異方性結晶β-CuIが極端紫外で約1.3 eV幅の双曲型分散を示す",
+   "orig": "Harvesting Epsilon-Near-Zero Hyperbolicity of Anisotropic Crystals at Extreme Ultraviolet Frequencies",
+   "s": "第一原理計算で異方性結晶GeSeとβ-CuIの極端紫外域の誘電応答を調べ、誘電率の符号が方向で異なる双曲型の帯域が現れることを示した。β-CuIの帯域は約1.3 eVで、GeSeの約0.14 eVより大幅に広い。",
+   "src": "physics.optics · cross",
+   "issue": "12月16日 の新着",
+   "d": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.24021",
+   "k": [
+    "Hyperbolic metamaterial",
+    "Extreme ultraviolet"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "光の多体系",
+   "t": "面発光レーザーの縞・リング状パターンを光の超固体として解釈",
+   "orig": "Laser light supersolids",
+   "s": "広面積の面発光半導体レーザー（VCSEL）に現れる縞やリング状の発光パターンを、長距離の空間コヒーレンスを持つ弱結合の光子超固体とみなせることを、マクスウェル・ブロッホ方程式とスウィフト・ホーエンベルグ理論にもとづいて示した。",
+   "src": "physics.optics · cross",
+   "issue": "12月16日 の新着",
+   "d": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.24205",
+   "k": [
+    "Supersolid",
+    "Vertical-cavity surface-emitting laser",
+    "Pattern formation"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "キラル光学",
+   "t": "ねじれ欠陥を持つキラル薄膜で透過光の幾何学的位相が敏感に変わる",
+   "orig": "Nanoscale architecture and geometric phases",
+   "s": "螺旋構造のキラル薄膜にねじれ欠陥を入れた場合を転送行列法で計算し、反射率がほとんど変わらなくても透過光の幾何学的位相は欠陥の位置に敏感であることを示した。ただし180°のねじれは垂直入射では影響しない。",
+   "src": "physics.optics · new",
+   "issue": "12月16日 の新着",
+   "d": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.23317",
+   "k": [
+    "Geometric phase",
+    "Transfer-matrix method (optics)",
+    "Chirality (electromagnetism)"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "量子ナノフォトニクス",
+   "t": "室温のプラズモニック・ナノ共振器でサブピコ秒のラマン量子ビット操作",
+   "orig": "Sub-Picosecond Single-Qubit Raman Control in a Room-Temperature Plasmonic Nanocavity",
+   "s": "プラズモニック・ナノ共振器を用い、室温で分子の量子ビットを大きく離調したラマン遷移によりサブピコ秒で操作する方式を提案した。50ゲートにわたり、クリフォードゲートあたり約99.8%の忠実度が見込めると計算した。",
+   "src": "physics.optics · cross",
+   "issue": "12月16日 の新着",
+   "d": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.24320",
+   "k": [
+    "Raman scattering",
+    "Qubit",
+    "Surface plasmon"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "量子フォトニクス",
+   "t": "高次元もつれ光子対の空間相関がブロッホ振動の半周期で復活",
+   "orig": "Bloch oscillations and correlation revivals of high-dimensionally entangled particles",
+   "s": "高次元にもつれた粒子対が傾いた格子中でブロッホ振動するとき、2粒子の空間相関が1粒子のブロッホ周期の半分で復活し、帯間のランダウ・ツェナー遷移が別の復活を生むことを示した。再構成可能なフォトニック基盤の実験で確かめた。",
+   "src": "physics.optics · cross",
+   "issue": "12月16日 の新着",
+   "d": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.23518",
+   "k": [
+    "Bloch oscillations",
+    "Quantum entanglement",
+    "Landau–Zener formula"
+   ]
+  },
   {
    "rel": 1,
    "kind": "メタサーフェス",

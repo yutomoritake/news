@@ -1,6 +1,6 @@
 {
  "tab": "physrev",
- "updatedAt": "2026-12-15T16:52:47+09:00",
+ "updatedAt": "2026-12-16T16:35:52+09:00",
  "latest": "2026-12-14",
  "items": [
   {
@@ -305,22 +305,6 @@
     "Topological insulator",
     "Phononic crystal",
     "Acoustic metamaterial"
-   ]
-  },
-  {
-   "d": "2026-10-02",
-   "issue": "10月 掲載",
-   "kind": "キラルメタサーフェス",
-   "orig": "Dual-modulation-driven triple state control of optical chirality in a heterostructure metasurface",
-   "rel": 2,
-   "s": "メタサーフェスのキラル光学応答を2つの変調で能動的に制御する提案と実験。",
-   "src": "Phys. Rev. Applied 26, 044007",
-   "t": "ヘテロ構造メタサーフェスで光のキラリティを3状態に切り替える二重変調",
-   "url": "https://journals.aps.org/prapplied/subjects/metamaterials",
-   "k": [
-    "Metasurface",
-    "Circular dichroism",
-    "Chirality (electromagnetism)"
    ]
   }
  ]

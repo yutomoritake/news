@@ -1,6 +1,6 @@
 {
  "tab": "ncomms",
- "updatedAt": "2026-12-14T16:42:54+09:00",
+ "updatedAt": "2026-12-16T16:35:52+09:00",
  "latest": "2026-12-13",
  "items": [
   {
@@ -178,22 +178,6 @@
     "Optomechanics",
     "Photonic crystal",
     "Ground state"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "可変メタサーフェス",
-   "t": "電気で切り替えられる可視光用の励起子メタ原子",
-   "orig": "Excitonic electrically tunable metaatoms for visible light",
-   "s": "脱ドープした共役ポリマーの励起子吸収が可視域で負の誘電率（光学的金属性）を生み、異方的ナノ構造が局在表面励起子ポラリトン共鳴を示す。小さなバイアスによる可逆ドープでこれを消せるため、消去・書き換え可能なホログラムを実現した。",
-   "src": "Article",
-   "issue": "11月25日 オンライン掲載",
-   "d": "2026-11-25",
-   "url": "https://www.nature.com/articles/s41467-026-79552-z",
-   "k": [
-    "Metasurface",
-    "Exciton-polariton",
-    "Conductive polymer"
    ]
   }
  ]
