@@ -17,7 +17,8 @@
     "Bound state in the continuum",
     "Photonic crystal",
     "Topological charge"
-   ]
+   ],
+   "partial": true
   },
   {
    "rel": 2,
@@ -33,7 +34,8 @@
     "Quasicrystal",
     "Diffraction",
     "Aperiodic tiling"
-   ]
+   ],
+   "partial": true
   },
   {
    "rel": 1,
@@ -49,7 +51,8 @@
     "Flat band",
     "Landau quantization",
     "Exceptional point"
-   ]
+   ],
+   "partial": true
   },
   {
    "rel": 1,
@@ -65,7 +68,8 @@
     "Purcell effect",
     "Hot electron",
     "Optical microcavity"
-   ]
+   ],
+   "partial": true
   },
   {
    "rel": 1,
@@ -81,7 +85,8 @@
     "Quasicrystal",
     "Localization",
     "Mechanical metamaterial"
-   ]
+   ],
+   "partial": true
   },
   {
    "rel": 1,
@@ -708,6 +713,13 @@
     "Brane",
     "Spin-½"
    ]
+  }
+ ],
+ "gaps": [
+  {
+   "period": "2026-12-17",
+   "what": "physics.optics の 12月17日 の新着一覧（cond-mat.mes-hall は確認済み）",
+   "reason": "前回（2026-12-17）はページを読めず未確認"
   }
  ]
 }
