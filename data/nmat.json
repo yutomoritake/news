@@ -1,8 +1,38 @@
 {
  "tab": "nmat",
- "updatedAt": "2026-12-15T16:52:47+09:00",
- "latest": "2026-12-14",
+ "updatedAt": "2026-12-17T16:46:25+09:00",
+ "latest": "2026-12-15",
  "items": [
+  {
+   "kind": "生体材料",
+   "t": "病原体の合図でDNAをB型からZ型へ変える足場が多剤耐性敗血症を治療",
+   "orig": "Cooperative B-to-Z DNA transition enables pathogen-responsive treatment of multidrug-resistant bacterial sepsis.",
+   "s": "リポ多糖に反応して繊維化するリポペプチドが好中球細胞外トラップのDNAを左巻きZ型に変え、分解されにくい足場として自然免疫記憶を誘導し、マウスの多剤耐性敗血症を改善した。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-15",
+   "url": "https://www.nature.com/articles/s41563-026-02823-z",
+   "k": [
+    "Z-DNA",
+    "Neutrophil extracellular traps",
+    "Sepsis"
+   ]
+  },
+  {
+   "kind": "生体材料",
+   "t": "細菌が引き金となるリポペプチド集合で免疫記憶をつくる（解説）",
+   "orig": "Bacteria trigger lipopeptide assembly for immune memory.",
+   "s": "細菌が引き金となってリポペプチドが集合し、免疫記憶を生む仕組みを扱った研究を解説するNews & Views（要旨は取得できず、題名からわかる範囲のみ）。",
+   "src": "News & Views",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-15",
+   "url": "https://www.nature.com/articles/s41563-026-02831-z",
+   "k": [
+    "Lipopeptide",
+    "Trained immunity",
+    "Self-assembly"
+   ]
+  },
   {
    "d": "2026-12-04",
    "issue": "12月 オンライン掲載",
