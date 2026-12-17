@@ -1,8 +1,24 @@
 {
  "tab": "prl",
- "updatedAt": "2026-12-15T16:52:47+09:00",
+ "updatedAt": "2026-12-17T16:45:04+09:00",
  "latest": "Vol. 137 Issue 25",
  "items": [
+  {
+   "rel": 1,
+   "kind": "近接場光学",
+   "t": "グラフェン・モアレ超格子の対称性別の電子–フォノン結合をナノ赤外で画像化",
+   "orig": "Imaging Symmetry-Resolved Electron-Phonon Coupling in Graphene Moiré Superlattices",
+   "s": "ナノ赤外イメージングで、積層構造に依存しゲートで変えられるFano干渉を回折限界より細かく地図化し、対称性ごとの電子–フォノン結合を可視化した。",
+   "src": "Editors' Suggestion",
+   "issue": "Vol. 137 Issue 25（12月第3週）",
+   "d": "2026-12-15",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/nkbs-y17x",
+   "k": [
+    "Fano resonance",
+    "Moiré pattern",
+    "Near-field scanning optical microscope"
+   ]
+  },
   {
    "rel": 1,
    "kind": "プラズモニクス",
@@ -50,6 +66,21 @@
     "Coherence (physics)",
     "Scattering matrix",
     "Non-Hermitian quantum mechanics"
+   ]
+  },
+  {
+   "kind": "物性",
+   "t": "120 Tまでの磁場で5/9磁化プラトーとスピン超固体の可能性",
+   "orig": "5/9-Magnetization Plateau and Possible Spin Supersolidity in YCu₃(OD)₇₋ₓBr₂₊ₓ under Magnetic Fields up to 120 T",
+   "s": "組成の異なる3試料をパルス強磁場で測り、5/9の磁化プラトーを初めて実験で観測した。",
+   "src": "Editors' Suggestion",
+   "issue": "Vol. 137 Issue 25（12月第3週）",
+   "d": "2026-12-15",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/ht2w-t8sz",
+   "k": [
+    "Kagome lattice",
+    "Magnetization plateau",
+    "Supersolid"
    ]
   },
   {

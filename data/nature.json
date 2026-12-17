@@ -1,8 +1,473 @@
 {
  "tab": "nature",
- "updatedAt": "2026-12-14T16:42:54+09:00",
- "latest": "2026-12-09",
+ "updatedAt": "2026-12-17T16:45:04+09:00",
+ "latest": "2026-12-16",
  "items": [
+  {
+   "kind": "光デバイス",
+   "t": "量産可能な448 Gbps級モノリシックGe光検出器",
+   "orig": "Mass-manufacturable 448-Gbps-class monolithic germanium photodetectors",
+   "s": "ファウンドリ工程と両立するシリコン上ゲルマニウム光検出器を作り、1レーンあたり448 Gbps級の高速光リンクに使える性能を示した。",
+   "src": "Article",
+   "issue": "12月16日 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41586-026-11314-9",
+   "k": [
+    "Photodetector",
+    "Germanium",
+    "Silicon photonics"
+   ]
+  },
+  {
+   "kind": "物性",
+   "t": "2次元dウェーブ・アルターマグネットで4重のスピン・テクスチャ固定",
+   "orig": "Evidence for quadruple spin-texture locking in a 2D d-wave altermagnet",
+   "s": "スピン分解顕微分光で層状物質RbV2Se2Oを調べ、4種類のスピン・テクスチャの固定が同時に起きている証拠を得た。",
+   "src": "Article",
+   "issue": "12月16日 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41586-026-11382-x",
+   "k": [
+    "Altermagnetism",
+    "Spin polarization",
+    "Scanning tunneling microscope"
+   ]
+  },
+  {
+   "kind": "物性",
+   "t": "La–Sc–H三元水素化物で270 K超の超伝導の証拠",
+   "orig": "Evidence for superconductivity above 270 K in pressurized ternary La–Sc–H",
+   "s": "LaSc2H24を195〜268 GPaに加圧し、270 Kを超える温度で超伝導を示す電気抵抗の変化を観測した。",
+   "src": "Article",
+   "issue": "12月16日 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41586-026-11438-y",
+   "k": [
+    "High-temperature superconductivity",
+    "Hydride",
+    "High pressure"
+   ]
+  },
+  {
+   "kind": "物性",
+   "t": "加圧La–Sc–Hで270 K付近から始まる超伝導",
+   "orig": "Evidence for superconductivity onset close to 270 K in pressurized ternary La–Sc–H",
+   "s": "ランタン–スカンジウム水素化物を超高圧下で測り、室温に迫る約270 Kで超伝導転移が始まる証拠を報告した。",
+   "src": "Article",
+   "issue": "12月16日 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41586-026-11367-w",
+   "k": [
+    "High-temperature superconductivity",
+    "Hydride",
+    "Room-temperature superconductor"
+   ]
+  },
+  {
+   "kind": "物性",
+   "t": "加圧La–Sc–Hで約270 Kに超伝導の始まり、ゼロ抵抗は約236 K",
+   "orig": "Evidence for superconductivity onset at about 270 K in pressurized ternary La–Sc–H",
+   "s": "187〜276 GPaのLa–Sc–H系で、約270 Kで超伝導が始まり、約236 Kで電気抵抗がゼロになることを示した。",
+   "src": "Article",
+   "issue": "12月16日 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41586-026-11437-z",
+   "k": [
+    "High-temperature superconductivity",
+    "Hydride",
+    "Diamond anvil cell"
+   ]
+  },
+  {
+   "kind": "天文",
+   "t": "地球を「居住可能な系外惑星」の手本として分光観測",
+   "orig": "Spectral observations of Earth as a habitable exoplanet analogue",
+   "s": "NASAのAPEXで地球全体のスペクトルを観測し、系外惑星のスペクトルから居住可能性を読み取るための基準データを示した。",
+   "src": "Article",
+   "issue": "12月16日 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41586-026-11395-6",
+   "k": [
+    "Exoplanet",
+    "Habitability",
+    "Biosignature"
+   ]
+  },
+  {
+   "kind": "天文",
+   "t": "ビッグバン後10億年の銀河にほぼ始原的なガス",
+   "orig": "Nearly pristine gas in a galaxy one billion years after the Big Bang",
+   "s": "GHOST分光器で、これまでで最も重元素の少ないガスを宇宙初期の銀河に見つけ、初期の星形成が大質量星に偏っていた可能性を示した。",
+   "src": "Article",
+   "issue": "12月16日 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41586-026-11349-y",
+   "k": [
+    "Metallicity",
+    "Population III star",
+    "Initial mass function"
+   ]
+  },
+  {
+   "kind": "地球科学",
+   "t": "大西洋の深層水が中央海嶺の断裂帯を近道して湧昇",
+   "orig": "A shortcut in Atlantic overturning",
+   "s": "トレーサー観測から、南極起源の深層水が大西洋中央の断裂帯を通って速く上昇する経路を示した。",
+   "src": "Article",
+   "issue": "12月16日 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41586-026-11426-2",
+   "k": [
+    "Atlantic meridional overturning circulation",
+    "Antarctic bottom water",
+    "Fracture zone"
+   ]
+  },
+  {
+   "kind": "地球科学",
+   "t": "将来予測のAMOC弱化は物理でなく数値的な混合が主因",
+   "orig": "Projected AMOC weakening linked to numerical rather than physical mixing",
+   "s": "気候モデルを分析し、予測される大西洋子午面循環の弱まりの多くが、モデルの数値計算による人工的な混合から来ていることを示した。",
+   "src": "Article",
+   "issue": "12月16日 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41586-026-11446-y",
+   "k": [
+    "Atlantic meridional overturning circulation",
+    "Climate model",
+    "Numerical diffusion"
+   ]
+  },
+  {
+   "kind": "材料",
+   "t": "世界の金属リサイクル網で見落とされた炭素リーケージ",
+   "orig": "Neglected carbon leakage across global metal recycling supply chains",
+   "s": "金属リサイクルのサプライチェーン全体で排出が国外へ移る炭素リーケージを評価し、関係者ごとの対策が必要だと示した。",
+   "src": "Article",
+   "issue": "12月16日 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41586-026-11371-0",
+   "k": [
+    "Carbon leakage",
+    "Recycling",
+    "Supply chain"
+   ]
+  },
+  {
+   "kind": "材料",
+   "t": "アルカリパルプ化でリグニンを可逆的に安定化",
+   "orig": "Reversible lignin stabilization during aqueous alkaline pulping",
+   "s": "ホウ酸でリグニンを可逆的に保護し、工業的なパルプ化工程から化学品や接着剤の原料を取り出せるようにした。",
+   "src": "Article",
+   "issue": "12月16日 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41586-026-11372-z",
+   "k": [
+    "Lignin",
+    "Kraft process",
+    "Boric acid"
+   ]
+  },
+  {
+   "kind": "材料",
+   "t": "金属3Dプリントで部位ごとに微細・メソ組織を制御する",
+   "orig": "Site-specific micro- and mesostructure control in metal 3D printing",
+   "s": "金属積層造形で場所ごとに結晶組織などを作り分ける手法の現状と課題を整理した展望論文。",
+   "src": "Perspective",
+   "issue": "12月16日 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41586-026-11378-7",
+   "k": [
+    "3D printing",
+    "Selective laser melting",
+    "Microstructure"
+   ]
+  },
+  {
+   "kind": "化学",
+   "t": "計算設計した「半径ゼロ」の近接標識酵素",
+   "orig": "Computational design of a zero-radius proximity labelling enzyme",
+   "s": "計算で設計した酵素により、生きた細胞内で直接接するタンパク質だけを標識する近接ラベリングを実現した。",
+   "src": "Article",
+   "issue": "12月16日 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41586-026-11398-3",
+   "k": [
+    "Protein design",
+    "Proximity labeling",
+    "Enzyme"
+   ]
+  },
+  {
+   "kind": "構造生物学",
+   "t": "多ドメインタンパク質と複合体の立体配座アンサンブル予測",
+   "orig": "Conformational ensemble prediction for multidomain proteins and complexes",
+   "s": "IDPFold2で、折りたたまれた領域・天然変性領域・多ドメインをもつタンパク質の立体配座の集まりを予測できることを示した。",
+   "src": "Article",
+   "issue": "12月16日 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41586-026-11440-4",
+   "k": [
+    "Intrinsically disordered proteins",
+    "Protein structure prediction",
+    "Conformational ensemble"
+   ]
+  },
+  {
+   "kind": "構造生物学",
+   "t": "PSI–PSIIメガ複合体の構造と組み立て機構",
+   "orig": "Architecture and assembly mechanisms of PSI–PSII megacomplexes",
+   "s": "クライオ電顕で複数の生物種の光化学系I・IIメガ複合体の構造を決め、その組み立て方を明らかにした。",
+   "src": "Article",
+   "issue": "12月16日 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41586-026-11424-4",
+   "k": [
+    "Photosystem I",
+    "Photosystem II",
+    "Cryogenic electron microscopy"
+   ]
+  },
+  {
+   "kind": "分子生物学",
+   "t": "WAPLによるコヒーシン解離の機構と細胞内リガンドによる制御",
+   "orig": "Mechanism of WAPL-driven cohesin release and regulation by cellular ligands",
+   "s": "WAPLがコヒーシンをDNAから外す仕組みと、それに対抗する保存された染色体因子の働きを示した。",
+   "src": "Article",
+   "issue": "12月16日 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41586-026-11416-4",
+   "k": [
+    "Cohesin",
+    "WAPL",
+    "Chromosome"
+   ]
+  },
+  {
+   "kind": "分子生物学",
+   "t": "CTCFとMCM3による姉妹染色分体接着の確立",
+   "orig": "Cohesion establishment by CTCF and MCM3",
+   "s": "CTCFとMCM3がWAPLによるコヒーシンの解離を妨げ、姉妹染色分体どうしの接着を支えることを示した。",
+   "src": "Article",
+   "issue": "12月16日 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41586-026-11418-2",
+   "k": [
+    "CTCF",
+    "Cohesin",
+    "Sister chromatids"
+   ]
+  },
+  {
+   "kind": "代謝",
+   "t": "O-アセチル-ADP-リボースがACADM阻害で脂肪酸酸化を抑える",
+   "orig": "O-Acetyl-ADP-ribose suppresses fatty acid oxidation via ACADM inhibition",
+   "s": "サーチュインの副産物O-アセチル-ADP-リボースが、脂肪酸β酸化の酵素ACADMを直接阻害することを示した。",
+   "src": "Article",
+   "issue": "12月16日 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41586-026-11443-1",
+   "k": [
+    "Sirtuin",
+    "Beta oxidation",
+    "Medium-chain acyl-CoA dehydrogenase"
+   ]
+  },
+  {
+   "kind": "神経科学",
+   "t": "マウス脳の神経回路構造",
+   "orig": "The neuronal circuit architecture of mouse brains",
+   "s": "BICCNの成果として、マウス脳全体の投射と細胞分布を単一ニューロン解像度で地図化した。",
+   "src": "Article",
+   "issue": "12月16日 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41586-026-11381-y",
+   "k": [
+    "Connectome",
+    "Mouse brain",
+    "Neuron"
+   ]
+  },
+  {
+   "kind": "神経科学",
+   "t": "ニューロン形態と投射地図から全脳回路神経科学へ",
+   "orig": "From neuron morphology and projection maps to whole-brain circuit neuroscience",
+   "s": "マウス脳回路の統合データセットをまとめ、全脳規模の回路研究への道筋を論じたレビュー。",
+   "src": "Review Article",
+   "issue": "12月16日 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41586-026-11366-x",
+   "k": [
+    "Connectome",
+    "Neuroanatomy",
+    "Mouse brain"
+   ]
+  },
+  {
+   "kind": "神経科学",
+   "t": "加齢脳での空間的な転写・翻訳同時プロファイリング",
+   "orig": "Spatial single-cell transcriptome–translatome co-profiling in the ageing brain",
+   "s": "qRIBOmapで細胞ごとの転写と翻訳を同時に空間計測し、加齢脳で両者のずれが変化することを示した。",
+   "src": "Article",
+   "issue": "12月16日 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41586-026-11434-2",
+   "k": [
+    "Spatial transcriptomics",
+    "Translation (biology)",
+    "Ageing"
+   ]
+  },
+  {
+   "kind": "神経科学",
+   "t": "TDP-43の毒性獲得機能が誤スプライシングでALS・FTD・ADをつなぐ",
+   "orig": "TDP-43 toxic gain of function links ALS, FTD and Alzheimer's disease via mis-splicing",
+   "s": "TDP-43の病理がアルツハイマー病でもスプライシング異常を起こし、ALSやFTDと共通の機構で働くことを示した。",
+   "src": "Article",
+   "issue": "12月16日 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41586-026-11394-7",
+   "k": [
+    "TARDBP",
+    "Amyotrophic lateral sclerosis",
+    "Alternative splicing"
+   ]
+  },
+  {
+   "kind": "ゲノム進化",
+   "t": "ヒトの活動依存遺伝子プログラムの進化をFOS結合部位が形作る",
+   "orig": "FOS binding sites shape evolution of human activity-dependent gene programs",
+   "s": "FOS結合部位にあるヒト特有の変異が、神経活動に応じた遺伝子発現を変えていることを示した。",
+   "src": "Article",
+   "issue": "12月16日 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41586-026-11432-4",
+   "k": [
+    "c-Fos",
+    "Gene regulatory network",
+    "Human evolution"
+   ]
+  },
+  {
+   "kind": "遺伝学",
+   "t": "日本の子どもの健康と発達のゲノムワイド関連解析",
+   "orig": "Genome-wide association study of child health and development in Japan",
+   "s": "8万人超の日本の子どものコホートで1,255形質の遺伝的関連を調べた大規模研究。",
+   "src": "Article",
+   "issue": "12月16日 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41586-026-11450-2",
+   "k": [
+    "Genome-wide association study",
+    "Birth cohort",
+    "Child development"
+   ]
+  },
+  {
+   "kind": "進化生物学",
+   "t": "鰓曳動物は脱皮動物ゲノムの繰り返す進化の両極を示す",
+   "orig": "Priapulids polarize the recurring genomic evolution of Ecdysozoa",
+   "s": "鰓曳動物のゲノムは他の脱皮動物に見られる速いゲノム進化を示さず、古い全ゲノム重複の痕跡をもつことを示した。",
+   "src": "Article",
+   "issue": "12月16日 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41586-026-11425-3",
+   "k": [
+    "Priapulida",
+    "Ecdysozoa",
+    "Genome evolution"
+   ]
+  },
+  {
+   "kind": "進化生物学",
+   "t": "対をなす表在性の腺下垂体は有顎脊椎動物の祖先形質",
+   "orig": "A paired superficial adenohypophysis is ancestral for jawed vertebrates",
+   "s": "体外に開く一対の下垂体前葉が祖先的で、それが何度も融合して内部構造になったことを示した。",
+   "src": "Article",
+   "issue": "12月16日 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41586-026-11390-x",
+   "k": [
+    "Anterior pituitary",
+    "Gnathostomata",
+    "Evolutionary developmental biology"
+   ]
+  },
+  {
+   "kind": "微生物学",
+   "t": "結核菌のリボソームの特有部位を狙う選択的抗菌物質",
+   "orig": "A selective antimycobacterial agent targeting a unique site on the ribosome",
+   "s": "土壌から見つけたサスケマイシンが、これまで使われていないリボソーム部位に結合してマイコバクテリアを選択的に抑えることを示した。",
+   "src": "Article",
+   "issue": "12月16日 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41586-026-11422-6",
+   "k": [
+    "Antibiotic",
+    "Ribosome",
+    "Mycobacterium tuberculosis"
+   ]
+  },
+  {
+   "kind": "免疫学",
+   "t": "抗体が結合した細胞外MDA5線維がLINE RNA上で自己免疫を駆動",
+   "orig": "Autoantibody-bound extracellular MDA5 filaments on LINE RNA drive autoimmunity",
+   "s": "LINE RNA上に並んだMDA5線維に自己抗体が結合すると自然免疫が活性化され、自己免疫が進むことを示した。",
+   "src": "Article",
+   "issue": "12月16日 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41586-026-11405-7",
+   "k": [
+    "MDA5",
+    "Autoimmunity",
+    "LINE1"
+   ]
+  },
+  {
+   "kind": "免疫学",
+   "t": "CAR-DC1細胞が多クローン性の新抗原特異的免疫を誘導",
+   "orig": "CAR-DC1s drive polyclonal neoantigen-specific immunity",
+   "s": "ナノボディCARを組み込んだ樹状細胞が、持続的な抗腫瘍T細胞免疫を強めることを示した。",
+   "src": "Article",
+   "issue": "12月16日 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41586-026-11413-7",
+   "k": [
+    "Dendritic cell",
+    "Chimeric antigen receptor",
+    "Neoantigen"
+   ]
+  },
+  {
+   "kind": "医学",
+   "t": "骨髄異形成症候群の病態と免疫を決める生態学的要因",
+   "orig": "Ecological determinants of disease and immunity in myelodysplastic syndromes",
+   "s": "新しい手法で骨髄微小環境と免疫細胞を詳しく調べ、骨髄異形成症候群の病態との関係を示した。",
+   "src": "Article",
+   "issue": "12月16日 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41586-026-11430-6",
+   "k": [
+    "Myelodysplastic syndrome",
+    "Bone marrow",
+    "Tumor microenvironment"
+   ]
+  },
+  {
+   "kind": "医学",
+   "t": "TREX1の局在異常を利用したPROTAC治療",
+   "orig": "TREX1 mislocalization enables PROTAC therapy for a genetic disease",
+   "s": "網膜と脳の遺伝病を起こすTREX1変異体の多くを、一つのPROTACでまとめて分解できることを示した。",
+   "src": "Article",
+   "issue": "12月16日 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41586-026-11373-y",
+   "k": [
+    "TREX1",
+    "Proteolysis targeting chimera",
+    "Retinal vasculopathy with cerebral leukodystrophy"
+   ]
+  },
   {
    "rel": 1,
    "kind": "量子フォトニクス",

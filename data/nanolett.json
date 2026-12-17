@@ -1,7 +1,7 @@
 {
  "tab": "nanolett",
- "updatedAt": "2026-12-15T16:52:47+09:00",
- "latest": "2026-12-14",
+ "updatedAt": "2026-12-17T16:45:04+09:00",
+ "latest": "2026-12-16",
  "items": [
   {
    "rel": 2,
@@ -49,6 +49,38 @@
     "Metasurface",
     "Geometric phase",
     "Polarization (waves)"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "メタサーフェスでOAMもつれを配る全結合量子ネットワーク",
+   "orig": "Metasurface-Enabled Fully Connected Quantum Networks with Orbital-Angular-Momentum Entanglement.",
+   "s": "多チャネルのシリコンメタサーフェスで光子対の振り分けとスピン–軌道角運動量変換を同時に行い、4ユーザー間に6組のOAMもつれ状態を配ってBBM92鍵配送を示した。",
+   "src": "Letter",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-15",
+   "url": "https://pubs.acs.org/doi/10.1021/acs.nanolett.6c04252",
+   "k": [
+    "Metasurface",
+    "Orbital angular momentum of light",
+    "Quantum entanglement"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "ナノフォトニクス",
+   "t": "ITO薄膜の部分ドーピングで作る平面反射回折格子",
+   "orig": "Planar Reflective Gratings Enabled by Spatially Resolved Doping of Indium-Tin-Oxide Thin Films.",
+   "s": "低温アニールでITO膜に横方向のドーピング分布を作り、エッチングなしの周期構造で回折結合した導波モードを観測し、分散が計算と合うことを示した。",
+   "src": "Letter",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://pubs.acs.org/doi/10.1021/acs.nanolett.6c02572",
+   "k": [
+    "Indium tin oxide",
+    "Diffraction grating",
+    "Epsilon-near-zero metamaterial"
    ]
   },
   {

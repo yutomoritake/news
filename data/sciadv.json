@@ -1,8 +1,24 @@
 {
  "tab": "sciadv",
- "updatedAt": "2026-12-12T18:31:23+09:00",
- "latest": "Vol. 12 No. 50",
+ "updatedAt": "2026-12-17T16:45:04+09:00",
+ "latest": "Vol. 12 No. 51",
  "items": [
+  {
+   "rel": 1,
+   "kind": "量子光学",
+   "t": "光ナノファイバーと100個超の個別アドレス可能な原子配列の量子インターフェース",
+   "orig": "Fiber-optic quantum interface with an array of more than 100 individually addressable atoms.",
+   "s": "200個の光ピンセットに平均155個の単一原子を捕捉して光ナノファイバーと結合し、導波路に出る蛍光の光子アンチバンチングで単一原子性を確かめた。",
+   "src": "Research Article",
+   "issue": "Vol. 12 No. 51（12月16日号）",
+   "d": "2026-12-16",
+   "url": "https://www.science.org/doi/10.1126/sciadv.aej6537",
+   "k": [
+    "Optical tweezers",
+    "Optical fiber",
+    "Waveguide quantum electrodynamics"
+   ]
+  },
   {
    "rel": 2,
    "kind": "トポロジカルフォトニクス・ナノレーザー",
