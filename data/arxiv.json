@@ -1,8 +1,104 @@
 {
  "tab": "arxiv",
- "updatedAt": "2026-12-16T16:35:52+09:00",
- "latest": "2026-12-16",
+ "updatedAt": "2026-12-17T16:45:42+09:00",
+ "latest": "2026-12-17",
  "items": [
+  {
+   "rel": 2,
+   "kind": "BIC",
+   "t": "「ヤヌス型」の連続体中の束縛状態を実験で観測",
+   "orig": "Observation of Janus Bound States in the Continuum",
+   "s": "連続体中の束縛状態（BIC）の一種である「ヤヌスBIC」を実験で観測したと報告する論文（要旨は取得できず、題名からわかる範囲のみ）。",
+   "src": "arXiv · new",
+   "issue": "12月17日 の新着",
+   "d": "2026-12-17",
+   "url": "https://arxiv.org/abs/2612.26107",
+   "k": [
+    "Bound state in the continuum",
+    "Photonic crystal",
+    "Topological charge"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "準結晶フォトニクス",
+   "t": "光学的フーリエ準結晶のスペクトルと回折の性質",
+   "orig": "Spectral and Diffraction Properties of Optical Fourier Quasicrystals",
+   "s": "光学的なフーリエ準結晶について、スペクトルと回折の性質を調べた論文（要旨は取得できず、題名からわかる範囲のみ）。",
+   "src": "arXiv · new",
+   "issue": "12月17日 の新着",
+   "d": "2026-12-17",
+   "url": "https://arxiv.org/abs/2612.26820",
+   "k": [
+    "Quasicrystal",
+    "Diffraction",
+    "Aperiodic tiling"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "非エルミート物理",
+   "t": "特異フラットバンド格子における例外的な異常ランダウ準位",
+   "orig": "Exceptional Anomalous Landau Levels in Singular-Flat-Band Lattices",
+   "s": "特異フラットバンドをもつ格子に現れる「例外的な」異常ランダウ準位を論じた論文（要旨は取得できず、題名からわかる範囲のみ）。",
+   "src": "arXiv · new",
+   "issue": "12月17日 の新着",
+   "d": "2026-12-17",
+   "url": "https://arxiv.org/abs/2612.26428",
+   "k": [
+    "Flat band",
+    "Landau quantization",
+    "Exceptional point"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "ナノフォトニクス",
+   "t": "シリコン・ナノ共振器でのパーセル増強による赤外ホットエレクトロン放出の理論",
+   "orig": "Theory of Purcell-enhanced infrared hot-electron emission in silicon nanocavities",
+   "s": "シリコンのナノ共振器で、パーセル効果により強められる赤外ホットエレクトロン放出の理論を扱った論文（要旨は取得できず、題名からわかる範囲のみ）。",
+   "src": "arXiv · new",
+   "issue": "12月17日 の新着",
+   "d": "2026-12-17",
+   "url": "https://arxiv.org/abs/2612.26573",
+   "k": [
+    "Purcell effect",
+    "Hot electron",
+    "Optical microcavity"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "準結晶",
+   "t": "準結晶格子における機械振動のコンパクトな局在と転用可能なモチーフ抽出",
+   "orig": "Compact Mechanical Localization and Transferrable Motif Extraction in Quasicrystalline Lattices",
+   "s": "準結晶格子での機械振動のコンパクトな局在と、他の系にも使える局所モチーフの抽出を扱った論文（要旨は取得できず、題名からわかる範囲のみ）。",
+   "src": "arXiv · new",
+   "issue": "12月17日 の新着",
+   "d": "2026-12-17",
+   "url": "https://arxiv.org/abs/2612.25360",
+   "k": [
+    "Quasicrystal",
+    "Localization",
+    "Mechanical metamaterial"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "量子センシング",
+   "t": "NV中心センサーで磁気スキルミオンの漏れ磁場を探る",
+   "orig": "Probing the Stray Fields of Magnetic Skyrmions with NV-Center Sensors",
+   "s": "NV中心のスピン固有状態と量子フィッシャー情報を使い、スキルミオンがつくる漏れ磁場をどこまで精度よく検出できるかを評価した。",
+   "src": "cond-mat.mes-hall · new",
+   "issue": "12月17日 の新着",
+   "d": "2026-12-17",
+   "url": "https://arxiv.org/abs/2612.25368",
+   "k": [
+    "Nitrogen-vacancy center",
+    "Magnetic skyrmion",
+    "Quantum Fisher information"
+   ]
+  },
   {
    "rel": 2,
    "kind": "非エルミート光学",
