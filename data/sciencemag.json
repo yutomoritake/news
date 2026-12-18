@@ -1,6 +1,6 @@
 {
  "tab": "sciencemag",
- "updatedAt": "2026-12-18T16:44:45+09:00",
+ "updatedAt": "2026-12-19T07:40:38+09:00",
  "latest": "Vol. 394 No. 6830",
  "items": [
   {
@@ -464,7 +464,7 @@
    "s": "メモリスタ素子のダイナミクスそのものを計算に使い、組合せ最適化問題を解く手法。",
    "src": "Research Article",
    "t": "メモリスタの動的システムで組合せ最適化を物理的に解く",
-   "url": "https://www.science.org/journal/science/research",
+   "url": "https://www.science.org/doi/10.1126/science.aec3435",
    "k": [
     "Memristor",
     "Combinatorial optimization"
@@ -478,7 +478,7 @@
    "s": "柔らかいハイドロゲルを半導体として使い、回路まで組める共通の作り方を示した。",
    "src": "Research Article",
    "t": "半導体ハイドロゲルと回路をつくる汎用的な手法",
-   "url": "https://www.science.org/journal/science/research",
+   "url": "https://www.science.org/doi/10.1126/science.aec6049",
    "k": [
     "Hydrogel",
     "Organic semiconductor"
@@ -492,7 +492,7 @@
    "s": "イカやタコの大きな脳が、中枢神経系の外にある器官でつくられた神経細胞によって育つことを示した。",
    "src": "Research Article",
    "t": "頭足類の脳の大型化は中枢神経の外の神経新生器官が担う",
-   "url": "https://www.science.org/journal/science/research",
+   "url": "https://www.science.org/doi/10.1126/science.aee8374",
    "k": [
     "Cephalopod",
     "Neurogenesis"
@@ -505,7 +505,7 @@
    "s": "インドネシア東部のタニンバル諸島で見つかった2種のワラビーの遺骸から、人が100km以上の外洋を越えて生きたまま運んだことがわかった。資源の乏しい島への移住を支えた可能性がある。",
    "src": "Research（表紙）",
    "t": "4万2000年前、人は生きたワラビーを海を越えて島へ運んだ（表紙の研究）",
-   "url": "https://www.science.org/journal/science/research",
+   "url": "https://www.science.org/doi/10.1126/science.aeh5214",
    "k": [
     "Wallaby",
     "Tanimbar Islands",
@@ -520,7 +520,7 @@
    "s": "爬虫類のゲノムに、ウイルスに対抗するTRIMファミリーのE3リガーゼが数多く見つかった。",
    "src": "Research Article",
    "t": "爬虫類に抗ウイルス性TRIM型E3リガーゼが大量にある",
-   "url": "https://www.science.org/journal/science/research",
+   "url": "https://www.science.org/doi/10.1126/science.adz8341",
    "k": [
     "Tripartite motif family",
     "Reptile",

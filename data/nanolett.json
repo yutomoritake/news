@@ -1,6 +1,6 @@
 {
  "tab": "nanolett",
- "updatedAt": "2026-12-18T16:44:45+09:00",
+ "updatedAt": "2026-12-19T07:40:38+09:00",
  "latest": "2026-12-17",
  "items": [
   {
@@ -44,7 +44,7 @@
    "s": "集団共鳴で狭帯域に光を操る非局所メタサーフェスで、幾何位相変調と固有偏光による偏光選択的な結合を組み合わせ、2つの情報チャネルを載せる。",
    "src": "Letter",
    "t": "非局所メタサーフェスで固有偏光と幾何位相を使った狭帯域2チャネル符号化",
-   "url": "https://pubs.acs.org/nalefd/article-abstract/doi/10.1021/acs.nanolett.6c04855/5482660/Narrowband-Dual-Channel-Encoding-via?redirectedFrom=fulltext",
+   "url": "https://pubs.acs.org/doi/10.1021/acs.nanolett.6c04855",
    "k": [
     "Metasurface",
     "Geometric phase",
@@ -274,7 +274,7 @@
    "s": "空間的に規則正しく並んだ蛍光の励起パターンをつくるプラズモニックメタサーフェスで、S/N・光毒性・装置の複雑さの板挟みを緩める生細胞イメージングを目指す。",
    "src": "Letter",
    "t": "プラズモニックメタサーフェスを使った、物理に導かれる自己教師ありの細胞イメージング",
-   "url": "https://pubs.acs.org/nalefd/article-abstract/doi/10.1021/acs.nanolett.6c03149/5482425/Scalable-Plasmonic-Metasurface-Enabled-Physics?redirectedFrom=fulltext",
+   "url": "https://pubs.acs.org/doi/10.1021/acs.nanolett.6c03149",
    "k": [
     "Plasmonics",
     "Metasurface",

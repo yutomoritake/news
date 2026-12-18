@@ -1,6 +1,6 @@
 {
  "tab": "reviews",
- "updatedAt": "2026-12-18T16:44:45+09:00",
+ "updatedAt": "2026-12-19T07:40:38+09:00",
  "latest": "2026-12-17",
  "items": [
   {
@@ -74,7 +74,7 @@
    "s": "Nature Reviews Physicsの最近の号に掲載されたレビュー（Que、Rebanal、Di Bernardoら）。",
    "src": "Nature Reviews Physics",
    "t": "量子物質における励起子秩序",
-   "url": "https://www.nature.com/natrevphys/",
+   "url": "https://www.nature.com/articles/s42254-026-00986-x",
    "k": [
     "Excitonic insulator",
     "Exciton"
@@ -131,7 +131,7 @@
    "s": "暗黒物質粒子の探索は空振りが続くが、その発想がどう生まれ、今の探索をどう形づくっているかを振り返るPerspective。",
    "src": "Nature Reviews Physics · Perspective",
    "t": "ニュートリノと粒子暗黒物質の起源",
-   "url": "https://www.nature.com/natrevphys/articles?type=perspective&year=2026",
+   "url": "https://www.nature.com/articles/s42254-026-01008-6",
    "k": [
     "Neutrino",
     "Dark matter"

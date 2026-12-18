@@ -1,6 +1,6 @@
 {
  "tab": "lsa",
- "updatedAt": "2026-12-18T16:44:45+09:00",
+ "updatedAt": "2026-12-19T07:40:38+09:00",
  "latest": "2026-12-16",
  "items": [
   {
@@ -75,7 +75,7 @@
    "s": "光の量子スキルミオンのトポロジーともつれの関係を扱った研究の解説。",
    "src": "News & Views",
    "t": "もつれがスキルミオンのトポロジーを動かす（解説）",
-   "url": "https://www.nature.com/subjects/physics",
+   "url": "https://www.nature.com/articles/s41377-026-02544-7",
    "k": [
     "Skyrmion",
     "Quantum entanglement"
@@ -207,7 +207,7 @@
    "s": "単結晶のナノ膜をファンデルワールス集積すると本来の物性を保ったまま様々な光機能を組み合わせられる、という研究の解説。",
    "src": "News & Views",
    "t": "自立単結晶ナノ膜のファンデルワールス集積で異種光集積（解説）",
-   "url": "https://www.nature.com/subjects/optics-and-photonics",
+   "url": "https://www.nature.com/articles/s41377-026-02566-1",
    "k": [
     "Photonic integrated circuit",
     "Silicon photonics"
@@ -221,7 +221,7 @@
    "s": "1つのマイクロコムを2つ分として使うソリトンの研究の解説。",
    "src": "News & Views",
    "t": "つながれたソリトンで1つのマイクロコムを2つとして働かせる（解説）",
-   "url": "https://www.nature.com/subjects/optics-and-photonics",
+   "url": "https://www.nature.com/articles/s41377-026-02590-1",
    "k": [
     "Soliton (optics)",
     "Frequency comb"

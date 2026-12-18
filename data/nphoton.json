@@ -1,6 +1,6 @@
 {
  "tab": "nphoton",
- "updatedAt": "2026-12-18T16:44:45+09:00",
+ "updatedAt": "2026-12-19T07:40:38+09:00",
  "latest": "2026-12-16",
  "items": [
   {
@@ -74,7 +74,7 @@
    "s": "層間に残るCa2+を電場で動かし、2.45 eVと1.95 eVの2つの発光状態を可逆に長時間切り替えた。",
    "src": "Article",
    "t": "層状プロトン化GaNで、陽イオン移動による可逆・不揮発の発光切り替え",
-   "url": "https://www.nature.com/nphoton/",
+   "url": "https://www.nature.com/articles/s41566-026-02067-y",
    "k": [
     "Gallium nitride",
     "Photoluminescence"
@@ -88,7 +88,7 @@
    "s": "小さくするほど効率が上がる逆サイズ効果を示す赤色マイクロLEDを作り、0.39インチのマイクロディスプレイも試作した。",
    "src": "Article",
    "t": "ウエハースケールの超高効率InGaN赤色マイクロLED",
-   "url": "https://www.nature.com/nphoton/articles",
+   "url": "https://www.nature.com/articles/s41566-026-02058-z",
    "k": [
     "MicroLED",
     "Indium gallium nitride"
@@ -102,7 +102,7 @@
    "s": "強いレーザーパルスが高次高調波を出しつつ電子相関を電場振動より短い時間で溶かし、その痕跡が高調波に残ることを解説。",
    "src": "News & Views",
    "t": "モット絶縁体の「ねじれるバンド」（解説）",
-   "url": "https://www.nature.com/nphoton/articles",
+   "url": "https://www.nature.com/articles/s41566-026-02059-y",
    "k": [
     "Mott insulator",
     "High harmonic generation"
