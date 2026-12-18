@@ -1,8 +1,24 @@
 {
  "tab": "sciadv",
- "updatedAt": "2026-12-17T16:45:04+09:00",
+ "updatedAt": "2026-12-18T16:44:45+09:00",
  "latest": "Vol. 12 No. 51",
  "items": [
+  {
+   "rel": 1,
+   "kind": "強結合",
+   "t": "水の振動強結合が反応速度を空間的に偏らせ濃度勾配をつくる",
+   "orig": "Spatial kinetic asymmetry from vibrational strong coupling",
+   "s": "水のO-H伸縮・H-O-H変角振動を局在共振器モードと強結合させると、強結合した中央領域と結合していない周囲とで化学振動反応の進み方が変わることを示した。拡散がこの差を向きのある濃度勾配に変え、準定常な分子分布が生まれる。",
+   "src": "Research Article",
+   "issue": "Vol. 12 No. 51（12月16日号）",
+   "d": "2026-12-16",
+   "url": "https://www.science.org/doi/10.1126/sciadv.ael0857",
+   "k": [
+    "Strong coupling",
+    "Polariton chemistry",
+    "Chemical oscillator"
+   ]
+  },
   {
    "rel": 1,
    "kind": "量子光学",

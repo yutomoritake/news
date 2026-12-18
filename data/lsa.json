@@ -1,8 +1,24 @@
 {
  "tab": "lsa",
- "updatedAt": "2026-12-12T18:31:23+09:00",
- "latest": "2026-12-07",
+ "updatedAt": "2026-12-18T16:44:45+09:00",
+ "latest": "2026-12-16",
  "items": [
+  {
+   "rel": 1,
+   "kind": "非局所メタサーフェス",
+   "t": "積層とねじれで多次元化する非局所フラット光学（解説）",
+   "orig": "Stacking and twisting for multidimensional nonlocal flat optics",
+   "s": "2層の非局所フラット光学で、層間距離・並進・格子のずれ・ねじれといった幾何学的自由度を一つの枠組みにまとめ、バンド構造設計、放射連続体のトポロジー、再構成性をつなぐ研究を解説するNews & Views。",
+   "src": "News & Views",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41377-026-02584-z",
+   "k": [
+    "Metasurface",
+    "Bound state in the continuum",
+    "Moiré pattern"
+   ]
+  },
   {
    "rel": 1,
    "kind": "メタサーフェス",
@@ -65,6 +81,21 @@
     "Quantum entanglement"
    ],
    "rel": 1
+  },
+  {
+   "kind": "X線光学",
+   "t": "ミラー製作から波面逆伝搬までつないだX線ナノ集光の一貫手法（解説）",
+   "orig": "Closing the loop on X-ray nanofocusing",
+   "s": "放射光X線のナノ集光で、ミラー製作、表面計測、波動光学予測、実波長での検証、再構成波面の逆伝搬を一つにつなぐ手順を確立し、性能を制限する要因を特定できるようにした研究を解説する。",
+   "src": "News & Views",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41377-026-02583-0",
+   "k": [
+    "X-ray optics",
+    "Synchrotron radiation",
+    "Wavefront"
+   ]
   },
   {
    "kind": "顕微鏡",
@@ -269,13 +300,6 @@
     "Optical computing",
     "Diffraction"
    ]
-  }
- ],
- "gaps": [
-  {
-   "period": "2026-12-08〜2026-12-17",
-   "what": "12月のオンライン掲載（候補 s41377-026-02584-z など掲載日未確認）",
-   "reason": "前回（2026-12-17）はページを読めず未確認"
   }
  ]
 }

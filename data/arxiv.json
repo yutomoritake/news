@@ -1,92 +1,301 @@
 {
  "tab": "arxiv",
- "updatedAt": "2026-12-17T16:45:42+09:00",
- "latest": "2026-12-17",
+ "updatedAt": "2026-12-18T16:44:45+09:00",
+ "latest": "2026-12-18",
  "items": [
   {
    "rel": 2,
+   "kind": "非エルミート光学",
+   "t": "一様な誘電体球のミー共鳴に無数の3次例外点",
+   "orig": "Exceptional Mie Scattering by Dielectric Spheres",
+   "s": "磁性のない一様な誘電体球で、屈折率の実部と虚部の2つだけを調整すると、ミー共鳴に3次の例外点（EP3）が無数に現れることを解析的に示した。球内部の球ベッセル関数と外部の球ハンケル関数の零点が表面で一致する条件で生じ、EP3まわりの固有周波数の立方根分裂と3つの共鳴の入れ替わりを確認した。",
+   "src": "physics.optics · new",
+   "issue": "12月18日 の新着",
+   "d": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.28141",
+   "k": [
+    "Exceptional point",
+    "Mie scattering",
+    "Resonance"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "非エルミート物理",
+   "t": "Tan-Bo型ホッピングをもつグラフェンリボンの非ブロッホ表皮効果",
+   "orig": "Non Bloch skin effect of graphene ribbons with Tan Bo hopping",
+   "s": "方向依存のTan-Bo型ホッピングを入れた非エルミートなグラフェンリボンで非ブロッホ表皮効果が生じることを示し、ジグザグ端では一般化ブリルアン領域が円になって表皮長を解析的に求めた。巻き数の窓が閉じる臨界値や、ひずみの向きで表皮長が伸び縮みすることも計算した。",
+   "src": "cond-mat.mes-hall · new",
+   "issue": "12月18日 の新着",
+   "d": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.28711",
+   "k": [
+    "Non-Hermitian skin effect",
+    "Graphene nanoribbon",
+    "Winding number"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "トポロジカルフォトニクス",
+   "t": "SSH型マイクロピラー格子と量子ドットで、トポロジカルな光子・エミッター束縛状態",
+   "orig": "Semiconductor Lattice Quantum Electrodynamics with Topological Emitter-Photon Bound States",
+   "s": "エピタキシャル量子ドットを1次元Su-Schrieffer-Heeger（SSH）型のマイクロピラー格子に決定論的に結合させ、格子量子電磁力学の実験系をつくった。光子とエミッターの束縛状態のカイラリティが量子ドットの位置と発光波長で決まり、下側と上側のバンドギャップの間で波長をずらすと反転することを観測した。",
+   "src": "physics.optics · new",
+   "issue": "12月18日 の新着",
+   "d": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.27790",
+   "k": [
+    "Su–Schrieffer–Heeger model",
+    "Quantum dot",
+    "Cavity quantum electrodynamics",
+    "Topological insulator"
+   ]
+  },
+  {
+   "rel": 2,
    "kind": "BIC",
-   "t": "「ヤヌス型」の連続体中の束縛状態を実験で観測",
+   "t": "非線形な自己調整型BICをポンプ・プローブで生成・消去し読み出す",
+   "orig": "Pump-probing of the self-tuning nonlinear bound states in the continuum",
+   "s": "カー型非線形をもつ2つの欠陥状態による波束の非弾性散乱を解析し、ポンプパルスで対称性に守られた自己調整型の連続体中の束縛状態（ST-BIC）を動的につくったり壊したりできることを示した。BICに蓄えた情報を弱いプローブパルスで読み出せることも示した。",
+   "src": "physics.optics · cross",
+   "issue": "12月18日 の新着",
+   "d": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.29232",
+   "k": [
+    "Bound state in the continuum",
+    "Kerr effect",
+    "Pump–probe"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "時間変調メタマテリアル",
+   "t": "時間変調したスプリットリング共振器で、縮退例外点を使ったパラメトリック増幅",
+   "orig": "Parametric Amplification in Time-Varying Split-Ring Resonators via Exceptional Points of Degeneracy",
+   "s": "リング間に2つのバラクタダイオードを入れて時間変調したエッジ結合スプリットリング共振器で、パラメトリック増幅と周波数混合を等価回路と全波計算で調べた。増幅が起こる動作条件を、縮退例外点と最大エネルギー条件から特定した。",
+   "src": "physics.optics · cross",
+   "issue": "12月18日 の新着",
+   "d": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.29197",
+   "k": [
+    "Split-ring resonator",
+    "Exceptional point",
+    "Parametric amplifier"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "構造化光",
+   "t": "パンチャラトナム位相の指数で光のスピン・軌道ホール効果を操り情報を記録",
+   "orig": "Topologically induced paraxial spin Hall effect of light for information loading and retrieval",
+   "s": "パンチャラトナム位相の位相指数と偏光の準備を変えて近軸ビームのスピン・軌道ホール効果を制御し、6種類の記号をつくった。入射面では同じ偏光分布でも巻きの符号で伝搬後の円偏光強度分布が区別でき、情報の書き込みと読み出しに使えるとする。",
+   "src": "physics.optics · new",
+   "issue": "12月18日 の新着",
+   "d": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.27498",
+   "k": [
+    "Spin Hall effect of light",
+    "Pancharatnam–Berry phase",
+    "Orbital angular momentum of light"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "フォトニック結晶",
+   "t": "深層固有空間ネットワークとレイリー・リッツ法でフォトニックバンドを高速計算",
+   "orig": "Fast Band Structure Calculation of Photonic Crystals via Rayleigh-Ritz Method on DEN Subspace",
+   "s": "固有値を直接回帰せず、深層固有空間ネットワーク（DEN）で部分空間を予測してからレイリー・リッツ射影で固有対を求める、フォトニック結晶のバンド計算法を開発した。ブロッホ波数を取り込む層を加え、縮退点近くでも精度を保ち、残差から参照なしで誤差の目安も出せる。",
+   "src": "physics.optics · new",
+   "issue": "12月18日 の新着",
+   "d": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.28068",
+   "k": [
+    "Photonic crystal",
+    "Rayleigh–Ritz method",
+    "Band structure"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "熱フォトニクス",
+   "t": "金属化したSiCナノ膜のダレンバッハ・ベレマンモードで温度依存を抑える・強める",
+   "orig": "Thermal dependence suppression and enhancement with dispersive Dallenbach and Berreman modes in ultrathin suspended membranes",
+   "s": "金属を直接付けた自立炭化ケイ素ナノ膜が、温度依存の小さいダレンバッハモードと大きいベレマンモードを持つことを示した。材料分散によりどちらも高Qで平坦な分散になり、熱容量の小さい膜1枚で温度安定化と熱変調を両立できるとする。",
+   "src": "physics.optics · new",
+   "issue": "12月18日 の新着",
+   "d": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.29292",
+   "k": [
+    "Silicon carbide",
+    "Berreman mode",
+    "Thermal radiation"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "ポラリトン",
+   "t": "2次元鉛ハライドペロブスカイト微結晶の自己共振器でフォノンをまとったポラリトン",
+   "orig": "Phonon-dressed polaritons in self-hybridized 2D lead-halide perovskite microcrystal cavities",
+   "s": "表面の平らな2次元鉛ハライドペロブスカイト微結晶がそれ自体で光共振器になる系の反射スペクトルを調べ、バンド端より上の共鳴を、フォノンをまとった励起子を含むジェインズ・カミングス型模型で再現した。光子・励起子・フォノンが混ざったフォノリトン状態の構成を明らかにした。",
+   "src": "physics.optics · new",
+   "issue": "12月18日 の新着",
+   "d": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.28770",
+   "k": [
+    "Polariton",
+    "Perovskite (structure)",
+    "Exciton",
+    "Phonon"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "プラズモニクス",
+   "t": "銀ナノワイヤのプラズモン近接場で電子を横に散乱、偏光で一方向偏向に切り替え",
+   "orig": "Polarization-controlled transverse electron scattering in optical near fields",
+   "s": "超高速走査電子顕微鏡で10 keVの電子パルスを銀ナノワイヤの光駆動近接場に通し、横運動量空間での再分布（光子運動量の最大152倍）を観測した。入射光の偏光を変えると回折的な応答がほぼ一方向の偏向に変わり、時間変化も異なることを示した。",
+   "src": "physics.optics · new",
+   "issue": "12月18日 の新着",
+   "d": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.28810",
+   "k": [
+    "Surface plasmon polariton",
+    "Near-field optics",
+    "Scanning electron microscope"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "非エルミート光学",
+   "t": "利得・損失の釣り合った2共振器にパラメトリック駆動、PT対称を破って光子を偏らせる",
+   "orig": "Parametric control of steady-state quantum correlations in a non-Hermitian cavity dimer",
+   "s": "利得と損失が釣り合った2つの結合共振器にパラメトリック駆動を加えた系の定常状態を、シュウィンガー・ケルディッシュ形式で解析した。駆動がPT対称性を破って共振器間の光子数を偏らせ、強い散逸でゼノン効果に似た局在に近づくことや、モード間の量子相関の変化を示した。",
+   "src": "quant-ph · new",
+   "issue": "12月18日 の新着",
+   "d": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.28710",
+   "k": [
+    "PT-symmetry",
+    "Optical cavity",
+    "Keldysh formalism"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "量子センシング",
+   "t": "4H-SiCの単一シリコン空孔の偏光分解分光と全光学温度計測",
+   "orig": "Polarization-Resolved Photophysics of Single Silicon Vacancies in 4H-SiC: Photoexcitation Dynamics and All-Optical Thermometry",
+   "s": "4H-SiCのスピン活性な色中心V2について、直交する偏光に対応する2つの励起状態が発光にどう寄与するかを、単一欠陥の偏光分解測定で調べた。励起ダイナミクスを明らかにし、偏光特性を全光学的な温度計測に使えることを示した。",
+   "src": "quant-ph · new",
+   "issue": "12月18日 の新着",
+   "d": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.27781",
+   "k": [
+    "Silicon carbide",
+    "Color center",
+    "Photoluminescence"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "BIC",
+   "t": "両面で巻き数が異なる「ヤヌスBIC」をシリコン格子で初観測",
    "orig": "Observation of Janus Bound States in the Continuum",
-   "s": "連続体中の束縛状態（BIC）の一種である「ヤヌスBIC」を実験で観測したと報告する論文（要旨は取得できず、題名からわかる範囲のみ）。",
-   "src": "arXiv · new",
+   "s": "サファイア基板上の単純なシリコン格子で、空気側と基板側で逆向きの偏光渦（トポロジカル電荷）をもつヤヌス型のBICを初めて観測した。両面の偏光分解イメージングで共通の暗点まわりの逆の巻きを直接分解し、格子形状に対する相図や、射影のゲージで巻き数の割り当てが変わることをポアンカレ球上で示した。",
+   "src": "physics.optics · new",
    "issue": "12月17日 の新着",
    "d": "2026-12-17",
    "url": "https://arxiv.org/abs/2612.26107",
    "k": [
     "Bound state in the continuum",
-    "Photonic crystal",
-    "Topological charge"
-   ],
-   "partial": true
+    "Optical vortex",
+    "Diffraction grating",
+    "Stokes parameters"
+   ]
   },
   {
    "rel": 2,
    "kind": "準結晶フォトニクス",
-   "t": "光学的フーリエ準結晶のスペクトルと回折の性質",
+   "t": "光学的フーリエ準結晶：擬ギャップ・局在と純粋に離散的な回折を実証",
    "orig": "Spectral and Diffraction Properties of Optical Fourier Quasicrystals",
-   "s": "光学的なフーリエ準結晶について、スペクトルと回折の性質を調べた論文（要旨は取得できず、題名からわかる範囲のみ）。",
-   "src": "arXiv · new",
+   "s": "共鳴電気双極子の平面配列でできたフーリエ準結晶のスペクトルと散乱共鳴を、ベクトルグリーン行列法で三角格子・ペンローズ格子と比べた。強散乱で擬ギャップと指数局在、弱散乱で臨界統計を示す広がった状態が現れ、電子線描画で作った大面積試料で純粋に離散的な回折とピークのスケーリングを測定した。",
+   "src": "physics.optics · new",
    "issue": "12月17日 の新着",
    "d": "2026-12-17",
    "url": "https://arxiv.org/abs/2612.26820",
    "k": [
     "Quasicrystal",
     "Diffraction",
-    "Aperiodic tiling"
-   ],
-   "partial": true
+    "Hyperuniformity",
+    "Green's function"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "BIC",
+   "t": "散乱データから2光子の連続体中の束縛状態の数を数える",
+   "orig": "Counting Two-Photon Bound States in the Continuum from Scattering",
+   "s": "導波路応答から極が消える2光子BICについて、1光子束縛状態のない無損失の局所カー型ネットワークでは、散乱データから各エネルギーに何個のBICがあるかを決められることを証明した。エネルギーを上げるとBICごとに整列した応答の正の固有値が1つ増え、4モード系で具体的に確かめた。",
+   "src": "physics.optics · new",
+   "issue": "12月17日 の新着",
+   "d": "2026-12-17",
+   "url": "https://arxiv.org/abs/2612.25758",
+   "k": [
+    "Bound state in the continuum",
+    "Scattering matrix",
+    "Kerr effect"
+   ]
   },
   {
    "rel": 1,
    "kind": "非エルミート物理",
-   "t": "特異フラットバンド格子における例外的な異常ランダウ準位",
+   "t": "特異フラットバンド格子の非相反ホッピングで「例外的な異常ランダウ準位」",
    "orig": "Exceptional Anomalous Landau Levels in Singular-Flat-Band Lattices",
-   "s": "特異フラットバンドをもつ格子に現れる「例外的な」異常ランダウ準位を論じた論文（要旨は取得できず、題名からわかる範囲のみ）。",
-   "src": "arXiv · new",
+   "s": "量子幾何で決まる異常ランダウ準位をもつ特異フラットバンド格子に非相反ホッピングを入れると、通常格子とは違いスペクトルが状態ごとに上へずれ、局在が磁場で非単調に変わることを示した。有理磁束では一般化ブリルアン領域がつぶれ、縮退した準位全体が1本のジョルダン鎖（高次例外点）にまとまる。",
+   "src": "physics.optics · new",
    "issue": "12月17日 の新着",
    "d": "2026-12-17",
    "url": "https://arxiv.org/abs/2612.26428",
    "k": [
     "Flat band",
     "Landau quantization",
-    "Exceptional point"
-   ],
-   "partial": true
+    "Exceptional point",
+    "Non-Hermitian skin effect"
+   ]
   },
   {
    "rel": 1,
    "kind": "ナノフォトニクス",
    "t": "シリコン・ナノ共振器でのパーセル増強による赤外ホットエレクトロン放出の理論",
    "orig": "Theory of Purcell-enhanced infrared hot-electron emission in silicon nanocavities",
-   "s": "シリコンのナノ共振器で、パーセル効果により強められる赤外ホットエレクトロン放出の理論を扱った論文（要旨は取得できず、題名からわかる範囲のみ）。",
-   "src": "arXiv · new",
+   "s": "密度汎関数計算でブリルアン領域全体のフォノン・光子散乱率を求め、シリコン伝導帯のホットエレクトロンの緩和を確率モデルで扱った。近赤外の明るい遷移に共振する共振器でパーセル因子を10^6にすると、選んだ状態から始めた電子の光子放出確率が50〜70%に達すると見積もった。",
+   "src": "physics.optics · new",
    "issue": "12月17日 の新着",
    "d": "2026-12-17",
    "url": "https://arxiv.org/abs/2612.26573",
    "k": [
     "Purcell effect",
-    "Hot electron",
-    "Optical microcavity"
-   ],
-   "partial": true
+    "Hot-carrier injection",
+    "Silicon photonics"
+   ]
   },
   {
    "rel": 1,
    "kind": "準結晶",
-   "t": "準結晶格子における機械振動のコンパクトな局在と転用可能なモチーフ抽出",
+   "t": "ペンローズ・Hatタイル格子の機械振動のコンパクト局在と、移植できるモチーフ",
    "orig": "Compact Mechanical Localization and Transferrable Motif Extraction in Quasicrystalline Lattices",
-   "s": "準結晶格子での機械振動のコンパクトな局在と、他の系にも使える局所モチーフの抽出を扱った論文（要旨は取得できず、題名からわかる範囲のみ）。",
-   "src": "arXiv · new",
+   "s": "ペンローズとアインシュタインHatの模様でつくった機械格子の固有振動を調べ、特にHat格子で、繰り返し現れるモチーフ内に閉じたコンパクト局在モードを見いだした。局在はモチーフ内部の釣り合いと境界での破壊的干渉によると示し、モチーフを抽出して別の構造へ移植し局在周波数や位置を設計する方法を提案した。",
+   "src": "physics.app-ph · new",
    "issue": "12月17日 の新着",
    "d": "2026-12-17",
    "url": "https://arxiv.org/abs/2612.25360",
    "k": [
-    "Quasicrystal",
-    "Localization",
-    "Mechanical metamaterial"
-   ],
-   "partial": true
+    "Einstein problem",
+    "Penrose tiling",
+    "Mechanical metamaterial",
+    "Localization"
+   ]
   },
   {
    "rel": 1,
@@ -102,6 +311,55 @@
     "Nitrogen-vacancy center",
     "Magnetic skyrmion",
     "Quantum Fisher information"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "非エルミート光学",
+   "t": "例外点をもつ結合半導体レーザーで自己組織化するソリトン結晶",
+   "orig": "Self-organized soliton crystals in exceptional-point semiconductor lasers",
+   "s": "電流注入した2つの量子ドットレーザーをエバネッセント結合させると、モード混成で異常分散の窓ができ、可飽和吸収体なしでモード同期ソリトンが生じることを示した。同じ結合がつくる例外点近くではパラメトリック利得不安定でソリトン結晶（6次まで、間隔24〜428 GHz）に自己組織化する。",
+   "src": "physics.optics · new",
+   "issue": "12月17日 の新着",
+   "d": "2026-12-17",
+   "url": "https://arxiv.org/abs/2612.26723",
+   "k": [
+    "Exceptional point",
+    "Soliton (optics)",
+    "Quantum dot laser",
+    "Frequency comb"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "非エルミート光学",
+   "t": "例外点が多モード半導体レーザーの非線形ダイナミクスを作り変える",
+   "orig": "Exceptional points reshape nonlinear dynamics in multimode semiconductor lasers",
+   "s": "利得・損失配置で結合した2つの量子ドット・ファブリペローレーザーで、例外点近くの発振の抑制と復活が、スペクトル上の例外点とは別の非線形臨界点で起こることを示した。利得ピークから約10 nm離れた単一モード発振や、電気的に調整できるニューロン型スパイクも観測した。",
+   "src": "physics.optics · new",
+   "issue": "12月17日 の新着",
+   "d": "2026-12-17",
+   "url": "https://arxiv.org/abs/2612.26685",
+   "k": [
+    "Exceptional point",
+    "Semiconductor laser",
+    "Nonlinear system"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "トポロジカル音響",
+   "t": "音響SSH導波路で近接場効果がカイラル対称性を破る",
+   "orig": "Near-field effects and chiral-symmetry breaking in the acoustic Su-Schrieffer-Heeger waveguide",
+   "s": "断面が変わる音響導波路をSSH模型に対応させる際、補正長を含む圧力の接続条件を使うと、離散模型の固有周波数が有限要素計算とよく一致することを示した。近接場効果がカイラル対称性をどの程度破るかを評価した。",
+   "src": "physics.optics · new",
+   "issue": "12月17日 の新着",
+   "d": "2026-12-17",
+   "url": "https://arxiv.org/abs/2612.26221",
+   "k": [
+    "Su–Schrieffer–Heeger model",
+    "Acoustic waveguide",
+    "Chiral symmetry"
    ]
   },
   {
@@ -713,13 +971,6 @@
     "Brane",
     "Spin-½"
    ]
-  }
- ],
- "gaps": [
-  {
-   "period": "2026-12-17",
-   "what": "physics.optics の 12月17日 の新着一覧（cond-mat.mes-hall は確認済み）",
-   "reason": "前回（2026-12-17）はページを読めず未確認"
   }
  ]
 }

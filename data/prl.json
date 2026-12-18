@@ -1,6 +1,6 @@
 {
  "tab": "prl",
- "updatedAt": "2026-12-17T16:45:04+09:00",
+ "updatedAt": "2026-12-18T16:44:45+09:00",
  "latest": "Vol. 137 Issue 25",
  "items": [
   {
@@ -66,6 +66,21 @@
     "Coherence (physics)",
     "Scattering matrix",
     "Non-Hermitian quantum mechanics"
+   ]
+  },
+  {
+   "kind": "中性子物理",
+   "t": "超流動ヘリウムで60日連続運転、高密度の超冷中性子源SuperSUN",
+   "orig": "High-Density Ultracold Neutron Source for Low-Energy Particle Physics Experiments",
+   "s": "ラウエ・ランジュバン研究所で、0.6 K以下の同位体純度の高い超流動ヘリウム4での中性子の非弾性散乱を使う超冷中性子源SuperSUNを、強い冷中性子ビームで60日間連続運転した。毎秒21000個の取り出しと1 cm3あたり273個の飽和密度を得た。",
+   "src": "Editors' Suggestion",
+   "issue": "Vol. 137 Issue 25（12月第3週）",
+   "d": "2026-12-15",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/r7s2-rsgb",
+   "k": [
+    "Ultracold neutrons",
+    "Superfluid helium-4",
+    "Neutron source"
    ]
   },
   {

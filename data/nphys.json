@@ -1,8 +1,24 @@
 {
  "tab": "nphys",
- "updatedAt": "2026-12-13T16:52:28+09:00",
- "latest": "2026-12-09",
+ "updatedAt": "2026-12-18T16:44:45+09:00",
+ "latest": "2026-12-17",
  "items": [
+  {
+   "rel": 1,
+   "kind": "共振器量子物質",
+   "t": "共振器で増強した量子ゆらぎで量子物質の性質を設計するレビュー",
+   "orig": "Fluctuation engineering in cavity quantum materials",
+   "s": "共振器で強められた真空の量子ゆらぎが量子物質の性質を変え、新しい電子相をもたらしうることを整理したレビュー。そのための共振器の設計法と理論上の課題をまとめている。",
+   "src": "Review",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-17",
+   "url": "https://www.nature.com/articles/s41567-026-03526-7",
+   "k": [
+    "Cavity quantum electrodynamics",
+    "Quantum fluctuation",
+    "Strongly correlated material"
+   ]
+  },
   {
    "rel": 1,
    "kind": "量子光学",

@@ -1,8 +1,253 @@
 {
  "tab": "sciencemag",
- "updatedAt": "2026-12-12T18:31:23+09:00",
- "latest": "Vol. 394 No. 6829",
+ "updatedAt": "2026-12-18T16:44:45+09:00",
+ "latest": "Vol. 394 No. 6830",
  "items": [
+  {
+   "rel": 1,
+   "kind": "ポラリトン",
+   "t": "超伝導層で体積を極端に圧縮した自己共振器プラズモン・ポラリトンをミリケルビンで分光",
+   "orig": "Strongly coupled ultracompressed self-cavity plasmon polaritons at millikelvin temperatures",
+   "s": "超伝導層で電磁場の体積を10^7〜10^10倍に圧縮した自己共振器構造にグラフェン層を組み込み、0.04 THzまでの低周波で減衰の小さい共振器プラズモン・ポラリトンと共振器モードの回避交差を観測した。超伝導回路を使ったミリケルビン対応のサブテラヘルツ分光器で測定した。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6830（12月17日号）",
+   "d": "2026-12-17",
+   "url": "https://www.science.org/doi/10.1126/science.aej8867",
+   "k": [
+    "Plasmon",
+    "Polariton",
+    "Van der Waals heterostructure",
+    "Terahertz radiation"
+   ]
+  },
+  {
+   "kind": "物性",
+   "t": "ひずみで量子臨界点を越えるSr2RuO4で、準粒子は頑健だが非ランダウ型の散乱率",
+   "orig": "Non-Landau quasiparticles in strain-tuned Sr2RuO4",
+   "s": "集束イオンビーム加工とレーザー角度分解光電子分光を組み合わせ、一軸圧をかけたSr2RuO4の量子臨界励起を測定した。臨界点を通っても準粒子は残り、散乱率は異常な非ランダウ型になるが、重み（留数）や質量増強に特異性は見られなかった。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6830（12月17日号）",
+   "d": "2026-12-17",
+   "url": "https://www.science.org/doi/10.1126/science.adx4103",
+   "k": [
+    "Strontium ruthenate",
+    "Non-Fermi liquid",
+    "Angle-resolved photoemission spectroscopy",
+    "Quasiparticle"
+   ]
+  },
+  {
+   "kind": "量子技術",
+   "t": "シリコン量子ドットのスピン軌道相互作用を基準に核スピン集団の位相をそろえる",
+   "orig": "Phase locking nuclear spins in silicon with spin-orbit coupling",
+   "s": "マイクロ波などの外部位相基準を使わず、量子ドット内の電子スピン軌道相互作用と駆動周波数だけを基準に、シリコン29核スピン集団の位相をロックした。電子を周期駆動すると核スピンが決まった位相にそろい、そのコヒーレントな歳差と不均一な位相緩和を測定できた。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6830（12月17日号）",
+   "d": "2026-12-17",
+   "url": "https://www.science.org/doi/10.1126/science.aek1747",
+   "k": [
+    "Nuclear spin",
+    "Quantum dot",
+    "Spin–orbit interaction"
+   ]
+  },
+  {
+   "kind": "エネルギー材料",
+   "t": "鉛を使わない(Ba,Sr)TiO3積層コンデンサの非線形焦電発電機で比出力87 W/kg",
+   "orig": "High-specific-power lead-free nonlinear pyroelectric generator",
+   "s": "鉛を含まない(Ba0.65Sr0.35)TiO3の積層セラミックコンデンサを使った非線形焦電発電機で、温度変化から連続して比出力87 W/kgを得た。鉛系の基準素子のほぼ2倍で、低温廃熱の回収に向けた実用化の道を開くとする。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6830（12月17日号）",
+   "d": "2026-12-17",
+   "url": "https://www.science.org/doi/10.1126/science.aek3450",
+   "k": [
+    "Pyroelectricity",
+    "Barium strontium titanate",
+    "Waste heat recovery unit"
+   ]
+  },
+  {
+   "kind": "化学",
+   "t": "CO2を単量体に、数秒でできるリサイクル可能な超分子プラスチック",
+   "orig": "Supramolecular plastics from carbon dioxide",
+   "s": "多官能アミンとグアニジンの混合物が純CO2や空気中の薄いCO2を取り込み、塩橋でつながったグアニジニウム・カルバメートの超分子ポリマーを常温で数秒のうちに形成することを示した。組成を変えると柔らかいものから高弾性率のものまで熱可塑性材料ができ、衝撃で硬くなる性質を示すものもあった。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6830（12月17日号）",
+   "d": "2026-12-17",
+   "url": "https://www.science.org/doi/10.1126/science.aeg3072",
+   "k": [
+    "Supramolecular polymer",
+    "Carbon dioxide",
+    "Plastic recycling"
+   ]
+  },
+  {
+   "kind": "化学",
+   "t": "ガス吸着下のゼオライト構造変化を3次元電子回折で原子レベルで追う",
+   "orig": "Three-dimensional electron diffraction reveals gas adsorption evolution of flexible zeolites",
+   "s": "専用の前処理装置と3次元電子回折を組み合わせた「ガス吸着結晶学」で、柔軟なRHO型DNL-6やSTI型ゼオライトの圧力に伴う骨格変形、陽イオン移動、吸着分子の位置を決めた。DNL-6では陽イオンが支配する結晶間の2相共存が見られた。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6830（12月17日号）",
+   "d": "2026-12-17",
+   "url": "https://www.science.org/doi/10.1126/science.aec6639",
+   "k": [
+    "Zeolite",
+    "Electron diffraction",
+    "Adsorption"
+   ]
+  },
+  {
+   "kind": "医工学",
+   "t": "食べる電池「バッテリー麺」が体内機器に磁石でつながり給電",
+   "orig": "Eating battery noodles for in-body power",
+   "s": "飲み込んだ「バッテリー麺」が消化管内で磁力により体内機器に連結し、1本で1日11 mWh超（臨床要求の最大18倍）を供給したのち分離・分解する給電法を示した。単回埋め込みの寿命と大きさの制約を外し、装置体積を最大90%減らせるとする。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6830（12月17日号）",
+   "d": "2026-12-17",
+   "url": "https://www.science.org/doi/10.1126/science.aec8672",
+   "k": [
+    "Edible electronics",
+    "Implant (medicine)",
+    "Battery (electricity)"
+   ]
+  },
+  {
+   "kind": "神経科学",
+   "t": "ポリアミン代謝の乱れがナトリウムチャネル型抗てんかん薬を効きにくくする",
+   "orig": "Polyamine dysregulation causes resistance to sodium channel-targeting antiseizure medications",
+   "s": "スペルミン合成酵素の発現低下でN1-アセチルスペルミジンがたまり、電位依存性ナトリウムチャネルへの抗てんかん薬の結合を妨げて薬剤抵抗性を生むことを見いだした。酵素の発現を戻すとヒトとマウスのモデルで薬の効果が回復した。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6830（12月17日号）",
+   "d": "2026-12-17",
+   "url": "https://www.science.org/doi/10.1126/science.aef6278",
+   "k": [
+    "Epilepsy",
+    "Polyamine",
+    "Sodium channel blocker"
+   ]
+  },
+  {
+   "kind": "がん生物学",
+   "t": "細胞外基質‐YAP/TEAD経路が前立腺がんの神経内分泌型への転換を抑える",
+   "orig": "Extracellular matrix regulates lineage plasticity in prostate cancer through YAP/TEAD",
+   "s": "治療抵抗性の神経内分泌型前立腺がんへの系統転換で、細胞外基質‐インテグリン‐YAP1/TEADシグナルがブレーキとして働くことを示した。この経路が失われるとASCL1などが誘導され、YAP1/TEADを戻すと転換を防いだり逆転させたりできた。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6830（12月17日号）",
+   "d": "2026-12-17",
+   "url": "https://www.science.org/doi/10.1126/science.aee0783",
+   "k": [
+    "Prostate cancer",
+    "YAP1",
+    "Extracellular matrix"
+   ]
+  },
+  {
+   "kind": "微生物学",
+   "t": "RNA誘導型のCRISPRプロテアーゼが膜に穴を開けるタンパク質を活性化しファージを防ぐ",
+   "orig": "RNA-guided type III-E CRISPR-Cas protease activates a pore-forming antiphage defense",
+   "s": "III-E型CRISPR-CasのCas7-11:Csx29複合体が標的RNAに応じてCahLタンパク質を切断し、切断されたCahLが集まって膜を破る大きな孔「Craspore」をつくることをクライオ電顕と再構成で示した。感染細胞を死なせてファージの増殖を抑える。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6830（12月17日号）",
+   "d": "2026-12-17",
+   "url": "https://www.science.org/doi/10.1126/science.aej0732",
+   "k": [
+    "CRISPR",
+    "Bacteriophage",
+    "Pore-forming toxin"
+   ]
+  },
+  {
+   "kind": "人類学",
+   "t": "10万年前の出アフリカの波はオマーン南部で止まっていた",
+   "orig": "A stalled 100,000-year-old human expansion wave out of Africa",
+   "s": "オマーン南部のヌビア型ルヴァロワ石器の年代をルミネッセンス法で決め、ナイル流域から南アラビアへ広がった独立した集団拡散を追えることを示した。この伝統は乾燥化とともに消え、別の小型石器文化に置き換わったことから、初期の出アフリカが定着しなかった理由に迫る。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6830（12月17日号）",
+   "d": "2026-12-17",
+   "url": "https://www.science.org/doi/10.1126/science.aeg9511",
+   "k": [
+    "Recent African origin of modern humans",
+    "Levallois technique",
+    "Luminescence dating"
+   ]
+  },
+  {
+   "kind": "分子生物学",
+   "t": "UTP濃度に応じてmRNAの5'端に塩基が付け足される「5'伸長」",
+   "orig": "mRNAs undergo 5' nucleotide additions in response to UTP fluctuations",
+   "s": "転写開始時に短い新生転写産物が鋳型の上流に付け直されることで、mRNAの5'端にウリジンやアデノシンが付加される「5'伸長」を見いだした。UTPが多いとこの現象が増えて遺伝子発現が高まり、数千の遺伝子で進化的に保存されている。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6830（12月17日号）",
+   "d": "2026-12-17",
+   "url": "https://www.science.org/doi/10.1126/science.aef0738",
+   "k": [
+    "Messenger RNA",
+    "Transcription (biology)",
+    "Uridine triphosphate"
+   ]
+  },
+  {
+   "kind": "地球化学",
+   "t": "石油を直接分解するメタン生成菌が、重い炭素同位体のメタンをつくる",
+   "orig": "Alkylotrophic methanogenesis imparts a heavy carbon isotope signature on subsurface methane",
+   "s": "石油炭化水素を直接利用するメタン生成古細菌Methanoliparumを培養し、炭素同位体分別が小さく、生成メタンの多くが石油の同位体比をそのまま受け継ぐことを示した。地下で見つかる13Cに富む微生物起源メタンの成因を説明する。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6830（12月17日号）",
+   "d": "2026-12-17",
+   "url": "https://www.science.org/doi/10.1126/science.adz3871",
+   "k": [
+    "Methanogenesis",
+    "Isotopes of carbon",
+    "Petroleum reservoir"
+   ]
+  },
+  {
+   "kind": "免疫学",
+   "t": "好中球の次亜ハロゲン酸がαディフェンシンをハロゲン化し免疫調節分子に変える",
+   "orig": "Tyrosine halogenation converts α-defensins into potent immunomodulators",
+   "s": "ミエロペルオキシダーゼ由来の次亜ハロゲン酸が、好中球ペプチドHNP1〜3のチロシンを選択的にハロゲン化することを見いだした。構造を変えずに疎水性を高め、強い免疫調節作用をもつペプチドに作り変える。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6830（12月17日号）",
+   "d": "2026-12-17",
+   "url": "https://www.science.org/doi/10.1126/science.aee6948",
+   "k": [
+    "Defensin",
+    "Myeloperoxidase",
+    "Neutrophil"
+   ]
+  },
+  {
+   "kind": "進化生物学",
+   "t": "社会性を獲得したクモでは突然変異率が約半分に下がっていた",
+   "orig": "Repeated evolution of sociality is associated with reduced mutation rates in spiders",
+   "s": "過去100万年に3回独立に社会性が進化したStegodyphus属のクモで、社会性への移行ごとに生殖系列の新規突然変異率がおよそ50%低下していた。有効集団サイズが小さいと変異率が上がるとする仮説と逆の結果になった。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6830（12月17日号）",
+   "d": "2026-12-17",
+   "url": "https://www.science.org/doi/10.1126/science.aeb4028",
+   "k": [
+    "Mutation rate",
+    "Sociality",
+    "Spider"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "トポロジカルフォトニクス",
+   "t": "幾何学的位相だけで共鳴が決まる共振器：形や長さに依存しない共鳴周波数",
+   "orig": "Geometric-phase resonators",
+   "s": "伝搬位相ではなく、多モード状態が断熱的にたどる経路の幾何学的位相2πだけで共鳴が決まる「幾何学的位相共振器」を、フォトニック・トポロジカル・メタサーフェスで実現した。形状の異なる共振器でも共鳴周波数が幾何学的位相で決まる値に固定されることを実験で示した。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6829（12月10日号）",
+   "d": "2026-12-10",
+   "url": "https://www.science.org/doi/10.1126/science.aej9101",
+   "k": [
+    "Geometric phase",
+    "Metasurface",
+    "Optical cavity",
+    "Topological insulator"
+   ]
+  },
   {
    "d": "2026-12-10",
    "issue": "Vol. 394 No. 6829（12月10日号）",
@@ -59,6 +304,156 @@
    "k": [
     "MTORC1",
     "Epilepsy"
+   ]
+  },
+  {
+   "kind": "材料科学",
+   "t": "機械的に補助した分極処理で対称性を組み替え、巨大な圧電係数",
+   "orig": "Mechanically assisted symmetry reconstruction for extraordinary piezoelectricity",
+   "s": "熱力学と位相場計算に基づく機械的補助分極で、リラクサー強誘電体PMN-PTの結晶対称性と相を制御し、圧電係数約5000〜11700 pm/Vと約65%の光透過率を両立させた。望ましくない相を機械的に抑えて秩序だった分域を安定化した。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6829（12月10日号）",
+   "d": "2026-12-10",
+   "url": "https://www.science.org/doi/10.1126/science.aeg6262",
+   "k": [
+    "Piezoelectricity",
+    "Relaxor ferroelectric",
+    "Lead magnesium niobate-lead titanate"
+   ]
+  },
+  {
+   "kind": "太陽電池",
+   "t": "陽イオンを混ぜない純相α-FAPbI3を均一ひずみで安定化したペロブスカイト太陽電池",
+   "orig": "Uniformly strained stable phase-pure FAPbI3 perovskite photovoltaics",
+   "s": "オクタフルオロナフタレンがアニオン‐π相互作用で結晶成長を整え、正孔輸送の自己組織化分子と積層して埋もれた界面を整えることで、他の陽イオンや塩化物添加なしに純相のα-FAPbI3膜を得た。均一なひずみで安定した太陽電池を示した。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6829（12月10日号）",
+   "d": "2026-12-10",
+   "url": "https://www.science.org/doi/10.1126/science.aee1827",
+   "k": [
+    "Perovskite solar cell",
+    "Formamidinium lead iodide",
+    "Strain engineering"
+   ]
+  },
+  {
+   "kind": "化学",
+   "t": "CO2を燃料にして動的ポリマーを溶媒・触媒なしで単量体に戻す",
+   "orig": "CO2-driven chemical recycling of dynamic polymers",
+   "s": "環状ジスルフィド単量体に二級アミンを組み込み、CO2吸収で主鎖にカルバメートをつくって重合平衡をずらすことで、ポリ(ジスルフィド)を溶媒や触媒なしに自発的に解重合させる化学リサイクル法を示した。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6829（12月10日号）",
+   "d": "2026-12-10",
+   "url": "https://www.science.org/doi/10.1126/science.aef3421",
+   "k": [
+    "Chemical recycling",
+    "Disulfide",
+    "Carbon dioxide"
+   ]
+  },
+  {
+   "kind": "神経科学",
+   "t": "サルの背外側前頭前野が組合せ推論の「上限見積もり」を計算する",
+   "orig": "Neural correlates of combinatorial reasoning in the dorsolateral prefrontal cortex",
+   "s": "組合せ最適化課題で、アカゲザルがこれまでに調べた選択肢から達成可能な最良値（上限）を見積もるアルゴリズム的戦略をとることを示し、背外側前頭前野の単一ニューロン活動がその計算を反映することを記録した。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6829（12月10日号）",
+   "d": "2026-12-10",
+   "url": "https://www.science.org/doi/10.1126/science.aeh5125",
+   "k": [
+    "Dorsolateral prefrontal cortex",
+    "Combinatorial optimization",
+    "Rhesus macaque"
+   ]
+  },
+  {
+   "kind": "認知科学",
+   "t": "人は環境が大きく目標が不確かなほど階層的な計画に切り替える",
+   "orig": "Meta-decision-making in hierarchical planning",
+   "s": "構造化されたナビゲーション課題で、人は環境が大きい、見通しが長い、資源が限られる、目標が不確かといった条件で階層的計画へ移ることを示した。「どう決めるか」を決めるメタレベルの意思決定モデルで行動を説明した。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6829（12月10日号）",
+   "d": "2026-12-10",
+   "url": "https://www.science.org/doi/10.1126/science.aeg1460",
+   "k": [
+    "Hierarchical planning",
+    "Decision-making",
+    "Metacognition"
+   ]
+  },
+  {
+   "kind": "植物科学",
+   "t": "細胞質の硝酸センサーNLP7がCa2+‐CPK‐TOR経路で地上部の成長を変える",
+   "orig": "Cytoplasmic NLP7 nitrate sensor activates Ca2+-CPK-TOR circuitry to remodel shoot growth",
+   "s": "NLP7を使ったバイオセンサーで根から地上部への硝酸の速い移動を捉え、細胞質のNLP7が起こすCa2+シグナルがCPK10を介してRAPTOR1をリン酸化し、TOR依存の地上部特異的な発現再編を始めることを示した。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6829（12月10日号）",
+   "d": "2026-12-10",
+   "url": "https://www.science.org/doi/10.1126/science.aed2894",
+   "k": [
+    "Nitrate",
+    "Target of rapamycin",
+    "Calcium signaling"
+   ]
+  },
+  {
+   "kind": "生態学",
+   "t": "幼少期の苦境を経験したアカリスは繁殖を前倒しして生涯の成果を保つ",
+   "orig": "Early-life conditions shape lifetime reproductive outcomes in a wild mammal",
+   "s": "野生のアメリカアカリス405頭の1000回超の繁殖記録から、生後1年の死亡リスクが高かった個体は繁殖を若い時期に前倒しし、機会が減っても生涯の繁殖成果を補うよう適応的に再編することを示した。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6829（12月10日号）",
+   "d": "2026-12-10",
+   "url": "https://www.science.org/doi/10.1126/science.aed6509",
+   "k": [
+    "American red squirrel",
+    "Life history theory",
+    "Reproductive success"
+   ]
+  },
+  {
+   "kind": "考古学",
+   "t": "アマゾンの先住民が土に埋めて保存したパンの考古学的証拠",
+   "orig": "Multidisciplinary approach reveals archaeological Indigenous breads in the Amazon",
+   "s": "放射性炭素年代、デンプン粒、脂質残留物などの分析を組み合わせ、アマゾン熱帯雨林でパンを土に埋めて保存する技術を体系的に記録し、過去と現在の先住民の食文化をつないだ。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6829（12月10日号）",
+   "d": "2026-12-10",
+   "url": "https://www.science.org/doi/10.1126/science.aee9865",
+   "k": [
+    "Bread",
+    "Amazon rainforest",
+    "Indigenous peoples of South America"
+   ]
+  },
+  {
+   "kind": "地球科学",
+   "t": "トバ・カルデラの下に噴火可能なマグマ約180 km3",
+   "orig": "Petroseismic evidence for eruptible magma underneath Toba",
+   "s": "岩石学と地震波データを一つの確率的逆解析にまとめ、トバ・カルデラ北縁の深さ13〜16 kmにおよそ180 km3のマグマを蓄えたシル群があり、別の約50 km3の溜まりと隔てられていることを示した。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6829（12月10日号）",
+   "d": "2026-12-03",
+   "url": "https://www.science.org/doi/10.1126/science.aeg9760",
+   "k": [
+    "Lake Toba",
+    "Magma chamber",
+    "Seismic tomography"
+   ]
+  },
+  {
+   "kind": "惑星科学",
+   "t": "41億年以上前にできた火星隕石が初期の地殻とマントルを記録",
+   "orig": "A martian meteorite that formed ≳4.1 billion years ago samples Mars' early crust and mantle",
+   "s": "火星隕石Teghaza 001が少なくとも41億年前にゆっくり冷えた火成岩で、原始的な組成をもつ別のマントル源からできた古い地殻の試料であることを示した。水による変質鉱物も含む。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6829（12月10日号）",
+   "d": "2026-10-29",
+   "url": "https://www.science.org/doi/10.1126/science.adz5646",
+   "k": [
+    "Martian meteorite",
+    "Geology of Mars",
+    "Mantle (geology)"
    ]
   },
   {

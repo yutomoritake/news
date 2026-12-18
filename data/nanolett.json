@@ -1,7 +1,7 @@
 {
  "tab": "nanolett",
- "updatedAt": "2026-12-17T16:45:04+09:00",
- "latest": "2026-12-16",
+ "updatedAt": "2026-12-18T16:44:45+09:00",
+ "latest": "2026-12-17",
  "items": [
   {
    "rel": 2,
@@ -49,6 +49,39 @@
     "Metasurface",
     "Geometric phase",
     "Polarization (waves)"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "全誘電体メタサーフェスの電気・磁気ミー共鳴とENZモードの混成で四光波混合を増強",
+   "orig": "Enhanced Optical Nonlinearity via Hybrid Electric and Magnetic Mie-Epsilon-Near-Zero Modes",
+   "s": "全誘電体メタサーフェスの電気・磁気双極子ミー共鳴を厚さ23 nmのITO層のENZモードにスペクトル的に重ね、ミー線幅を超える29 THzの分裂をもつMie-ENZポラリトンをつくった。ITO内の縦電場を強め、吸収損失を抑えつつ四光波混合を増強した。",
+   "src": "Nano Letters",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-17",
+   "url": "https://pubs.acs.org/doi/10.1021/acs.nanolett.6c05159",
+   "k": [
+    "Epsilon-near-zero metamaterial",
+    "Mie scattering",
+    "Four-wave mixing",
+    "Metasurface"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "ナノフォトニクス",
+   "t": "多層ナノフォトニクス構造の複素電磁場を予測し設計するAI枠組みMetaField",
+   "orig": "MetaField for Electromagnetic Evaluation and Design of Multilayer Nanophotonic Structures",
+   "s": "製作条件を反映した多層構造の符号化、空間分解した複素電磁場とスペクトルの予測、制約付き探索をつなぐAI代理モデル枠組みを示した。FDTDを繰り返さずに、指定領域の電場増強を狙った形状・材料の同時探索ができる。",
+   "src": "Nano Letters",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://pubs.acs.org/doi/10.1021/acs.nanolett.6c05344",
+   "k": [
+    "Finite-difference time-domain method",
+    "Surrogate model",
+    "Nanophotonics"
    ]
   },
   {

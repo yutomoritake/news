@@ -1,6 +1,6 @@
 {
  "tab": "physrev",
- "updatedAt": "2026-12-16T16:35:52+09:00",
+ "updatedAt": "2026-12-18T16:44:45+09:00",
  "latest": "2026-12-14",
  "items": [
   {
@@ -81,6 +81,23 @@
     "Quasinormal mode",
     "Perfectly matched layer",
     "Optical resonator"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "トポロジカル弾性波",
+   "t": "交互に並べたバレーホール・メタマテリアル板の集団界面状態が逆向きのグース・ヘンシェンシフト",
+   "orig": "Goos-Hänchen shifts from collective interface states in an alternating topological metamaterial plate",
+   "s": "逆のカイラリティの界面が近接する有限のバレーホール・メタマテリアル板で、界面状態が混成して2つの集団状態ができ、その横方向の流れは個々の界面ではなく2群のモード重みの偏りで決まることを示した。薄板の屈曲波と結合すると互いに逆向きのグース・ヘンシェンシフトが生じることを計算と実験で確かめた。",
+   "src": "Phys. Rev. B 114, 334105",
+   "issue": "12月 掲載",
+   "d": "2026-12-15",
+   "url": "https://journals.aps.org/prb/abstract/10.1103/5cpp-ts7d",
+   "k": [
+    "Goos–Hänchen effect",
+    "Valley Hall effect",
+    "Metamaterial",
+    "Lamb waves"
    ]
   },
   {
@@ -310,9 +327,9 @@
  ],
  "gaps": [
   {
-   "period": "2026-12-15〜2026-12-17",
-   "what": "関心に近い論文",
-   "reason": "前回（2026-12-17）はページを読めず未確認"
+   "period": "2026-12-15〜2026-12-18",
+   "what": "PRX・PRX Quantum・PRA・PR Research・PR Applied の関心に近い論文と、PRB の 12月17日以降",
+   "reason": "journals.aps.org の論文ページは client_error。PRB の新着一覧は一部（12月15〜16日分の1ページ）だけ読めた（2026-12-18 確認）"
   }
  ]
 }

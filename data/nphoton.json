@@ -1,8 +1,25 @@
 {
  "tab": "nphoton",
- "updatedAt": "2026-12-15T16:52:47+09:00",
- "latest": "2026-12-14",
+ "updatedAt": "2026-12-18T16:44:45+09:00",
+ "latest": "2026-12-16",
  "items": [
+  {
+   "rel": 1,
+   "kind": "量子光学",
+   "t": "らせん構造の強誘電ネマチック液晶で非相反な量子光子対源",
+   "orig": "Non-reciprocal quantum photon-pair source with chiral ferroelectric nematics",
+   "s": "マイクロ〜ナノスケールのらせん構造をもつ非線形光学流体（カイラル強誘電ネマチック液晶）で、らせん型の擬似位相整合により向きで異なる光子対を発生させた。もつれ光子対の生成で22.6 dBのアイソレーションと5,801.6 Hz/mWの輝度を得た。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41566-026-02071-2",
+   "k": [
+    "Spontaneous parametric down-conversion",
+    "Ferroelectric liquid crystal",
+    "Quasi-phase-matching",
+    "Chirality"
+   ]
+  },
   {
    "rel": 1,
    "kind": "エキシトン・ポラリトン",
@@ -261,13 +278,6 @@
     "Quantum dot",
     "Light-emitting diode"
    ]
-  }
- ],
- "gaps": [
-  {
-   "period": "2026-12-01〜2026-12-17",
-   "what": "12月のオンライン掲載（検索で候補 s41566-026-02071-2 などがあるが掲載日未確認）",
-   "reason": "前回（2026-12-17）はページを読めず未確認"
   }
  ]
 }

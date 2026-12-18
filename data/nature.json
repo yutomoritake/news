@@ -1,8 +1,23 @@
 {
  "tab": "nature",
- "updatedAt": "2026-12-17T16:45:04+09:00",
- "latest": "2026-12-16",
+ "updatedAt": "2026-12-18T16:44:45+09:00",
+ "latest": "2026-12-17",
  "items": [
+  {
+   "kind": "太陽電池",
+   "t": "機械学習で添加剤を選び、柔軟なペロブスカイト/CIGSタンデムで効率28%",
+   "orig": "Descriptor-guided coordination engineering for perovskite–CIGS tandems",
+   "s": "表面の粗いCIGS基板上でペロブスカイトの結晶化を整えるルイス塩基添加剤を、実験で校正した記述子ベースの機械学習で選んだ。窒素供与体の数と化学的硬さが主因と分かり、選んだ添加剤で柔軟なモノリシック・タンデム電池が効率28.09%（認証27.05%）を示し、1000時間の連続動作でもほぼ劣化しなかった。",
+   "src": "Article",
+   "issue": "12月17日 オンライン掲載",
+   "d": "2026-12-17",
+   "url": "https://www.nature.com/articles/s41586-026-11536-x",
+   "k": [
+    "Perovskite solar cell",
+    "Copper indium gallium selenide solar cell",
+    "Tandem solar cell"
+   ]
+  },
   {
    "kind": "光デバイス",
    "t": "量産可能な448 Gbps級モノリシックGe光検出器",

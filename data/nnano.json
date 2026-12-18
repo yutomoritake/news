@@ -1,7 +1,7 @@
 {
  "tab": "nnano",
- "updatedAt": "2026-12-15T16:52:47+09:00",
- "latest": "2026-12-14",
+ "updatedAt": "2026-12-18T16:44:45+09:00",
+ "latest": "2026-12-17",
  "items": [
   {
    "d": "2026-12-04",
@@ -147,6 +147,66 @@
     "Optically detected magnetic resonance",
     "Hexagonal boron nitride",
     "Pentacene"
+   ]
+  },
+  {
+   "kind": "ナノ材料",
+   "t": "分子インプリント・ナノポアで多成分検出・放出制御・イオン論理演算",
+   "orig": "Molecularly imprinted nanopores for multiplexed sensing, controlled release and in-edge computing",
+   "s": "分子インプリントポリマーで機能化した固体ナノポアが複数の分子を選択的に検出し、NAND・NOR・NOTのイオン論理演算と放出制御を行う、一体化した化学計算システムを示した。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-17",
+   "url": "https://www.nature.com/articles/s41565-026-02363-2",
+   "k": [
+    "Nanopore",
+    "Molecularly imprinted polymer",
+    "Logic gate"
+   ]
+  },
+  {
+   "kind": "エネルギー材料",
+   "t": "アイオノマー結合サイトで触媒とポリマーをつなぐ、長寿命な水電解電極",
+   "orig": "Construction of an efficient electrode with ionomer binding sites for stable water electrolysis",
+   "s": "触媒とポリマーをつなぐアイオノマー結合サイトで多孔質電極を構成し、効率が高く耐久性があり大面積化できる水電解による水素製造を示した。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-17",
+   "url": "https://www.nature.com/articles/s41565-026-02343-6",
+   "k": [
+    "Electrolysis of water",
+    "Ionomer",
+    "Hydrogen production"
+   ]
+  },
+  {
+   "kind": "メカノバイオロジー",
+   "t": "引き伸ばされたタリンのメチオニン酸化が細胞の力の感知を切り替える",
+   "orig": "Talin oxidation regulates cellular mechanotransduction",
+   "s": "機械的にほどけたタリンで露出する隠れたメチオニンが酸化されるとビンキュリンが外れ、接着斑と牽引力が弱まることを示した。酸化ストレスと細胞の力感知を結ぶ化学‐機械スイッチになる。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41565-026-02317-8",
+   "k": [
+    "Talin (protein)",
+    "Mechanotransduction",
+    "Methionine"
+   ]
+  },
+  {
+   "kind": "核酸ナノテク",
+   "t": "フッ素化RNAオリガミで血清中でも壊れにくいナノデバイス",
+   "orig": "Principles of fluorinated RNA origami for serum-stable nanodevices",
+   "s": "2'-フルオロピリミジンを含むRNAオリガミをクライオ電顕と分子動力学で調べ、複雑な構造が保たれることと、2'-OHを介する相互作用が折りたたみ・安定性・機能を左右することを明らかにした。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41565-026-02359-y",
+   "k": [
+    "RNA origami",
+    "Nucleic acid nanotechnology",
+    "Fluorine"
    ]
   },
   {

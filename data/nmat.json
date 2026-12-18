@@ -1,39 +1,8 @@
 {
  "tab": "nmat",
- "updatedAt": "2026-12-17T16:46:25+09:00",
- "latest": "2026-12-15",
+ "updatedAt": "2026-12-18T16:44:45+09:00",
+ "latest": "2026-12-17",
  "items": [
-  {
-   "kind": "生体材料",
-   "t": "病原体の合図でDNAをB型からZ型へ変える足場が多剤耐性敗血症を治療",
-   "orig": "Cooperative B-to-Z DNA transition enables pathogen-responsive treatment of multidrug-resistant bacterial sepsis.",
-   "s": "リポ多糖に反応して繊維化するリポペプチドが好中球細胞外トラップのDNAを左巻きZ型に変え、分解されにくい足場として自然免疫記憶を誘導し、マウスの多剤耐性敗血症を改善した。",
-   "src": "Article",
-   "issue": "12月 オンライン掲載",
-   "d": "2026-12-15",
-   "url": "https://www.nature.com/articles/s41563-026-02823-z",
-   "k": [
-    "Z-DNA",
-    "Neutrophil extracellular traps",
-    "Sepsis"
-   ]
-  },
-  {
-   "kind": "生体材料",
-   "t": "細菌が引き金となるリポペプチド集合で免疫記憶をつくる（解説）",
-   "orig": "Bacteria trigger lipopeptide assembly for immune memory.",
-   "s": "細菌が引き金となってリポペプチドが集合し、免疫記憶を生む仕組みを扱った研究を解説するNews & Views（要旨は取得できず、題名からわかる範囲のみ）。",
-   "src": "News & Views",
-   "issue": "12月 オンライン掲載",
-   "d": "2026-12-15",
-   "url": "https://www.nature.com/articles/s41563-026-02831-z",
-   "k": [
-    "Lipopeptide",
-    "Trained immunity",
-    "Self-assembly"
-   ],
-   "partial": true
-  },
   {
    "d": "2026-12-04",
    "issue": "12月 オンライン掲載",
@@ -64,6 +33,96 @@
     "Quantum entanglement"
    ],
    "rel": 1
+  },
+  {
+   "kind": "柔軟エレクトロニクス",
+   "t": "真空蒸着できる有機ハイドロゲルで、伸ばしても抵抗がほぼ変わらない金電極",
+   "orig": "Vacuum-processable organohydrogel for stretchable gold electronics with near-zero gauge factors",
+   "s": "膨潤しにくく真空プロセスに耐える有機ハイドロゲルを開発し、水を含む柔らかい基板に金属を直接蒸着できるようにした。得られた電極は200%のひずみまで耐え、伸ばしても抵抗変化がほぼゼロだった。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-17",
+   "url": "https://www.nature.com/articles/s41563-026-02828-8",
+   "k": [
+    "Hydrogel",
+    "Stretchable electronics",
+    "Gauge factor"
+   ]
+  },
+  {
+   "kind": "超伝導",
+   "t": "隣接原子の電子親和力差の分布が超伝導転移温度を整理、PtPb3Biを発見",
+   "orig": "Electron-affinity difference distributions as an organizing principle for superconductivity and the discovery of PtPb3Bi",
+   "s": "解釈可能なガウス過程モデルで結晶構造と組成から超伝導転移温度を不確かさ付きで予測し、隣接原子間の電子親和力差の分布が鍵となる記述子だと見いだした。予測した超伝導体PtPb3Biを実験で確かめ、ニッケル酸化物の転移温度の範囲も再現した。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41563-026-02819-9",
+   "k": [
+    "Superconductivity",
+    "Gaussian process",
+    "Electron affinity"
+   ]
+  },
+  {
+   "kind": "薬物送達",
+   "t": "細胞膜で覆い酵素で機能化した脂質ナノ粒子で急性呼吸窮迫症候群を治療",
+   "orig": "Cell membrane-coated lipid nanoparticles with enzymatic functionalization for management of acute respiratory distress syndrome",
+   "s": "粘液分解・抗酸化・mRNA送達を組み合わせた細胞膜被覆脂質ナノ粒子が炎症肺の障壁を越え、急性肺障害のマウスで炎症を抑え生存率を上げることを示した。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41563-026-02832-y",
+   "k": [
+    "Lipid nanoparticle",
+    "Acute respiratory distress syndrome",
+    "Messenger RNA"
+   ]
+  },
+  {
+   "kind": "金属材料",
+   "t": "積層造形で生まれる析出物の網目が低温から高温まで強さと延性を保つ（解説）",
+   "orig": "Printing a network of resilience across temperatures",
+   "s": "多主元素合金の積層造形で、急速凝固がつながった析出物の網目をつくり、極低温から高温まで強度と延性を両立させる仕組みを示した研究を解説する。",
+   "src": "解説（News & Views と推定）",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/s41563-026-02837-7",
+   "k": [
+    "High-entropy alloy",
+    "3D printing",
+    "Precipitation hardening"
+   ]
+  },
+  {
+   "kind": "生体材料",
+   "t": "病原体の合図でDNAをB型からZ型へ変える足場が多剤耐性敗血症を治療",
+   "orig": "Cooperative B-to-Z DNA transition enables pathogen-responsive treatment of multidrug-resistant bacterial sepsis.",
+   "s": "リポ多糖に反応して繊維化するリポペプチドが好中球細胞外トラップのDNAを左巻きZ型に変え、分解されにくい足場として自然免疫記憶を誘導し、マウスの多剤耐性敗血症を改善した。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-15",
+   "url": "https://www.nature.com/articles/s41563-026-02823-z",
+   "k": [
+    "Z-DNA",
+    "Neutrophil extracellular traps",
+    "Sepsis"
+   ]
+  },
+  {
+   "kind": "生体材料",
+   "t": "細菌が引き金となるリポペプチド集合で免疫記憶をつくる（解説）",
+   "orig": "Bacteria trigger lipopeptide assembly for immune memory.",
+   "s": "病原体に反応して集合するリポペプチドが細胞外DNAを丈夫な足場に組み替え、薬剤耐性菌を除去するとともに、自然免疫を訓練して後の感染に備えさせる研究を解説するNews & Views。",
+   "src": "News & Views",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-15",
+   "url": "https://www.nature.com/articles/s41563-026-02831-z",
+   "k": [
+    "Lipopeptide",
+    "Trained immunity",
+    "Neutrophil extracellular traps"
+   ]
   },
   {
    "kind": "物性・デバイス",
@@ -225,6 +284,13 @@
     "Synthetic biology",
     "Biofilm"
    ]
+  }
+ ],
+ "gaps": [
+  {
+   "period": "2026-12-17",
+   "what": "Scaling polymer photocatalysts（s41563-026-02844-8）の記事の種類と内容",
+   "reason": "RSS に題名しかなく、PubMed 未登録・nature.com はログイン転送で読めず（2026-12-18 確認）"
   }
  ]
 }

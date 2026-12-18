@@ -1,8 +1,24 @@
 {
  "tab": "reviews",
- "updatedAt": "2026-12-13T16:52:28+09:00",
- "latest": "2026-12-08",
+ "updatedAt": "2026-12-18T16:44:45+09:00",
+ "latest": "2026-12-17",
  "items": [
+  {
+   "kind": "ナノ磁性・超伝導",
+   "t": "集束電子・イオンビームで成長させた3次元ナノ構造の磁性と超伝導",
+   "orig": "Magnetism and superconductivity in 3D nanostructures grown by focused electron and ion beams",
+   "s": "集束電子・イオンビーム堆積で超伝導体や強磁性体の3次元ナノ構造をつくれるようになった現状を整理し、その形状がもたらす物理現象を論じるレビュー。",
+   "src": "Nature Reviews Physics · Review",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-17",
+   "url": "https://www.nature.com/articles/s42254-026-01014-8",
+   "k": [
+    "Focused ion beam",
+    "Electron beam-induced deposition",
+    "Superconductivity",
+    "Ferromagnetism"
+   ]
+  },
   {
    "kind": "天文・科学社会",
    "t": "ルービン天文台と、データが豊富な時代の新しい「道徳経済」",
@@ -234,20 +250,6 @@
     "Polaron",
     "Ultracold atom",
     "Transition metal dichalcogenide monolayers"
-   ]
-  },
-  {
-   "kind": "冷却分子",
-   "t": "強い双極子をもつ分子のボース・アインシュタイン凝縮（コロキウム）",
-   "orig": "Colloquium: Strongly dipolar molecular Bose-Einstein condensates: From few- to many-body physics",
-   "s": "強い双極子相互作用をもつ分子凝縮体の作り方と、少数系から多体系までの研究を紹介する。",
-   "src": "Rev. Mod. Phys. 98, 031002（Colloquium）",
-   "issue": "Reviews of Modern Physics 2026年8月",
-   "d": "2026-08-20",
-   "url": "https://journals.aps.org/rmp/abstract/10.1103/r55l-f93m",
-   "k": [
-    "Bose–Einstein condensate",
-    "Ultracold molecule"
    ]
   }
  ]
