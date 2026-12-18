@@ -1,7 +1,55 @@
 {
  "tab": "it",
- "updatedAt": "2026-12-18T06:54:03+09:00",
+ "updatedAt": "2026-12-18T11:53:53+09:00",
  "items": [
+  {
+   "t": "Gmail、他社アドレスでの送信機能の廃止を撤回",
+   "s": "グーグルはGmailで他社のメールアドレスを差出人にして送れる機能について、廃止の方針を撤回しユーザーの声を受けて存続させる。一方、POPによる外部メールの取り込みは1月で終わる。",
+   "src": "ITmedia NEWS",
+   "d": "2026-12-18",
+   "url": "https://news.yahoo.co.jp/articles/79b698f5d6696dc1f65dee9b2896f5ad7e94bfec",
+   "k": [
+    "Gmail",
+    "Google",
+    "Post Office Protocol"
+   ]
+  },
+  {
+   "t": "Exchange OnlineのSMTP基本認証、1月末から無効化",
+   "s": "マイクロソフトのExchange OnlineでSMTPの基本認証が1月末から無効になる。複合機などからのメール送信が止まっても仕様通りの動きとなるため、利用する組織は事前に設定を見直す必要がある。",
+   "src": "ITmedia エンタープライズ",
+   "d": "2026-12-18",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news037.html",
+   "k": [
+    "マイクロソフト",
+    "Microsoft Exchange Server",
+    "Simple Mail Transfer Protocol"
+   ]
+  },
+  {
+   "t": "Claude、PCアプリで声で文章入力できる機能",
+   "s": "Anthropicの生成AI「Claude」に、ほぼすべてのPCアプリで声による文章入力ができる「クイック入力」機能が加わった。対面での会話を音声で翻訳する機能も備える。",
+   "src": "ITmedia NEWS",
+   "d": "2026-12-18",
+   "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/",
+   "k": [
+    "Anthropic",
+    "Claude (言語モデル)",
+    "音声認識",
+    "生成的人工知能"
+   ]
+  },
+  {
+   "t": "JEITA、30年のデジタル市場12.1兆ドルと予測",
+   "s": "電子情報技術産業協会（JEITA）は、世界のデジタル関連市場が2030年に12.1兆ドル規模になるとの見通しを示した。AI投資については5年単位の長い目で動向を注視するとしている。",
+   "src": "MONOist",
+   "d": "2026-12-18",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news057.html",
+   "k": [
+    "電子情報技術産業協会",
+    "人工知能"
+   ]
+  },
   {
    "t": "PHPに「緊急」の脆弱性、17日夜に修正版公開へ",
    "s": "Webで広く使われるプログラミング言語PHPに、深刻度が最も高い「緊急」を含む脆弱性が見つかった。サポート中の全バージョンが対象で、修正版は日本時間17日午後11時に公開される予定。今月2度目の重大な脆弱性となる。",
