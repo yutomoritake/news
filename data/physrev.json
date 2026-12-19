@@ -1,6 +1,6 @@
 {
  "tab": "physrev",
- "updatedAt": "2026-12-18T16:44:45+09:00",
+ "updatedAt": "2026-12-19T16:32:08+09:00",
  "latest": "2026-12-14",
  "items": [
   {
@@ -327,9 +327,9 @@
  ],
  "gaps": [
   {
-   "period": "2026-12-15〜2026-12-18",
-   "what": "PRX・PRX Quantum・PRA・PR Research・PR Applied の関心に近い論文と、PRB の 12月17日以降",
-   "reason": "journals.aps.org の論文ページは client_error。PRB の新着一覧は一部（12月15〜16日分の1ページ）だけ読めた（2026-12-18 確認）"
+   "period": "2026-12-15〜2026-12-19",
+   "what": "PRX・PRX Quantum・PRA・PRB・PR Research・PR Applied の関心に近い論文（検索で候補 PRB 10.1103/2xyj-7c5b、10.1103/q787-f4gm、PR Applied 10.1103/1dn6-s63c などがあるが掲載日未確認）",
+   "reason": "journals.aps.org の論文ページは client_error、PRB の recent ページは古い保存版（12月10日分）しか返らず（2026-12-19 確認）"
   }
  ]
 }

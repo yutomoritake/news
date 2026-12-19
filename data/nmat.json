@@ -1,8 +1,41 @@
 {
  "tab": "nmat",
- "updatedAt": "2026-12-18T16:44:45+09:00",
- "latest": "2026-12-17",
+ "updatedAt": "2026-12-19T16:31:17+09:00",
+ "latest": "2026-12-18",
  "items": [
+  {
+   "rel": 1,
+   "kind": "非エルミート光学・バイオセンサー",
+   "t": "非エルミート光電子プラットフォームにMXeneを載せ、エクソソームを超低濃度で検出",
+   "orig": "Sensitive detection of exosomes with a non-Hermitian MXene optoelectronic biosensor",
+   "s": "スプレー塗布したMXeneナノシートを非エルミート系の光電子センシング基盤と組み合わせたバイオセンサーを作り、ヒト胃がん細胞と胃上皮細胞に由来するエクソソームを1 mLあたり10³個という低濃度まで見分けて検出した。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-18",
+   "url": "https://www.nature.com/articles/s41563-026-02833-x",
+   "k": [
+    "Non-Hermitian quantum mechanics",
+    "MXenes",
+    "Exosome (vesicle)",
+    "Biosensor"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "光と物質の強結合",
+   "t": "超強結合を「バルク固体そのものの性質」として捉え直す展望",
+   "orig": "Ultrastrong light–matter coupling in materials",
+   "s": "光と物質の超強結合を、共振器に入れたときだけの現象ではなくバルク固体に本来備わる性質として位置づけ直すPerspective。光と物質の混成が励起状態だけでなく基底状態も形づくり、物質相の設計や新しいフォトニック機能につながりうることを論じる。",
+   "src": "Perspective",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-18",
+   "url": "https://www.nature.com/articles/s41563-026-02811-3",
+   "k": [
+    "Ultrastrong coupling",
+    "Polariton",
+    "Light–matter interaction"
+   ]
+  },
   {
    "d": "2026-12-04",
    "issue": "12月 オンライン掲載",
@@ -33,6 +66,37 @@
     "Quantum entanglement"
    ],
    "rel": 1
+  },
+  {
+   "kind": "生体エレクトロニクス",
+   "t": "近赤外光重合で体内に直接プリントする生分解性エレクトロニクス（解説）",
+   "orig": "In-body printing",
+   "s": "近赤外光で光重合を起こし、柔らかく生分解性の生体エレクトロニクスを体の中に非侵襲で直接プリントして、生理信号を連続的に計測する手法を紹介する解説記事。",
+   "src": "解説（News & Views と推定）",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-18",
+   "url": "https://www.nature.com/articles/s41563-026-02845-7",
+   "k": [
+    "Bioelectronics",
+    "Photopolymer",
+    "Near-infrared window in biological tissue"
+   ]
+  },
+  {
+   "kind": "超伝導・トポロジカル物質",
+   "t": "バルクが伝導するSnTe(111)膜で、超伝導電流が端に閉じ込められる",
+   "orig": "Supercurrent confined to edges in bulk-conducting SnTe(111) films",
+   "s": "SnTe(111)膜を使ったジョセフソン接合で臨界超伝導電流の磁場依存を測り、通常のフラウンホーファー型ではなく正弦的な振る舞いを示すことから、電流が膜の端に集中していることを示した。向きによって臨界電流が異なるジョセフソン・ダイオード効果も観測した。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-18",
+   "url": "https://www.nature.com/articles/s41563-026-02824-y",
+   "k": [
+    "Tin telluride",
+    "Josephson effect",
+    "Topological crystalline insulator",
+    "Superconducting diode effect"
+   ]
   },
   {
    "kind": "柔軟エレクトロニクス",
@@ -290,7 +354,7 @@
   {
    "period": "2026-12-17",
    "what": "Scaling polymer photocatalysts（s41563-026-02844-8）の記事の種類と内容",
-   "reason": "RSS に題名しかなく、PubMed 未登録・nature.com はログイン転送で読めず（2026-12-18 確認）"
+   "reason": "RSS に題名しかなく、PubMed は要旨なしの登録のみ・nature.com はログイン転送で読めず、記事の種類が確認できない（2026-12-19 確認）"
   }
  ]
 }

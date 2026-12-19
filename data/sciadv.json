@@ -1,8 +1,25 @@
 {
  "tab": "sciadv",
- "updatedAt": "2026-12-18T16:44:45+09:00",
+ "updatedAt": "2026-12-19T16:31:17+09:00",
  "latest": "Vol. 12 No. 51",
  "items": [
+  {
+   "rel": 1,
+   "kind": "オプトメカニクス",
+   "t": "赤・青の2色パルスでシリコン微小構造に量子相関したフォノン対を生成",
+   "orig": "Toward nonclassical phonon pairs via bichromatic pulses",
+   "s": "運動の基底状態に冷やした懸架シリコン微小構造に、赤方・青方離調のレーザーパルスを同時に当てて実効的な高次オプトメカニカル非線形性を作り、四光波混合型の過程でフォノン対を確率的に生成した。フォノン対の二次相関はコーシー・シュワルツ不等式の古典限界を超え、寿命は132 nsだった。",
+   "src": "Research Article",
+   "issue": "Vol. 12 No. 51（12月16日号）",
+   "d": "2026-12-18",
+   "url": "https://www.science.org/doi/10.1126/sciadv.aej1497",
+   "k": [
+    "Optomechanics",
+    "Phonon",
+    "Four-wave mixing",
+    "Cauchy–Schwarz inequality"
+   ]
+  },
   {
    "rel": 1,
    "kind": "強結合",

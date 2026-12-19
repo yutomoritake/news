@@ -1,8 +1,42 @@
 {
  "tab": "nanolett",
- "updatedAt": "2026-12-19T07:40:38+09:00",
+ "updatedAt": "2026-12-19T16:32:08+09:00",
  "latest": "2026-12-17",
  "items": [
+  {
+   "rel": 2,
+   "kind": "メタサーフェス・キラル光学",
+   "t": "結晶方位だけで、対称な穴あきメタサーフェスの第三高調波円二色性をほぼ100%に",
+   "orig": "Crystal Orientation Enables Near-Unity Nonlinear Circular Dichroism in Resonant Metasurfaces",
+   "s": "立方晶の非線形材料に円孔を正方格子に並べた高対称な共鳴メタサーフェスで、幾何学的な対称性の破れなしに、結晶方位を選ぶだけで一方のヘリシティの第三高調波経路を破壊的干渉で消せることを示した。非線形の時間結合モード理論（TCMT）で条件と4回・8回対称の方位依存を説明し、Si・Ge・ダイヤモンドで99%超の第三高調波円二色性を得た。",
+   "src": "Nano Letters 26(47), 16377–16384",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-02",
+   "url": "https://pubs.acs.org/doi/10.1021/acs.nanolett.6c03853",
+   "k": [
+    "Metasurface",
+    "Circular dichroism",
+    "Third-harmonic generation",
+    "Coupled mode theory"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "プラズモニクス・キラル散乱",
+   "t": "ナノロッド二量体の電気・磁気双極子モードを寄せて、キラル散乱を強める",
+   "orig": "Internal Symmetry-Driven Modal Convergence Enhances Chiral Scattering",
+   "s": "金属ナノロッド二量体を題材に、全場電磁計算と単一粒子の円偏光差散乱分光を組み合わせ、回転方向の非対称が電気双極子型と磁気双極子型のキラルモードの釣り合いを、並進方向の非対称が両者のスペクトル間隔を決めることを示した。中心と端をずらした配置で両モードが近づき結合が強まると、円偏光差散乱が強く狭帯域になった。",
+   "src": "Nano Letters 26(47), 16527–16533",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-02",
+   "url": "https://pubs.acs.org/doi/10.1021/acs.nanolett.6c05145",
+   "k": [
+    "Chirality (electromagnetism)",
+    "Surface plasmon resonance",
+    "Magnetic dipole",
+    "Circular dichroism"
+   ]
+  },
   {
    "rel": 2,
    "kind": "非局所メタサーフェス・BIC",
@@ -49,6 +83,91 @@
     "Metasurface",
     "Geometric phase",
     "Polarization (waves)"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "近接場・フォノンポラリトン",
+   "t": "石英上の金ナノ粒子が作るフォノンポラリトン共振器を、nano-FTIRで一つずつ測る",
+   "orig": "Probing Individual Phonon-Polaritonic Nanoparticle-on-Mirror Cavities by Infrared Nanospectroscopy",
+   "s": "石英基板上の金ナノ粒子が作る中赤外のナノ粒子・オン・ミラー（NPoM）共振器を、nano-FTIR分光で一つずつ測定し、粒径に依存する共鳴を観測した。ファセットのある粒子の計算で実験スペクトルを再現し、信号はギャップ内ではなく探針直下の場で決まり、共鳴は重なり合う複数の共振器モードに由来することを示した。",
+   "src": "Nano Letters (ASAP)",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-03",
+   "url": "https://pubs.acs.org/doi/10.1021/acs.nanolett.6c03212",
+   "k": [
+    "Surface phonon polariton",
+    "Near-field scanning optical microscope",
+    "Fourier-transform infrared spectroscopy",
+    "Plasmonic nanoparticles"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "構造化光・近接場",
+   "t": "hBN導波路のスピン方向転換ベリー位相で、近接場にストークス・スキルミオンを作る",
+   "orig": "All-Dielectric Near-Field Stokes Skyrmions from Spin-Redirection Berry Phase",
+   "s": "宙に浮かせた六方晶窒化ホウ素（hBN）の誘電体導波路で、スピン方向転換に伴うベリー位相がスピン・軌道変換を起こし、円偏光入射の導波場に軌道角運動量を刻むことを示した。計算したストークスパラメータ分布に近接場の光スキルミオンが現れ、境界の対称性でメロンや渦・鞍点の格子にも組み替えられることを、光電子顕微鏡（PEEM）の測定で裏づけた。",
+   "src": "Nano Letters 26(47), 16512–16518",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-02",
+   "url": "https://pubs.acs.org/doi/10.1021/acs.nanolett.6c04997",
+   "k": [
+    "Skyrmion",
+    "Geometric phase",
+    "Hexagonal boron nitride",
+    "Stokes parameters"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス・プラズモニクス",
+   "t": "シリコンのナノバー格子に深紫外の表面格子共鳴を作り、光電子放出を金属的に変える",
+   "orig": "Deep-Ultraviolet Interband-Plasmonic Surface Lattice Resonance Drives Weak-Metal-like Photoemission in Silicon Metasurfaces",
+   "s": "周期を調整したシリコンのナノバー・メタサーフェスで、バンド間分極と格子回折が結びついた狭帯域の深紫外表面格子共鳴（SLR）を作り、エネルギー・時間分解の深紫外光電子顕微鏡（PEEM）で観測した。SLRを励起すると光電子スペクトルが半導体的な二重構造からフェルミ端状の立ち上がりをもつ弱い金属的な分布に変わった。",
+   "src": "Nano Letters 26(49), 17317–17325",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://pubs.acs.org/doi/10.1021/acs.nanolett.6c04982",
+   "k": [
+    "Surface lattice resonance",
+    "Metasurface",
+    "Photoemission electron microscopy",
+    "Silicon"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "近接場分光",
+   "t": "nano-FTIRで窒化物半導体の組成ゆらぎ・点欠陥・ひずみを20 nm分解能で地図化",
+   "orig": "Mapping Coupled Lattice Disorders at the Nanoscale via Infrared Near-Field Spectroscopy",
+   "s": "赤外フォノンが局所的な格子環境に敏感なことを使い、ナノFTIR分光で組成変化・点欠陥・相分離・ひずみを約20 nm分解能で同時に描き出す手法を示した。AlGaNのV字ピット内の組成変化や約30個のSi原子に迫る感度での欠陥検出、AlN界面の約350 nm幅の遷移領域と最大約6.3 GPaの引張応力を可視化した。",
+   "src": "Nano Letters 26(48), 16675–16682",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-09",
+   "url": "https://pubs.acs.org/doi/10.1021/acs.nanolett.6c04040",
+   "k": [
+    "Near-field scanning optical microscope",
+    "Fourier-transform infrared spectroscopy",
+    "Aluminium gallium nitride",
+    "Phonon"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "ポラリトン・オプトメカニクス",
+   "t": "分子振動ポラリトンを介し、通信波長の光で中赤外光子を制御する",
+   "orig": "Optomechanical Parametric Control of Mid-Infrared Photons via Molecular Vibrational Polariton",
+   "s": "振動活性なポリマーを入れたファブリ・ペロー共振器で振動ポラリトンを作り、4 mWの通信波長ポンプで9.5 µmの中赤外光子を約1%減衰させた。パワー・混合比・離調への依存は、強結合を介した中赤外から通信波長への光子変換を伴うオプトメカニカル冷却の機構と整合した。",
+   "src": "Nano Letters 26(49), 17044–17050",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://pubs.acs.org/doi/10.1021/acs.nanolett.6c03690",
+   "k": [
+    "Vibrational strong coupling",
+    "Polariton",
+    "Optomechanics",
+    "Fabry–Pérot interferometer"
    ]
   },
   {

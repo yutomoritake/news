@@ -1,7 +1,7 @@
 {
  "tab": "nphoton",
- "updatedAt": "2026-12-19T07:40:38+09:00",
- "latest": "2026-12-16",
+ "updatedAt": "2026-12-19T16:31:17+09:00",
+ "latest": "2026-12-18",
  "items": [
   {
    "rel": 1,
@@ -35,6 +35,22 @@
     "Optical microcavity",
     "Birefringence",
     "Hyperbolic metamaterial"
+   ]
+  },
+  {
+   "kind": "光検出器・イメージセンサー",
+   "t": "ペロブスカイトを縦に積層し、カラーフィルター不要のフルカラー撮像素子に",
+   "orig": "Three-dimensional perovskite integration for monolithic vertically stacked optoelectronic devices",
+   "s": "ペロブスカイトの光電子素子を一枚の基板上に縦方向に何層も積み重ね、色ごとに層で光を吸収させることで、カラーフィルターなしのフルカラー撮像素子を実現した。薄膜トランジスタのアクティブマトリクス基板上にも作れることを示した。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-18",
+   "url": "https://www.nature.com/articles/s41566-026-02064-1",
+   "k": [
+    "Perovskite (structure)",
+    "Image sensor",
+    "Photodetector",
+    "Thin-film transistor"
    ]
   },
   {

@@ -1,8 +1,25 @@
 {
  "tab": "optj",
- "updatedAt": "2026-12-18T16:44:45+09:00",
- "latest": "2026-12-12",
+ "updatedAt": "2026-12-19T16:32:08+09:00",
+ "latest": "2026-12-16",
  "items": [
+  {
+   "rel": 2,
+   "kind": "フォトニック結晶・BIC",
+   "t": "フォトニック結晶スラブの上下対称性を破り、例外点を通る弱結合→強結合転移とquasi-BICを統一的に記述",
+   "orig": "Unified Weak-To-Strong Coupling Transitions and Radiation Interference Induced by Vertical-Symmetry Breaking in Photonic Crystal Slabs",
+   "s": "上下の対称性を破ったフォトニック結晶スラブで、偶奇の異なる2つの漏れ共鳴の結合を二モード模型で統一的に扱い、近接場結合と放射チャネルの重なりの兼ね合いで交差から反交差へ例外点（EP）を経て移ることと、Friedrich–Wintgen干渉による線幅の交換を示した。上下半空間に分けた放射ベクトルでEPの条件とquasi-BIC・準一方向導波共鳴の条件を区別し、正方格子スラブで上部屈折率の調整と部分エッチングにより実験的に確かめた。",
+   "src": "Nanophotonics 15(24), e70390",
+   "issue": "12月 掲載",
+   "d": "2026-12-16",
+   "url": "https://doi.org/10.1002/nap2.70390",
+   "k": [
+    "Photonic crystal",
+    "Exceptional point",
+    "Bound state in the continuum",
+    "Avoided crossing"
+   ]
+  },
   {
    "rel": 2,
    "kind": "BIC",
@@ -35,6 +52,90 @@
     "Fabry–Pérot interferometer",
     "Q factor",
     "Coupled mode theory"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "ポラリトン凝縮",
+   "t": "円盤状CsPbBr₃微小共振器のポラリトン渦を、室温で電気的に切り替え",
+   "orig": "Room-Temperature Electrical Switching of Topological Polariton Vortex States in Directly Grown Disk-Shaped CsPbBr3 Microcavities",
+   "s": "直接成長させた単結晶の円盤状CsPbBr₃ペロブスカイト微小共振器で室温のポラリトン凝縮を起こし、円形の閉じ込めで軌道角運動量をもつ渦状・花弁状の凝縮モードを得た。液晶層を加えて電圧をかけ、定在波状態から単一の渦、さらに渦対へと凝縮状態を切り替えた。",
+   "src": "Nanophotonics 15(24), e70388",
+   "issue": "12月 掲載",
+   "d": "2026-12-16",
+   "url": "https://doi.org/10.1002/nap2.70388",
+   "k": [
+    "Exciton-polariton",
+    "Bose–Einstein condensate",
+    "Optical vortex",
+    "Perovskite (structure)"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "センチ角のPB位相メタサーフェス1枚とレンズで、4f系なしのエッジ強調イメージング",
+   "orig": "Centimeter-Scale Monolithic Metasurface for Edge Imaging",
+   "s": "レーザー描画したパンチャラトナム・ベリー（PB）位相メタサーフェスを普通の屈折レンズと組み合わせ、左右円偏光に逆符号の屈折力を与えて像面を2つに分け、その間で両チャネルを干渉させて輪郭だけを強調する撮像を実証した。4fフィルタ系やデジタル差分なしにセンチメートル級の開口で動作し、円偏光応答の可視化にも使えることを示した。",
+   "src": "Nanophotonics 15(23), e70403",
+   "issue": "12月 掲載",
+   "d": "2026-12-14",
+   "url": "https://doi.org/10.1002/nap2.70403",
+   "k": [
+    "Metasurface",
+    "Pancharatnam–Berry phase",
+    "Edge detection",
+    "Circular polarization"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "回折格子・構造色",
+   "t": "上下非対称な交差正弦格子1層で、表と裏から違う色に見える構造色",
+   "orig": "Asymmetric Reflective Structural Colors From a Crossed Sinusoidal Grating",
+   "s": "アルミニウム1層の交差正弦格子の断面形状に非対称度αを入れて上下対称性を破ると、0次反射・高次回折・吸収への光の配分が照明方向で変わり、表裏で異なる反射色が出ることを計算と作製試料で示した。高さの差で分光応答も調整できる。",
+   "src": "Nanophotonics 15(24), e70420",
+   "issue": "12月 掲載",
+   "d": "2026-12-15",
+   "url": "https://doi.org/10.1002/nap2.70420",
+   "k": [
+    "Structural coloration",
+    "Diffraction grating",
+    "Reflection (physics)"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス・量子センシング",
+   "t": "銀ナノピラー対のメタサーフェスで偏光を変換し、単一ビーム原子磁力計を小型化",
+   "orig": "Localized Plasmonic Polarization-Conversion Metasurface for a Single-Beam Optically Pumped Atomic Magnetometer",
+   "s": "非対称な銀ナノピラー対を並べた単層プラズモニック・メタサーフェスで、795 nmのRb D1線用に直線偏光を楕円偏光へ変換し（楕円率角21.91°、透過率61%）、単一ビーム光ポンピング原子磁力計のポンプ光路に組み込んで平均感度5.10 pT/Hz^1/2を得た。",
+   "src": "Nanophotonics 15(24), e70413",
+   "issue": "12月 掲載",
+   "d": "2026-12-15",
+   "url": "https://doi.org/10.1002/nap2.70413",
+   "k": [
+    "Metasurface",
+    "Localized surface plasmon",
+    "SERF",
+    "Elliptical polarization"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタマテリアル・熱放射",
+   "t": "多層を段階的に結合させ、マイクロ波の広帯域吸収と赤外の低放射率を両立",
+   "orig": "Reconciling Kirchhoff's Law via Cascaded Coupling: A Multispectral Metasurface With Ultra-Broadband Microwave Absorption and Low Infrared Emissivity",
+   "s": "上層の高密度ITOパターンで3〜14 µmの赤外放射率を0.3に抑えつつ、抵抗膜を挟んだ誘電体多層の段階的な結合でインピーダンスを整え、2〜18 GHzで反射−10 dB以下の広帯域マイクロ波吸収を実現した。キルヒホッフの法則による低放射率と吸収のトレードオフを、帯域ごとに役割を分けて回避した。",
+   "src": "Nanophotonics 15(23), e70411",
+   "issue": "12月 掲載",
+   "d": "2026-12-14",
+   "url": "https://doi.org/10.1002/nap2.70411",
+   "k": [
+    "Kirchhoff's law of thermal radiation",
+    "Emissivity",
+    "Metamaterial absorber",
+    "Indium tin oxide"
    ]
   },
   {
@@ -107,9 +208,9 @@
  ],
  "gaps": [
   {
-   "period": "2026-12-13〜2026-12-18",
-   "what": "関心に近い論文",
-   "reason": "Wiley・ACS などの論文ページは client_error で掲載日を確認できず（検索で候補はあるが日付不明）（2026-12-18 確認）"
+   "period": "2026-12-13〜2026-12-19",
+   "what": "Advanced Photonics・eLight・Laser & Photonics Reviews の関心に近い論文（Nanophotonics は PubMed で回収済み）",
+   "reason": "Wiley・SPIE などの論文ページは client_error、これらの誌は PubMed に未登録で掲載日を確認できず（2026-12-19 確認）"
   }
  ]
 }
