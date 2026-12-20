@@ -1,6 +1,6 @@
 {
  "tab": "physrev",
- "updatedAt": "2026-12-19T16:32:08+09:00",
+ "updatedAt": "2026-12-20T16:29:48+09:00",
  "latest": "2026-12-14",
  "items": [
   {
@@ -328,8 +328,8 @@
  "gaps": [
   {
    "period": "2026-12-15〜2026-12-19",
-   "what": "PRX・PRX Quantum・PRA・PRB・PR Research・PR Applied の関心に近い論文（検索で候補 PRB 10.1103/2xyj-7c5b、10.1103/q787-f4gm、PR Applied 10.1103/1dn6-s63c などがあるが掲載日未確認）",
-   "reason": "journals.aps.org の論文ページは client_error、PRB の recent ページは古い保存版（12月10日分）しか返らず（2026-12-19 確認）"
+   "what": "PRX・PRX Quantum・PRA・PRB・PR Research・PR Applied の関心に近い論文（候補 PR Applied 10.1103/1dn6-s63c、PRB 10.1103/2xyj-7c5b は DOI 登録が12月1日で掲載日未確認。ほかに PRB 10.1103/z512-pk8z「Topological dynamics of bound states in the continuum in bilayer metasurfaces」、10.1103/pzr5-f3ps「Merging bound states in the continuum into an exceptional point via magnetic field」、10.1103/cgdp-kn75 も10〜11月掲載と推定されるが掲載日未確認）",
+   "reason": "journals.aps.org の論文ページ・一覧は client_error か古い保存版のみで、APS は doi.org の登録日が掲載日より数週間早いため掲載日を確定できず（2026-12-20 確認）"
   }
  ]
 }

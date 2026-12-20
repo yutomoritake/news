@@ -1,6 +1,6 @@
 {
  "tab": "acsphot",
- "updatedAt": "2026-12-19T16:32:08+09:00",
+ "updatedAt": "2026-12-20T16:29:48+09:00",
  "latest": "2026-12-02",
  "items": [
   {
@@ -38,6 +38,23 @@
   },
   {
    "rel": 1,
+   "kind": "メタサーフェス・テラヘルツ",
+   "t": "LiNbO3メタサーフェスの局在表面フォノンポラリトンで光→THz変換を同調",
+   "orig": "Tunable Optical-to-THz Frequency Conversion Driven by Localized Surface Phonon Polaritons in LiNbO3 Metasurfaces",
+   "s": "ニオブ酸リチウムのロッド型メタサーフェスで光整流によるTHz発生を行い、ロッド長で局在表面フォノンポラリトン共鳴を4〜5 THzの間で動かすと、発生スペクトルのピークも系統的に赤方シフトすることをTHz時間領域分光と数値計算で示した。全放射は平板膜より弱いが、体積平均した非線形電流は増強され、発生場はロッド近傍に局在する。",
+   "src": "Article · ACS Photonics 13(24), 7159–7165",
+   "issue": "11月 オンライン掲載",
+   "d": "2026-11-06",
+   "url": "https://pubs.acs.org/doi/10.1021/acsphotonics.6c01470",
+   "k": [
+    "Lithium niobate",
+    "Phonon polariton",
+    "Terahertz radiation",
+    "Optical rectification"
+   ]
+  },
+  {
+   "rel": 1,
    "kind": "微小共振器・単一光子源",
    "t": "有機分子の単一光子源を強めるモノリシック微小共振器の設計",
    "orig": "Design of Monolithic Microcavities for Enhancing Organic Quantum Emitters",
@@ -57,7 +74,7 @@
   {
    "period": "2026-12-03〜2026-12-19",
    "what": "関心に近い論文",
-   "reason": "pubs.acs.org は curl で 403・WebFetch で client_error、ACS Photonics は PubMed にほぼ未登録で掲載日を確認できず（2026-12-19 確認）"
+   "reason": "pubs.acs.org は curl で 403・WebFetch で client_error、ACS Photonics は PubMed にほぼ未登録で掲載日を確認できず（2026-12-20 確認）"
   }
  ]
 }

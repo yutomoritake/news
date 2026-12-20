@@ -1,6 +1,6 @@
 {
  "tab": "prl",
- "updatedAt": "2026-12-19T16:32:08+09:00",
+ "updatedAt": "2026-12-20T16:29:48+09:00",
  "latest": "Vol. 137 Issue 25",
  "items": [
   {
@@ -626,7 +626,7 @@
   {
    "period": "Vol. 137 Issue 25",
    "what": "12月16日以降に掲載された Editors' Suggestion と関心に近い論文",
-   "reason": "journals.aps.org の PRL トップ・recent ページは古い保存版（2017年・2026年11月6日）しか返らず、論文ページは client_error（2026-12-19 確認）"
+   "reason": "journals.aps.org の PRL トップは古い保存版（2017年）、issues ページは client_error か Issue 24 までの保存版しか返らず、論文ページは client_error（2026-12-20 確認）"
   }
  ]
 }

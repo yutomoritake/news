@@ -1,6 +1,6 @@
 {
  "tab": "ncomms",
- "updatedAt": "2026-12-19T16:31:17+09:00",
+ "updatedAt": "2026-12-20T16:29:48+09:00",
  "latest": "2026-12-17",
  "items": [
   {
@@ -201,8 +201,8 @@
  "gaps": [
   {
    "period": "2026-12-14〜2026-12-18",
-   "what": "関心に近い論文（候補 s41467-026-79359-y「Chirality-locked low-dimensional bound states in the continuum lasers」など掲載日未確認。PubMed 登録済みの分は回収済み）",
-   "reason": "ncomms.rss は直近1日分（12月19日）しか入っておらず、nature.com の論文ページは client_error、PubMed は大半が未登録（2026-12-19 確認）"
+   "what": "関心に近い論文（PubMed 登録済みの分は確認済み。前回の候補 s41467-026-79359-y は DOI 登録日が11月14日で保持期間外のため対象外）",
+   "reason": "ncomms.rss は curl で idp.nature.com に転送されて取れず、WebFetch では古い保存版（12月18日分のみ）、nature.com の論文ページは client_error、PubMed は12月14日以降の分がほぼ未登録（2026-12-20 確認）"
   }
  ]
 }

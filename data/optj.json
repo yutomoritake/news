@@ -1,6 +1,6 @@
 {
  "tab": "optj",
- "updatedAt": "2026-12-19T16:32:08+09:00",
+ "updatedAt": "2026-12-20T16:29:48+09:00",
  "latest": "2026-12-16",
  "items": [
   {
@@ -210,7 +210,7 @@
   {
    "period": "2026-12-13〜2026-12-19",
    "what": "Advanced Photonics・eLight・Laser & Photonics Reviews の関心に近い論文（Nanophotonics は PubMed で回収済み）",
-   "reason": "Wiley・SPIE などの論文ページは client_error、これらの誌は PubMed に未登録で掲載日を確認できず（2026-12-19 確認）"
+   "reason": "Wiley・SPIE などの論文ページは client_error、これらの誌は PubMed に未登録で、検索で見つかった候補（LPR など）はいずれも DOI 登録日が11月以前で期間外（2026-12-20 確認）"
   }
  ]
 }
