@@ -1,8 +1,254 @@
 {
  "tab": "arxiv",
- "updatedAt": "2026-12-18T16:44:45+09:00",
- "latest": "2026-12-18",
+ "updatedAt": "2026-12-21T16:32:10+09:00",
+ "latest": "2026-12-21",
  "items": [
+  {
+   "rel": 2,
+   "kind": "BIC",
+   "t": "時間変調だけでパターンのない平板にBICのリングを作る",
+   "orig": "Bound States in the Continuum in an Unpatterned Time-Modulated Medium",
+   "s": "面内一様な誘電体スラブに周期的な時間変調を加えると、運動量バンドギャップの端にBICのリングが現れることを理論で示した。非エルミートな合成パラメータ空間で隠れた偏光渦を復元してFloquet放射チャネル間を渡る様子を明らかにし、準BICのQ値を変調の深さだけで調整できることを示した。",
+   "src": "physics.optics · new",
+   "issue": "12月21日 の新着",
+   "d": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.29894",
+   "k": [
+    "Bound state in the continuum",
+    "Floquet theory",
+    "Optical vortex"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "メタサーフェス",
+   "t": "境界条件の設計で開放共振器を合成、Q≈10^6の準BIC",
+   "orig": "General Boundary-Engineering Framework for the Synthesis of Resonant Open Cavities",
+   "s": "一般化シート遷移条件から、狙った共鳴場分布を支えつつ外部への結合を抑える局所表面パラメータを導く枠組みを提案した。逆に一様な表面インピーダンスからは片側境界の固有値問題で共鳴を求められる。通信波長の全誘電体メタサーフェスで実装し、Q値が10^6近い準BICを示した。",
+   "src": "physics.optics · new",
+   "issue": "12月21日 の新着",
+   "d": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.30739",
+   "k": [
+    "Metasurface",
+    "Bound state in the continuum",
+    "Optical cavity",
+    "Q factor"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "非エルミート物理",
+   "t": "非エルミートの点ギャップ相でも臨界的なエンタングルメントを観測",
+   "orig": "Observation of Critical Entanglement in Non-Hermitian Topological Phases",
+   "s": "トポロジカル電気回路で長距離ホッピングを持つ非相反SSH格子を作り、測定した電圧の時間発展から時間発展演算子を再構成して複素エネルギースペクトルと双直交エンタングルメントを求めた。巻き数1/2と3/2の点ギャップ相はどちらも対数スケーリングを保ち、3/2の相だけが中間ギャップのエンタングルメントモード対を持つ。",
+   "src": "cond-mat.mes-hall · new",
+   "issue": "12月21日 の新着",
+   "d": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.29945",
+   "k": [
+    "Non-Hermitian quantum mechanics",
+    "Su–Schrieffer–Heeger model",
+    "Quantum entanglement",
+    "Winding number"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "散乱理論",
+   "t": "複素時間遅延を使いパルス測定だけで散乱パラメータを復元",
+   "orig": "Recovering phase-resolved scattering parameters from time domain pulse data utilizing complex time delay",
+   "s": "パルスが線形分散の多チャネル系を通ったときの時間シフトと中心周波数シフトを測り、複素時間遅延の関係から任意の非エルミート散乱系の周波数領域の複素透過係数を復元する方法を示した。パルスの振る舞いと散乱行列の複素周波数の極・零点の位置との関係や、時間遅延の虚部が持つ情報も論じている。",
+   "src": "physics.optics · new",
+   "issue": "12月21日 の新着",
+   "d": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.29600",
+   "k": [
+    "Scattering matrix",
+    "Group delay and phase delay",
+    "Phase retrieval"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "トポロジー最適化した3Dプリントのメタサーフェスで広帯域のほぼ完全吸収",
+   "orig": "Topology-Optimized 3D-Printed Metasurfaces for Broadband Near-Perfect Absorption",
+   "s": "高損失と低損失の市販熱可塑性樹脂の空間配置をトポロジー最適化し、接地板のない誘電体メタサーフェスで複数の共鳴の周波数と放射・散逸減衰率を制御した。固有モード解析と時間結合モード理論で機構を説明し、8.5〜11.5 GHzでおよそ90%以上の吸収を実験で確かめた。",
+   "src": "physics.optics · new",
+   "issue": "12月21日 の新着",
+   "d": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.30562",
+   "k": [
+    "Metasurface",
+    "Topology optimization",
+    "Coupled mode theory",
+    "3D printing"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "プラズモニクス",
+   "t": "複素周波数で励起したスーパーレンズの点像分布関数を解析",
+   "orig": "Analysis of the Point Spread Function of Superlenses Excited at Complex Frequencies",
+   "s": "複素周波数で励起したスーパーレンズの時空間の点像分布関数を閉じた式で求め、表面プラズモンポラリトン共鳴に漸近的な2位の極があることを示した。空間帯域が時間とともに対数的に広がって解像度が徐々に上がること、薄い非磁性レンズでは電気的な厚さで決まる上限があることを明らかにした。",
+   "src": "physics.optics · new",
+   "issue": "12月21日 の新着",
+   "d": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.29667",
+   "k": [
+    "Superlens",
+    "Point spread function",
+    "Surface plasmon polariton"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "プラズモニクス",
+   "t": "複素周波数励起による超解像は雑音に弱いと指摘",
+   "orig": "Inherent Limitations of Complex-Frequency Excitations for Sub-Diffraction Imaging",
+   "s": "材料損失を補う手段として提案された、共鳴プラズモニック膜の複素周波数励起を白色ガウス雑音のもとで調べ、解像度とSN比のあいだに一般的なトレードオフがあることを示した。逆フィルタによるボケ除去の方が解像度の向上が大きく、複素周波数励起は最適な方法ではないと結論づけた。",
+   "src": "physics.optics · new",
+   "issue": "12月21日 の新着",
+   "d": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.29669",
+   "k": [
+    "Superlens",
+    "Super-resolution imaging",
+    "Deconvolution"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "フォトニック・シミュレータ",
+   "t": "プログラム可能な光スピン格子でゲージ・フラストレートしたキラル磁性を再現",
+   "orig": "Programmable photonic simulation of gauge-frustrated chiral magnetism",
+   "s": "複素エルミート結合と、向き・強さを変えられる外場を光学的に書き込める室温の光スピン格子を実証した。結合の位相を合成U(1)ゲージ場として変えるとらせんのピッチと掌性が変わり、ループ磁束でスピンがフラストレートして正味のキラリティが反転すること、臨界場を超えても準安定なキラルソリトンが残ることを示した。",
+   "src": "physics.optics · new",
+   "issue": "12月21日 の新着",
+   "d": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.30276",
+   "k": [
+    "Dzyaloshinskii–Moriya interaction",
+    "Geometrical frustration",
+    "Soliton"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "マイクロ共振器",
+   "t": "結合マイクロ共振器の超放射・亜放射でポンプ結合を制御し高効率コム",
+   "orig": "Superradiant and subradiant coupling for efficient microresonator nonlinear optics",
+   "s": "結合したマイクロ共振器の超放射・亜放射を使い、ポンプモードの共鳴周波数と実効結合率をプログラム的に調整した。窒化ケイ素で光パラメトリック発振、カオスコム、散逸カーソリトンをほぼ完全なポンプ消費で実現し、出力300 mW超・変換効率70%超のソリトンコムを得た。",
+   "src": "physics.optics · new",
+   "issue": "12月21日 の新着",
+   "d": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.30889",
+   "k": [
+    "Superradiance",
+    "Optical frequency comb",
+    "Soliton (optics)",
+    "Silicon nitride"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "ポラリトン",
+   "t": "フォノンポラリトンの非局所性をX線回折で直接測る提案",
+   "orig": "Probing phonon polariton nonlocality with X rays",
+   "s": "駆動されたフォノンポラリトンがイオン変位のパターンをブラッグ反射まわりのX線回折に刻むことを利用し、光学応答の非局所性を直接測る方法を提案した。ナノメートル厚の膜では非局所性のため中心ピークの半分を超える強度のサイドローブが現れ、X線自由電子レーザーなら数分で測れると見積もった。",
+   "src": "physics.optics · new",
+   "issue": "12月21日 の新着",
+   "d": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.31078",
+   "k": [
+    "Polariton",
+    "Bragg's law",
+    "Free-electron laser"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "ポラリトン",
+   "t": "連続励起下のポラリトン分子でジョセフソン振動を観測",
+   "orig": "Josephson dynamics in a continuously driven polariton molecule revealed by multiport homodyne detection",
+   "s": "結合した2つのマイクロピラーからなるポラリトン分子を連続波で励起し、多ポートのホモダイン検出で位相と振幅の統計を測った。検出する場のあいだにピコ秒の遅延を入れると、結合・反結合状態の両方に凝縮したときにだけ振幅と位相のジョセフソン振動が自発的に続いていることがわかった。",
+   "src": "physics.optics · cross",
+   "issue": "12月21日 の新着",
+   "d": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.31064",
+   "k": [
+    "Exciton-polariton",
+    "Josephson effect",
+    "Homodyne detection"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "構造化光",
+   "t": "構造化光でトポロジカル絶縁体薄膜に実空間のチャーン模様を書き込む",
+   "orig": "Structured light writes real-space Chern textures in topological insulator films",
+   "s": "非共鳴でゆるやかに変化する光でバンド端の反転を駆動すると、局所的なFloquetトポロジーが光の強度と円偏光度だけで決まることを示し、ビームのストークス分布を物質のチャーン数分布へ直接写せることを明らかにした。Bi2Se3薄膜では渦ビームで量子異常ホールの環が、ベクトルビームで符号の逆のチャーン領域が隣り合ってできる。",
+   "src": "cond-mat.mes-hall · new",
+   "issue": "12月21日 の新着",
+   "d": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.30524",
+   "k": [
+    "Floquet theory",
+    "Quantum anomalous Hall effect",
+    "Orbital angular momentum of light",
+    "Topological insulator"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "物性",
+   "t": "ドルーデ重みのないマジック角ねじれ二層グラフェンのプラズモン",
+   "orig": "Plasmons without a Drude weight in magic-angle twisted bilayer graphene",
+   "s": "電荷中性点のねじれ二層グラフェンには自由キャリアのドルーデ重みがないが、バンド間応答が分散する損失共鳴を支えうることを示し、反応性スペクトル重みの零点から集団モードを近似した。吸収の2つのモーメントから6つの光学データで最初の零点を約10%の精度で推定でき、LC回路として解釈できる。",
+   "src": "cond-mat.mes-hall · new",
+   "issue": "12月21日 の新着",
+   "d": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.31273",
+   "k": [
+    "Twisted bilayer graphene",
+    "Plasmon",
+    "Drude model"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "フォトニック結晶",
+   "t": "スロット型フォトニック結晶ナノ共振器で単一タンパク質を定量計測",
+   "orig": "Quantitative single-protein profiling with optical nanocavities",
+   "s": "リソグラフィで作るスロット型フォトニック結晶共振器は場の分布が均一で再現性が高く、モード体積も小さいため、単一タンパク質がセンサーの前を1回通るあいだに過剰分極率と拡散を求められることを示した。精度はタンパク質の滞在時間で決まり、これを延ばせば数%の精度が見込めるとした。",
+   "src": "physics.optics · new",
+   "issue": "12月21日 の新着",
+   "d": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.30123",
+   "k": [
+    "Photonic crystal",
+    "Optical cavity",
+    "Polarizability",
+    "Biosensor"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "トポロジカルフォトニクス",
+   "t": "乱れのある光SSH鎖で雑音の雪崩とコヒーレンスの急な消失を予測",
+   "orig": "Anderson noise avalanche and sudden coherence destruction in photonic Su-Schrieffer-Heeger chains with random off-diagonal disorder",
+   "s": "結合に静的な確率的乱れを持つ光のSu–Schrieffer–Heeger鎖で、短時間と長時間の両方で光雑音の雪崩が起こることを示し、トポロジーに依存したコヒーレンスの急な消失と場の統計を予測した。雑音が強くアンダーソン局在に移った場合も局在領域内で雪崩が起こり、強くスーパーバンチした状態を作れる可能性がある。",
+   "src": "quant-ph · cross",
+   "issue": "12月21日 の新着",
+   "d": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.31207",
+   "k": [
+    "Su–Schrieffer–Heeger model",
+    "Anderson localization",
+    "Coherence (physics)"
+   ]
+  },
   {
    "rel": 2,
    "kind": "非エルミート光学",

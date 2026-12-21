@@ -1,6 +1,6 @@
 {
  "tab": "acsphot",
- "updatedAt": "2026-12-20T16:29:48+09:00",
+ "updatedAt": "2026-12-21T16:32:10+09:00",
  "latest": "2026-12-02",
  "items": [
   {
@@ -72,9 +72,9 @@
  ],
  "gaps": [
   {
-   "period": "2026-12-03〜2026-12-19",
+   "period": "2026-12-03〜2026-12-21",
    "what": "関心に近い論文",
-   "reason": "pubs.acs.org は curl で 403・WebFetch で client_error、ACS Photonics は PubMed にほぼ未登録で掲載日を確認できず（2026-12-20 確認）"
+   "reason": "pubs.acs.org は curl で 403・WebFetch で client_error（latest-articles も同じ）、ACS Photonics は PubMed にほぼ未登録で掲載日を確認できない（2026-12-21 確認）"
   }
  ]
 }

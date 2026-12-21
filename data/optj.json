@@ -1,7 +1,7 @@
 {
  "tab": "optj",
- "updatedAt": "2026-12-20T16:29:48+09:00",
- "latest": "2026-12-16",
+ "updatedAt": "2026-12-21T16:32:10+09:00",
+ "latest": "2026-12-19",
  "items": [
   {
    "rel": 2,
@@ -52,6 +52,23 @@
     "Fabry–Pérot interferometer",
     "Q factor",
     "Coupled mode theory"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタマテリアル",
+   "t": "時空間で再構成するメタサーフェスで大きな物体を広帯域に隠す",
+   "orig": "Broadband Invisibility of Electrically Large Objects With Cognitive Cloaks",
+   "s": "まばらな受信点で入射パルスの前駆波を捉え、校正した高速光モジュールと線形の逆予測器を使って、主パルスが届く前に閉じたホイヘンス面上の電気・磁気電流を準備する時空間再構成型メタサーフェス（認知クローク）を理論提案した。FDTD計算で、波長より大きな3次元物体の広帯域クローキングを雑音や遅延のもとでも示した。",
+   "src": "Nanophotonics 15(24), e70402",
+   "issue": "12月 掲載",
+   "d": "2026-12-19",
+   "url": "https://doi.org/10.1002/nap2.70402",
+   "k": [
+    "Cloaking device",
+    "Metasurface",
+    "Huygens–Fresnel principle",
+    "Finite-difference time-domain method"
    ]
   },
   {
@@ -208,9 +225,9 @@
  ],
  "gaps": [
   {
-   "period": "2026-12-13〜2026-12-19",
-   "what": "Advanced Photonics・eLight・Laser & Photonics Reviews の関心に近い論文（Nanophotonics は PubMed で回収済み）",
-   "reason": "Wiley・SPIE などの論文ページは client_error、これらの誌は PubMed に未登録で、検索で見つかった候補（LPR など）はいずれも DOI 登録日が11月以前で期間外（2026-12-20 確認）"
+   "period": "2026-12-13〜2026-12-21",
+   "what": "Advanced Photonics・eLight・Laser & Photonics Reviews の関心に近い論文（Nanophotonics は PubMed で確認済み）",
+   "reason": "Wiley・SPIE などの論文ページは client_error、これらの誌は PubMed にほぼ未登録で、検索で出た LPR の候補（lpor.72088 など）は掲載日を確認できない（2026-12-21 確認）"
   }
  ]
 }

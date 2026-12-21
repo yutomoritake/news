@@ -1,8 +1,25 @@
 {
  "tab": "prl",
- "updatedAt": "2026-12-20T16:29:48+09:00",
+ "updatedAt": "2026-12-21T16:32:10+09:00",
  "latest": "Vol. 137 Issue 25",
  "items": [
+  {
+   "rel": 2,
+   "kind": "トポロジカルフォトニクス",
+   "t": "反強磁性配置の光量子異常ホール効果、エッジ状態の向きを切り替え",
+   "orig": "Photonic Antiferromagnetic Quantum Anomalous Hall Effect with Switchable Chirality of Edge States",
+   "s": "逆向きで等しい磁化を持つフェライト対と異方的な結合を組み込んだ2次元磁気光学フォトニック結晶で、正味の磁化がゼロなのにチャーン数が非ゼロのギャップ相をマイクロ波帯で初めて観測した。銅ストリップの向きを回して結合方向を変えるだけで、磁化を反転させずにチャーン数の符号とエッジ状態の向きを反転できる。",
+   "src": "Editors' Suggestion",
+   "issue": "Vol. 137 Issue 25（12月第3週）",
+   "d": "2026-12-17",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/s94v-jrg3",
+   "k": [
+    "Quantum anomalous Hall effect",
+    "Photonic crystal",
+    "Antiferromagnetism",
+    "Chern class"
+   ]
+  },
   {
    "rel": 1,
    "kind": "近接場光学",
@@ -625,8 +642,8 @@
  "gaps": [
   {
    "period": "Vol. 137 Issue 25",
-   "what": "12月16日以降に掲載された Editors' Suggestion と関心に近い論文",
-   "reason": "journals.aps.org の PRL トップは古い保存版（2017年）、issues ページは client_error か Issue 24 までの保存版しか返らず、論文ページは client_error（2026-12-20 確認）"
+   "what": "12月16〜18日に掲載された Editors' Suggestion と関心に近い論文（12月17日の Editors' Suggestion「Photonic Antiferromagnetic Quantum Anomalous Hall Effect…」は回収済み）",
+   "reason": "PRL の issues/137/25 は12月14日分だけの保存版、トップページは2017年の古い保存版、/prl/recent も11月の保存版で、論文ページは検索に出たものしか読めない（2026-12-21 確認）"
   }
  ]
 }

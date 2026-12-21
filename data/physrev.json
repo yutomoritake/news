@@ -1,7 +1,7 @@
 {
  "tab": "physrev",
- "updatedAt": "2026-12-20T16:29:48+09:00",
- "latest": "2026-12-14",
+ "updatedAt": "2026-12-21T16:32:10+09:00",
+ "latest": "2026-12-15",
  "items": [
   {
    "rel": 2,
@@ -81,6 +81,23 @@
     "Quasinormal mode",
     "Perfectly matched layer",
     "Optical resonator"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "オプトメカニクス",
+   "t": "フォトニック結晶のFano膜を共振器の中に置いたオプトメカニクス",
+   "orig": "Optomechanical systems with a Fano membrane in the middle",
+   "s": "ファブリ・ペロー共振器の中にフォトニック結晶のFano共鳴膜を置いた系を、量子ランジュバン方程式と転送行列で解析した。膜の局在共鳴と共振器場が混成して狭い基準モードができ、素の共振器ではサイドバンドが分解できない条件でも実効的に分解でき、膜を基底状態まで冷却できると示した。",
+   "src": "Phys. Rev. A 114, 063513",
+   "issue": "12月 掲載",
+   "d": "2026-12-15",
+   "url": "https://journals.aps.org/pra/abstract/10.1103/q4yr-kh6k",
+   "k": [
+    "Optomechanics",
+    "Fano resonance",
+    "Photonic crystal",
+    "Laser cooling"
    ]
   },
   {
@@ -327,9 +344,9 @@
  ],
  "gaps": [
   {
-   "period": "2026-12-15〜2026-12-19",
-   "what": "PRX・PRX Quantum・PRA・PRB・PR Research・PR Applied の関心に近い論文（候補 PR Applied 10.1103/1dn6-s63c、PRB 10.1103/2xyj-7c5b は DOI 登録が12月1日で掲載日未確認。ほかに PRB 10.1103/z512-pk8z「Topological dynamics of bound states in the continuum in bilayer metasurfaces」、10.1103/pzr5-f3ps「Merging bound states in the continuum into an exceptional point via magnetic field」、10.1103/cgdp-kn75 も10〜11月掲載と推定されるが掲載日未確認）",
-   "reason": "journals.aps.org の論文ページ・一覧は client_error か古い保存版のみで、APS は doi.org の登録日が掲載日より数週間早いため掲載日を確定できず（2026-12-20 確認）"
+   "period": "2026-12-15〜2026-12-20",
+   "what": "PRX・PRX Quantum・PRA・PRB・PR Research・PR Applied の関心に近い論文（PRA 114, 063513 は回収済み。候補 PR Applied 10.1103/1dn6-s63c、PRB 10.1103/2xyj-7c5b・z512-pk8z・pzr5-f3ps・cgdp-kn75 は掲載日未確認）",
+   "reason": "journals.aps.org の一覧は古い保存版か client_error、論文ページは一部しか読めず、日付つきで最近の論文を網羅できない（2026-12-21 確認）"
   }
  ]
 }

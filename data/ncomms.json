@@ -1,6 +1,6 @@
 {
  "tab": "ncomms",
- "updatedAt": "2026-12-20T16:29:48+09:00",
+ "updatedAt": "2026-12-21T16:32:10+09:00",
  "latest": "2026-12-17",
  "items": [
   {
@@ -200,9 +200,9 @@
  ],
  "gaps": [
   {
-   "period": "2026-12-14〜2026-12-18",
-   "what": "関心に近い論文（PubMed 登録済みの分は確認済み。前回の候補 s41467-026-79359-y は DOI 登録日が11月14日で保持期間外のため対象外）",
-   "reason": "ncomms.rss は curl で idp.nature.com に転送されて取れず、WebFetch では古い保存版（12月18日分のみ）、nature.com の論文ページは client_error、PubMed は12月14日以降の分がほぼ未登録（2026-12-20 確認）"
+   "period": "2026-12-14〜2026-12-19",
+   "what": "関心に近い論文（nature.com の optical-materials-and-structures 分野一覧と PubMed 登録分は確認済み。ほかの分野の論文が未確認）",
+   "reason": "ncomms.rss は12月20〜21日分しか入っておらず、nature.com の論文ページは client_error・curl はログイン転送、PubMed は12月14日以降の分がほとんど未登録（2026-12-21 確認）"
   }
  ]
 }
