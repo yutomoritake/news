@@ -1,7 +1,7 @@
 {
  "tab": "nmat",
- "updatedAt": "2026-12-21T16:32:10+09:00",
- "latest": "2026-12-18",
+ "updatedAt": "2026-12-22T16:34:41+09:00",
+ "latest": "2026-12-21",
  "items": [
   {
    "rel": 1,
@@ -66,6 +66,65 @@
     "Quantum entanglement"
    ],
    "rel": 1
+  },
+  {
+   "kind": "電池材料",
+   "t": "全固体電池でフッ化黒鉛正極のフッ素化学を可逆にする",
+   "orig": "Reversible fluorine chemistry in graphitic cathode for all-solid-state lithium metal batteries",
+   "s": "エネルギー密度は高いが再充電できなかったLi||CF1.1電池で、ハロゲン化物カソライト中の臭素・ヨウ素を介してフッ素の可逆なインターカレーションを全固体セルで実現した。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-21",
+   "url": "https://www.nature.com/articles/s41563-026-02814-0",
+   "k": [
+    "Graphite fluoride",
+    "Lithium battery",
+    "Solid-state battery",
+    "Intercalation (chemistry)"
+   ]
+  },
+  {
+   "kind": "電池材料",
+   "t": "フッ化炭素を充電可能にする仕組み（解説）",
+   "orig": "Unlocking rechargeable fluorinated carbon",
+   "s": "固体ハロゲン化物カソライトがその場でハロゲン間化合物を生み、C–F結合を弱めてLiFの酸化を助けることで、フッ化黒鉛正極の可逆なフッ素変換を可能にした研究を解説する。",
+   "src": "News & Views",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-21",
+   "url": "https://www.nature.com/articles/s41563-026-02791-4",
+   "k": [
+    "Graphite fluoride",
+    "Lithium battery",
+    "Solid-state battery"
+   ]
+  },
+  {
+   "kind": "生体材料",
+   "t": "コラーゲン線維の力学をマッピングする",
+   "orig": "Mapping mechanics of collagen fibres",
+   "s": "コラーゲン線維の力学的性質のマッピングを取り上げた短い記事。フィードには題名と著者のみが示されている。",
+   "src": "解説（種類はフィードに記載なし）",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-21",
+   "url": "https://www.nature.com/articles/s41563-026-02843-9",
+   "k": [
+    "Collagen",
+    "Biomechanics"
+   ]
+  },
+  {
+   "kind": "光触媒",
+   "t": "高分子光触媒のスケールアップ",
+   "orig": "Scaling polymer photocatalysts",
+   "s": "高分子光触媒のスケールアップを扱う短い記事。フィードには題名と著者のみが示されている。",
+   "src": "解説（種類はフィードに記載なし）",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-17",
+   "url": "https://www.nature.com/articles/s41563-026-02844-8",
+   "k": [
+    "Photocatalysis",
+    "Polymer"
+   ]
   },
   {
    "kind": "生体エレクトロニクス",
@@ -348,13 +407,6 @@
     "Synthetic biology",
     "Biofilm"
    ]
-  }
- ],
- "gaps": [
-  {
-   "period": "2026-12-17",
-   "what": "Scaling polymer photocatalysts（s41563-026-02844-8）の記事の種類と内容",
-   "reason": "RSS に題名しかなく、PubMed は要旨なしの登録のみ・nature.com はログイン転送で読めず、記事の種類が確認できない（2026-12-21 確認）"
   }
  ]
 }

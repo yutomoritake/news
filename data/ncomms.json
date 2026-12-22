@@ -1,8 +1,41 @@
 {
  "tab": "ncomms",
- "updatedAt": "2026-12-21T16:32:10+09:00",
- "latest": "2026-12-17",
+ "updatedAt": "2026-12-22T16:34:41+09:00",
+ "latest": "2026-12-21",
  "items": [
+  {
+   "rel": 1,
+   "kind": "ポラリトン",
+   "t": "コヒーレント結合と散逸結合でつながるポラリトン時間結晶の同期",
+   "orig": "Synchronization in coherently and dissipatively coupled spinor polariton time crystals",
+   "s": "GaAs系構造の結合トラップ中で自己振動するスピノル・ポラリトン凝縮体（連続時間結晶）のGHz擬スピン振動が互いに同期することを観測し、非共鳴励起の強さで強磁性的・反強磁性的な配置が切り替わることを示した。半古典模型から、励起子リザーバーとトラップ間のコヒーレント結合・長距離散逸結合が同期を決めると結論した。",
+   "src": "Article",
+   "issue": "12月21日 オンライン掲載",
+   "d": "2026-12-21",
+   "url": "https://www.nature.com/articles/s41467-026-79765-2",
+   "k": [
+    "Exciton-polariton",
+    "Time crystal",
+    "Synchronization",
+    "Non-Hermitian quantum mechanics"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "熱放射メタサーフェス",
+   "t": "2つの赤外帯で混信しない熱放射メタエミッターで偽造防止",
+   "orig": "All-in-one dual-band crosstalk-free thermal meta-emitter for infrared anticounterfeiting and security",
+   "s": "1つの素子で2つの赤外波長帯の熱放射を互いに干渉させずに制御する熱放射メタエミッターを作り、赤外での偽造防止とセキュリティに用いた。",
+   "src": "Article",
+   "issue": "12月17日 オンライン掲載",
+   "d": "2026-12-17",
+   "url": "https://www.nature.com/articles/s41467-026-80660-z",
+   "k": [
+    "Thermal radiation",
+    "Metamaterial",
+    "Infrared"
+   ]
+  },
   {
    "rel": 1,
    "kind": "量子センシング・NV中心",
@@ -196,13 +229,6 @@
     "Photonic crystal",
     "Ground state"
    ]
-  }
- ],
- "gaps": [
-  {
-   "period": "2026-12-14〜2026-12-19",
-   "what": "関心に近い論文（nature.com の optical-materials-and-structures 分野一覧と PubMed 登録分は確認済み。ほかの分野の論文が未確認）",
-   "reason": "ncomms.rss は12月20〜21日分しか入っておらず、nature.com の論文ページは client_error・curl はログイン転送、PubMed は12月14日以降の分がほとんど未登録（2026-12-21 確認）"
   }
  ]
 }

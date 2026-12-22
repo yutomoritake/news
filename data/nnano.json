@@ -1,7 +1,7 @@
 {
  "tab": "nnano",
- "updatedAt": "2026-12-18T16:44:45+09:00",
- "latest": "2026-12-17",
+ "updatedAt": "2026-12-22T16:34:41+09:00",
+ "latest": "2026-12-21",
  "items": [
   {
    "d": "2026-12-04",
@@ -17,6 +17,23 @@
     "Metasurface",
     "Bound state in the continuum",
     "Laser"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "微小共振器センシング",
+   "t": "ファイバー微小共振器で拡散するアミノ酸1分子を標識なしで識別",
+   "orig": "Label-free optical differentiation of single diffusing amino acids at picomolar concentrations",
+   "s": "ファイバー型ファブリ・ペロー微小共振器を用い、溶液中を拡散するアミノ酸（グリシンを含む）を1分子ずつ標識なしで、ピコモル濃度で識別した。移動する検出窓の中で、ニューロモルフィックな特徴をもつ透過バーストが現れる。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-21",
+   "url": "https://www.nature.com/articles/s41565-026-02364-1",
+   "k": [
+    "Fabry–Pérot interferometer",
+    "Optical microcavity",
+    "Amino acid",
+    "Single-molecule experiment"
    ]
   },
   {

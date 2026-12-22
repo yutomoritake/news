@@ -1,0 +1,88 @@
+{
+ "tab": "others",
+ "updatedAt": "2026-12-22T16:34:41+09:00",
+ "latest": "2027-01-01",
+ "items": [
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "α-MoO₃を組み込んだメタサーフェスでQの異なる2つのFano共鳴",
+   "orig": "Van der Waals-Integrated Metasurfaces for Fano Resonance Sensing",
+   "s": "TiO₂ナノバー対メタサーフェスの間隙に二軸異方性結晶α-MoO₃を埋め込み、Q値の異なる2つのFano共鳴を得た（TE共鳴は863.3 nmでQ=87）。異方性ファンデルワールス材料による共鳴センシングを提案する。",
+   "src": "Nanoscale Advances",
+   "issue": "1月1日 掲載",
+   "d": "2027-01-01",
+   "url": "https://doi.org/10.1039/d6na00552g",
+   "k": [
+    "Fano resonance",
+    "Metasurface",
+    "Molybdenum trioxide"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "ナノレーザー",
+   "t": "2枚のDBRで強化したタム・プラズモン近赤外ナノレーザー",
+   "orig": "A dual-DBR-enhanced Tamm plasmon nanolaser with enhanced emission, output power and wide near-infrared tunability",
+   "s": "2つの分布ブラッグ反射鏡で挟んだタム・プラズモン型ナノレーザーを提案・解析し、前方に強く出る近赤外発振、低いしきい値、反射側の損失低減、広い波長可変性が得られることを示した。",
+   "src": "Nanoscale Advances",
+   "issue": "1月1日 掲載",
+   "d": "2027-01-01",
+   "url": "https://doi.org/10.1039/d6na00180g",
+   "k": [
+    "Tamm states",
+    "Distributed Bragg reflector",
+    "Nanolaser"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "構造色",
+   "t": "極薄TiO₂被膜で共鳴多重散乱を調整し構造色を変える",
+   "orig": "Tailored resonant multiple scattering for adaptable structural color",
+   "s": "コロイド状フォトニックガラスに被せた極薄TiO₂層の厚さを変えるだけで共鳴的な多重散乱を調整し、構造そのものを変えずに構造色を可視域全体でシフトさせた。",
+   "src": "Materials Horizons",
+   "issue": "1月1日 掲載",
+   "d": "2027-01-01",
+   "url": "https://doi.org/10.1039/d6mh01785a",
+   "k": [
+    "Structural coloration",
+    "Multiple scattering theory",
+    "Titanium dioxide"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "微小共振器",
+   "t": "マイクロリング共振器でペロブスカイト量子ドットの明・暗励起子発光を増強",
+   "orig": "Purcell-enhanced bright and dark exciton emission from selectively integrated perovskite quantum dots in micro-ring resonators",
+   "s": "ペロブスカイト量子ドットをマイクロリング共振器に選択的に組み込み、明励起子と暗励起子の発光をパーセル効果で増強した研究。",
+   "src": "Nanoscale",
+   "issue": "1月1日 掲載",
+   "d": "2027-01-01",
+   "url": "https://doi.org/10.1039/d6nr02428a",
+   "k": [
+    "Purcell effect",
+    "Quantum dot",
+    "Exciton",
+    "Optical ring resonators"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "近接場分光",
+   "t": "ギャップモードに頼らない探針増強ラマン用のプラズモン導波路プローブ",
+   "orig": "Multi-excitation plasmon waveguide probe for non-gap-mode tip-enhanced Raman spectroscopy",
+   "s": "複数の励起方式に対応するプラズモン導波路プローブを作り、金属基板とのギャップモードを使わない探針増強ラマン分光（TERS）に用いた研究。",
+   "src": "Nanoscale Horizons",
+   "issue": "1月1日 掲載",
+   "d": "2027-01-01",
+   "url": "https://doi.org/10.1039/d6nh00305b",
+   "k": [
+    "Tip-enhanced Raman spectroscopy",
+    "Surface plasmon polariton",
+    "Near-field scanning optical microscope"
+   ]
+  }
+ ]
+}

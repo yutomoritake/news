@@ -1,7 +1,7 @@
 {
  "tab": "optj",
- "updatedAt": "2026-12-21T16:32:10+09:00",
- "latest": "2026-12-19",
+ "updatedAt": "2026-12-22T16:34:41+09:00",
+ "latest": "2026-12-20",
  "items": [
   {
    "rel": 2,
@@ -52,6 +52,55 @@
     "Fabry–Pérot interferometer",
     "Q factor",
     "Coupled mode theory"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "ポラリトン",
+   "t": "金ナノアンテナでMoOCl₂の可視域双曲型ポラリトンを励起",
+   "orig": "Launching of Visible-Range Hyperbolic Polaritons by Resonant Gold Nanoantennas in a Natural van der Waals Crystal",
+   "s": "可視域で双曲型プラズモンポラリトンをもつ天然ファンデルワールス結晶MoOCl₂の上に金ロッドナノアンテナを置き、自由空間光との運動量不整合を補って面内異方的なポラリトンを励起した。強い場の閉じ込め、角度に依存する吸収、向きを制御した励起を示した。",
+   "src": "Nanophotonics 15(24), e70419",
+   "issue": "12月 掲載",
+   "d": "2026-12-20",
+   "url": "https://doi.org/10.1002/nap2.70419",
+   "k": [
+    "Hyperbolic metamaterial",
+    "Polariton",
+    "Nanoantenna"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "自由電子レーザーでTHz〜赤外のメタサーフェスを調べる",
+   "orig": "Probing Metasurfaces With Free-Electron Lasers From THz to IR",
+   "s": "中赤外〜THz域ではOPOなど固体波長変換に限界があるため、連続波長可変で高パルスエネルギーの自由電子レーザーをメタサーフェス評価に使う利点（パルス選別による加熱抑制など）を論じた。時間分解ポンプ・プローブでキャリア動力学やプラズモンの位相緩和を追う展望を示す。",
+   "src": "Laser & Photonics Reviews e72376",
+   "issue": "12月 掲載",
+   "d": "2026-12-19",
+   "url": "https://doi.org/10.1002/lpor.72376",
+   "k": [
+    "Free-electron laser",
+    "Metasurface",
+    "Terahertz radiation",
+    "Ultrafast laser spectroscopy"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "量子ナノフォトニクス",
+   "t": "電子線でhBNに波長のそろった緑色単一光子源を書き込む",
+   "orig": "Electron-Beam Writing of Spectrally Uniform Green Single-Photon Emitters in Hexagonal Boron Nitride",
+   "s": "電子線照射により六方晶窒化ホウ素（hBN）中に、発光スペクトルのそろった緑色の単一光子発光体を作製した研究。",
+   "src": "Laser & Photonics Reviews e72377",
+   "issue": "12月 掲載",
+   "d": "2026-12-19",
+   "url": "https://doi.org/10.1002/lpor.72377",
+   "k": [
+    "Hexagonal boron nitride",
+    "Single-photon source",
+    "Electron-beam lithography"
    ]
   },
   {
@@ -221,13 +270,6 @@
     "Waveplate",
     "Polarizer"
    ]
-  }
- ],
- "gaps": [
-  {
-   "period": "2026-12-13〜2026-12-21",
-   "what": "Advanced Photonics・eLight・Laser & Photonics Reviews の関心に近い論文（Nanophotonics は PubMed で確認済み）",
-   "reason": "Wiley・SPIE などの論文ページは client_error、これらの誌は PubMed にほぼ未登録で、検索で出た LPR の候補（lpor.72088 など）は掲載日を確認できない（2026-12-21 確認）"
   }
  ]
 }

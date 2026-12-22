@@ -1,7 +1,7 @@
 {
  "tab": "nphoton",
- "updatedAt": "2026-12-19T16:31:17+09:00",
- "latest": "2026-12-18",
+ "updatedAt": "2026-12-22T16:34:41+09:00",
+ "latest": "2026-12-21",
  "items": [
   {
    "rel": 1,
@@ -35,6 +35,38 @@
     "Optical microcavity",
     "Birefringence",
     "Hyperbolic metamaterial"
+   ]
+  },
+  {
+   "kind": "高強度レーザー",
+   "t": "超高強度レーザーでナノサイズのガンマ線フラッシュを実証",
+   "orig": "Demonstration of a laser-driven nano-size Gamma Flash",
+   "s": "パルス幅32 fs・中心波長805 nmの超高強度レーザー（照射強度4×10²¹ W/cm²）をステンレス鋼テープに当て、出力とともに急増するガンマ線フラッシュを観測した。280 TWでは制動放射の数倍の光子数となり、シミュレーションはナノメートル級の発生源を示す。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-21",
+   "url": "https://www.nature.com/articles/s41566-026-02057-0",
+   "k": [
+    "Gamma ray",
+    "Bremsstrahlung",
+    "Compton scattering",
+    "Ultrashort pulse"
+   ]
+  },
+  {
+   "kind": "超高速光学",
+   "t": "極端紫外域でのコヒーレント制御（解説）",
+   "orig": "Coherent control in the extreme ultraviolet",
+   "s": "自由電子レーザーからの位相制御パルスとラマン励起を組み合わせた極端紫外域の実験が、励起状態を操作する新しい道を開くことを解説する。",
+   "src": "News & Views",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-21",
+   "url": "https://www.nature.com/articles/s41566-026-02076-x",
+   "k": [
+    "Coherent control",
+    "Extreme ultraviolet",
+    "Free-electron laser",
+    "Raman scattering"
    ]
   },
   {
