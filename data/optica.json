@@ -1,8 +1,40 @@
 {
  "tab": "optica",
- "updatedAt": "2026-12-12T18:31:23+09:00",
+ "updatedAt": "2026-12-23T16:53:44+09:00",
  "latest": "Vol. 14 No. 1",
  "items": [
+  {
+   "rel": 1,
+   "kind": "量子ナノフォトニクス",
+   "t": "ナノフォトニクス統合でSiCスピン欠陥の禁制遷移を見えるようにする",
+   "orig": "Seeing the forbidden: overcoming optical selection rules through nanophotonic integration",
+   "s": "炭化ケイ素中の光で読み出せるスピン欠陥（中性ダイバカンシーVV0や負のNV中心）を対象に、ナノフォトニック構造との統合で光学選択則の制約を乗り越えることを扱う研究。要旨は冒頭しか取得できず、具体的な結果は未確認。",
+   "src": "Research Article",
+   "issue": "Vol. 14 No. 1（2027年1月号）",
+   "d": "2027-01-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-14-1-104",
+   "k": [
+    "Silicon carbide",
+    "Selection rule",
+    "Nitrogen-vacancy center"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタレンズ",
+   "t": "VRバイザー用の単層多色メタレンズに内在する限界",
+   "orig": "Intrinsic limitations of a single-layer polychromatic metalens for virtual reality visors",
+   "s": "長時間の装着に向けて小型・軽量な光学系が求められるVR/ARバイザーについて、単層の多色メタレンズにどのような本質的な限界があるかを論じる研究。要旨は冒頭のみ取得でき、詳細は未確認。",
+   "src": "Research Article",
+   "issue": "Vol. 14 No. 1（2027年1月号）",
+   "d": "2027-01-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-14-1-144",
+   "k": [
+    "Metalens",
+    "Virtual reality",
+    "Chromatic aberration"
+   ]
+  },
   {
    "rel": 1,
    "kind": "構造化光",
@@ -48,6 +80,93 @@
    "k": [
     "Metalens",
     "Light sheet fluorescence microscopy"
+   ]
+  },
+  {
+   "kind": "テラヘルツ",
+   "t": "センシング用の光集積テラヘルツ周波数領域分光器",
+   "orig": "Photonic integrated terahertz frequency-domain spectrometer for sensing applications",
+   "s": "研究室外での利用が限られてきたテラヘルツ技術に向けて、光集積回路で周波数領域のテラヘルツ分光器を構成し、センシングに使う研究（題名と要旨冒頭より）。",
+   "src": "Research Article",
+   "issue": "Vol. 14 No. 1（2027年1月号）",
+   "d": "2027-01-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-14-1-121",
+   "k": [
+    "Terahertz radiation",
+    "Photonic integrated circuit"
+   ]
+  },
+  {
+   "kind": "テラヘルツ",
+   "t": "光集積回路によるHz分解能のテラヘルツ信号アナライザ",
+   "orig": "Hz-resolution terahertz signal analyzer based on a photonic integrated circuit",
+   "s": "無線通信などで重要性が増すミリ波・テラヘルツ帯のスペクトルと位相雑音の評価に向けて、光集積回路でHz級の分解能をもつ信号アナライザをつくる研究（題名と要旨冒頭より）。",
+   "src": "Research Article",
+   "issue": "Vol. 14 No. 1（2027年1月号）",
+   "d": "2027-01-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-14-1-133",
+   "k": [
+    "Terahertz radiation",
+    "Phase noise",
+    "Photonic integrated circuit"
+   ]
+  },
+  {
+   "kind": "非線形光学",
+   "t": "多次の分散設計で多色のソリトン分子を合成",
+   "orig": "Synthesizing polychromatic soliton molecules via multi-order dispersion engineering",
+   "s": "ふつうは同じスペクトルのパルスからなるソリトン分子について、多次の分散を設計してスペクトルの異なるパルスからなる『多色』ソリトン分子をつくる研究（題名と要旨冒頭より）。",
+   "src": "Research Article",
+   "issue": "Vol. 14 No. 1（2027年1月号）",
+   "d": "2027-01-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-14-1-154",
+   "k": [
+    "Soliton (optics)",
+    "Dispersion (optics)"
+   ]
+  },
+  {
+   "kind": "計算イメージング",
+   "t": "物理を組み込んだニューラルネットで走査の少ないタイコグラフィ",
+   "orig": "Sampling-efficient ptychography via a physics-informed convolutional dual-attention network",
+   "s": "密に重なった走査と反復位相回復が必要なレンズレス・タイコグラフィを、物理情報を組み込んだ畳み込み型デュアルアテンション・ネットワークで少ない走査から行う研究（題名と要旨冒頭より）。",
+   "src": "Research Article",
+   "issue": "Vol. 14 No. 1（2027年1月号）",
+   "d": "2027-01-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-14-1-111",
+   "k": [
+    "Ptychography",
+    "Phase retrieval",
+    "Convolutional neural network"
+   ]
+  },
+  {
+   "kind": "顕微鏡",
+   "t": "補償光学付きRESOLFTで厚い組織の深部を超解像観察",
+   "orig": "AO-RESOLFT microscopy system enables super-resolution imaging deep through thick tissues",
+   "s": "生細胞の超解像法RESOLFTが厚い試料の深部で性能を落とす問題に対し、補償光学（AO）を組み合わせて深部での超解像イメージングを可能にした研究（題名と要旨冒頭より）。",
+   "src": "Research Article",
+   "issue": "Vol. 14 No. 1（2027年1月号）",
+   "d": "2027-01-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-14-1-93",
+   "k": [
+    "RESOLFT",
+    "Adaptive optics",
+    "Super-resolution microscopy"
+   ]
+  },
+  {
+   "kind": "計測",
+   "t": "計算ホログラフィで位相を測る単一光子LiDAR",
+   "orig": "Phase-sensitive single-photon LiDAR via computational holography",
+   "s": "長距離の3次元計測に使われる単一光子LiDARに計算ホログラフィを組み合わせ、位相に敏感な計測を行う研究（題名と要旨冒頭より）。",
+   "src": "Research Article",
+   "issue": "Vol. 14 No. 1（2027年1月号）",
+   "d": "2027-01-20",
+   "url": "https://opg.optica.org/optica/abstract.cfm?uri=optica-14-1-84",
+   "k": [
+    "Lidar",
+    "Digital holography"
    ]
   },
   {

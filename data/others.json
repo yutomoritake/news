@@ -1,8 +1,146 @@
 {
  "tab": "others",
- "updatedAt": "2026-12-22T16:34:41+09:00",
+ "updatedAt": "2026-12-23T16:53:44+09:00",
  "latest": "2027-01-01",
  "items": [
+  {
+   "rel": 1,
+   "kind": "フォトニック結晶",
+   "t": "非周期な1次元フォトニック結晶のBloch表面波センサーを頑健に逆設計",
+   "orig": "Robust inverse design of non-periodic Bloch surface wave sensors",
+   "s": "ラベルフリーセンシングに使われる、Bloch表面波をもつ1次元フォトニック結晶を非周期構造として頑健に逆設計する研究（題名と要旨冒頭より）。",
+   "src": "Optics Letters 52(1), 105–108",
+   "issue": "12月21日 掲載",
+   "d": "2026-12-21",
+   "url": "https://doi.org/10.1364/OL.614590",
+   "k": [
+    "Photonic crystal",
+    "Surface wave"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "BIC",
+   "t": "Γ点で縮退した高次トポロジカル電荷のハイブリッドBIC",
+   "orig": "Degenerate high-order hybrid bound states in the continuum beyond the diffraction limit",
+   "s": "Γ点で縮退し高次のトポロジカル電荷をもつハイブリッドなBICが存在することを示した研究。題名によれば回折限界を超える領域でこれを実現する（要旨は冒頭のみ取得）。",
+   "src": "Optics Letters 52(1), 57–60",
+   "issue": "12月18日 掲載",
+   "d": "2026-12-18",
+   "url": "https://doi.org/10.1364/OL.616852",
+   "k": [
+    "Bound state in the continuum",
+    "Diffraction-limited system"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "BIC・非エルミート",
+   "t": "PT対称な変調と鏡映対称性の破れの下でのBICの変化",
+   "orig": "Evolution of bound states in the continuum under PT-symmetric modulation and mirror-symmetry breaking",
+   "s": "放射連続体に埋め込まれた非放射固有モードであるBICが、PT対称な変調と鏡映対称性の破れによってどう変化するかを調べた研究（題名と要旨冒頭より）。",
+   "src": "Optics Letters 52(1), 97–100",
+   "issue": "12月18日 掲載",
+   "d": "2026-12-18",
+   "url": "https://doi.org/10.1364/OL.619903",
+   "k": [
+    "Bound state in the continuum",
+    "PT-symmetry"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタマテリアル",
+   "t": "双曲型広帯域吸収体で吸収を狙った層に振り分ける",
+   "orig": "Engineering target-layer absorption in broadband hyperbolic absorbers with high total absorptance",
+   "s": "全体の吸収率を高く保ったまま、双曲型の広帯域吸収体のどの層で光が吸収されるかを再配分できることを数値計算で示した研究（題名と要旨冒頭より）。",
+   "src": "Optics Express 34(26), 50215–50232",
+   "issue": "12月18日 掲載",
+   "d": "2026-12-18",
+   "url": "https://doi.org/10.1364/OE.620640",
+   "k": [
+    "Hyperbolic metamaterial",
+    "Absorption (electromagnetic radiation)"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "トポロジカルフォトニクス",
+   "t": "正方-六角フォトニック格子のトポロジカル角状態の非線形ダイナミクス",
+   "orig": "Nonlinear dynamics of topological corner states in photonic square–hexagonal lattices",
+   "s": "頑健な光の局在を与える高次トポロジカル・フォトニック格子（正方-六角格子）で、光学非線形性によるコーナー状態のダイナミクスと制御を調べた研究（題名と要旨冒頭より）。",
+   "src": "Photonics Research 15(1), 140–151",
+   "issue": "12月17日 掲載",
+   "d": "2026-12-17",
+   "url": "https://doi.org/10.1364/PRJ.603958",
+   "k": [
+    "Topological photonics",
+    "Nonlinear optics"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "非エルミート光学",
+   "t": "液晶を組み込んだトポロジカル・メタサーフェスで例外点を動かしキラリティを反転",
+   "orig": "Dynamic exceptional point evolution and chirality inversion via liquid-crystal-integrated topological metasurfaces",
+   "s": "液晶を一体化したトポロジカル・メタサーフェスで、非エルミート系の例外点（EP）を動的に移動させ、キラリティの反転を起こす研究（題名と要旨冒頭より）。",
+   "src": "Photonics Research 15(1), 49–58",
+   "issue": "12月16日 掲載",
+   "d": "2026-12-16",
+   "url": "https://doi.org/10.1364/PRJ.615051",
+   "k": [
+    "Exceptional point",
+    "Liquid crystal",
+    "Metasurface",
+    "Chirality (electromagnetism)"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "ポラリトン",
+   "t": "複素周波数合成でポラリトン集束のサイドローブを抑える",
+   "orig": "Complex-frequency synthesis assisted high-contrast polariton focusing via sidelobe suppression",
+   "s": "波面や開口を設計した結像で主ピークからエネルギーを奪うサイドローブを、複素周波数の合成を使って抑え、コントラストの高いポラリトン集束を実現する研究（題名と要旨冒頭より）。",
+   "src": "Photonics Research 15(1), 24–35",
+   "issue": "12月16日 掲載",
+   "d": "2026-12-16",
+   "url": "https://doi.org/10.1364/PRJ.610129",
+   "k": [
+    "Polariton",
+    "Side lobe"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス・量子光学",
+   "t": "メタサーフェス上で電気的に調整できる一般化HOM干渉",
+   "orig": "Electrically tunable generalized Hong–Ou–Mandel interference on metasurfaces",
+   "s": "量子光学の基本であるHong–Ou–Mandel干渉を、メタサーフェス上で電気的に調整できる一般化した形で実現する研究（題名と要旨冒頭より）。",
+   "src": "Photonics Research 15(1), 80–91",
+   "issue": "12月16日 掲載",
+   "d": "2026-12-16",
+   "url": "https://doi.org/10.1364/PRJ.606585",
+   "k": [
+    "Hong–Ou–Mandel effect",
+    "Metasurface"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "プラズモニクス",
+   "t": "磁気的Fano共鳴でプラズモンの位相緩和時間を延ばし広く調整する",
+   "orig": "Ultralong plasmon dephasing times with broad tunability enabled by magnetic Fano resonance in a compact nanostructure",
+   "s": "小さなナノ構造の磁気的Fano共鳴を使い、プラズモンの位相緩和時間を長くしつつ広い範囲で調整できるようにした研究（題名と要旨冒頭より）。",
+   "src": "Optics Express 34(26), 49659–49672",
+   "issue": "12月15日 掲載",
+   "d": "2026-12-15",
+   "url": "https://doi.org/10.1364/OE.619297",
+   "k": [
+    "Fano resonance",
+    "Surface plasmon",
+    "Dephasing"
+   ]
+  },
   {
    "rel": 1,
    "kind": "メタサーフェス",

@@ -1,8 +1,369 @@
 {
  "tab": "arxiv",
- "updatedAt": "2026-12-21T16:32:10+09:00",
- "latest": "2026-12-21",
+ "updatedAt": "2026-12-23T16:53:44+09:00",
+ "latest": "2026-12-23",
  "items": [
+  {
+   "rel": 2,
+   "kind": "BIC",
+   "t": "BICのトポロジカル電荷で離れた2つの量子エミッタのもつれの向きを制御",
+   "orig": "Topological control of entanglement handedness via bound states in the continuum",
+   "s": "C4対称フォトニック結晶のBICがもつ運動量空間の偏光渦（トポロジカル電荷）が、円偏光エミッタとの結合の方位位相を決めることを理論で示した。電荷が逆のBICに同調を切り替えると、離れた2エミッタ間の量子コヒーレンスの空間位相の巻きが反転し、その差（2回転分）は両チャネルに共通な位相ずれに対して不変となる。",
+   "src": "physics.optics · cross",
+   "issue": "12月23日 の新着",
+   "d": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.36442",
+   "k": [
+    "Bound state in the continuum",
+    "Photonic crystal",
+    "Quantum entanglement",
+    "Optical vortex"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "フォトニック結晶",
+   "t": "アルターマグネット型フォトニック結晶で逆の円偏光を直交方向へ導く",
+   "orig": "Altermagnetic Canalization of Light",
+   "s": "一方向に急峻で直交方向にほぼ平坦な『急峻-平坦バンド』をもつアルターマグネット型フォトニック結晶では、逆のヘリシティの光がそれぞれ直交する2方向に横広がりなく導かれる（カナリゼーション）ことを示した。アルターマグネット対称性が逆ヘリシティ間でバンドの向きを90°回すことが起源で、全波シミュレーションで確かめた。",
+   "src": "physics.optics · new",
+   "issue": "12月23日 の新着",
+   "d": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.36268",
+   "k": [
+    "Photonic crystal",
+    "Altermagnetism",
+    "Circular polarization"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "非エルミートトポロジー",
+   "t": "非エルミートなカイラル・モアレ格子で巻き数ともつれスペクトルが対応",
+   "orig": "Generalized bulk-entanglement correspondence in non-Hermitian chiral moiré lattices",
+   "s": "1次元の非エルミート・カイラル・モアレ格子で、非エルミート性によりカイラルな非対角ブロックが分離し、巻き数の組(W+, W−)の和で線ギャップ相と点ギャップ相が区別されることを示した。双直交もつれスペクトルのRe(ξ)=0.5にあるペアの数が min(−W+, W−) に等しいという一般化バルク-もつれ対応を数値で確かめた。",
+   "src": "cond-mat.mes-hall · cross",
+   "issue": "12月23日 の新着",
+   "d": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.36134",
+   "k": [
+    "Non-Hermitian quantum mechanics",
+    "Winding number",
+    "Quantum entanglement",
+    "Moiré pattern"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "人工波動系（マグノニクス）",
+   "t": "共鳴の散乱位相でブラッグギャップを動かす再構成可能なマグノニック結晶",
+   "orig": "Chiral Resonant Phase Control of Bragg Bandgaps in a Reconfigurable Magnonic Crystal",
+   "s": "YIG膜上に強磁性ナノストライプを周期配列したマグノニック結晶で、各ストライプのFabry–Pérot共鳴付近の急な散乱位相がブラッグ条件を変え、バンドギャップの位置や順序が異常に変わることを実験・マイクロ磁気計算・転送行列で示した。共鳴器と逆向き伝搬スピン波のカイラル結合により位相の巻きが方向依存となり、バンド構造が非相反になる。",
+   "src": "cond-mat.mes-hall · new",
+   "issue": "12月23日 の新着",
+   "d": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.36343",
+   "k": [
+    "Magnonics",
+    "Spin wave",
+    "Bragg's law",
+    "Yttrium iron garnet"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "非エルミート多体系",
+   "t": "複素相互作用が選ぶマグノンの束縛状態と散乱状態",
+   "orig": "Dynamical transitions between scattering and bound states of magnons driven by complex interactions",
+   "s": "縦方向相互作用を複素数にした非エルミートなスピン1/2 XXZ鎖で、相互作用の虚部が正なら束縛した配置、負なら散乱状態が優勢になることを数値で示した。強相互作用極限の有効ハミルトニアンで隣接マグノン対の相関伝搬を記述し、磁場勾配の下では単独マグノンと束縛対のBloch振動周期の違いが現れる。",
+   "src": "cond-mat.mes-hall · new",
+   "issue": "12月23日 の新着",
+   "d": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.36717",
+   "k": [
+    "Non-Hermitian quantum mechanics",
+    "Magnon",
+    "Bloch oscillation"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "開放系の共鳴",
+   "t": "複素平面の共鳴統計で開放カオス系の隠れた時間反転対称性の破れを見抜く",
+   "orig": "Complex-Plane Resonance Statistics Reveal Hidden Time-Reversal Symmetry Breaking in Open Chaotic Systems",
+   "s": "サーキュレータで時間反転対称性を破ったマイクロ波ネットワーク（量子グラフの波動シミュレータ）で、共鳴を非エルミート有効ハミルトニアンの複素固有値として実験と数値で解析した。共鳴の実部だけの統計では誤った対称性クラスに見えうることを示し、複素平面での統計の必要性を論じた。",
+   "src": "quant-ph · new",
+   "issue": "12月23日 の新着",
+   "d": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.37557",
+   "k": [
+    "Quantum chaos",
+    "Random matrix",
+    "Quantum graph",
+    "T-symmetry"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "構造化光",
+   "t": "スピン軌道相互作用でポインティングベクトルのスキルミオン数を反転させる",
+   "orig": "Topological Reversals in Poynting-Vector Skyrmions Driven by Spin-Orbit Interaction",
+   "s": "一軸性結晶中を逆向きに伝わる円偏光の渦Besselビームを重ね、スピン軌道相互作用によってエネルギー流のスキルミオン数を+1と−1の間で周期的に振動させられることを示した。両状態は鞍点-焦点型の特異点でつながり、その間のポインティング流線はスキルミオン数とともに巻きの向きが入れ替わるトーラス結び目をつくる。",
+   "src": "physics.optics · new",
+   "issue": "12月23日 の新着",
+   "d": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.37034",
+   "k": [
+    "Skyrmion",
+    "Poynting vector",
+    "Bessel beam",
+    "Spin–orbit interaction"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "光と物質の強結合",
+   "t": "単一チャネル完全吸収を使った色素薄膜での真空ラビ様のモード分裂",
+   "orig": "Vacuum-Rabi-like mode splitting in molecular aggregate-doped polymer thin films on transparent substrates using single-channel coherent perfect absorption",
+   "s": "透明なMgF2基板上の厚さ1230 nmのPVP膜にJ会合体色素（TPPS）を入れ、ほぼすれすれ入射の全反射で単一チャネルのコヒーレント完全吸収共鳴をつくった。共鳴を492 nm付近の励起子と合わせると約160 meVのモード分裂が現れ、線幅から決まる強結合の閾値を約2.1倍上回った。",
+   "src": "physics.optics · new",
+   "issue": "12月23日 の新着",
+   "d": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.36805",
+   "k": [
+    "Coherent perfect absorber",
+    "Vacuum Rabi oscillation",
+    "J-aggregate"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "量子センシング（NV中心）",
+   "t": "室温のNV中心スピンが示すファラデー効果の起源を広帯域磁気光学分光で調べる",
+   "orig": "Origin of the room-temperature Faraday effect of nitrogen-vacancy spins and its implications for light-spin interfaces",
+   "s": "光ポンピングとマイクロ波でスピンを配向させたダイヤモンドNV中心について、421〜780 nmの円複屈折・円二色性を350〜430 Kで測り、回転と楕円率のスペクトルが調整なしにKramers–Kronig関係を満たすことを示した。振電バンド全体の遷移がスピン射影の符号の情報を担うことを示し、分散型読み出しとコヒーレント光制御で広がりの影響が異なる理由を論じた。",
+   "src": "physics.optics · cross",
+   "issue": "12月23日 の新着",
+   "d": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.36534",
+   "k": [
+    "Nitrogen-vacancy center",
+    "Faraday effect",
+    "Circular dichroism",
+    "Kramers–Kronig relations"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "人工格子・光学アナログ",
+   "t": "導波路アレイで格子フェルミオンの『ダブリング』を直接見る提案",
+   "orig": "Photonic Simulation of Dirac Fermion Doubling",
+   "s": "ディラック方程式を格子化すると現れる余分なフェルミオン（ダブラー）を、補助導波路を加えた導波路アレイで再現する方法を提案した。横方向の屈折率勾配の下で本来の粒子とダブラーが2回のLandau–Zener分岐として現れ、結合の釣り合いを崩してWilson項を入れると高エネルギー側の分岐が消える。",
+   "src": "physics.optics · cross",
+   "issue": "12月23日 の新着",
+   "d": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.36400",
+   "k": [
+    "Fermion doubling",
+    "Dirac equation",
+    "Landau–Zener formula"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "BIC",
+   "t": "メタサーフェスの端で準BICが真のBICへ移り変わる様子を観測",
+   "orig": "Observation of transitions between quasi-bound and true bound states in the continuum at a metasurface boundary",
+   "s": "有限サイズの周期メタサーフェスでパルス励起した準BICの時間発展を、スペクトル・時間分解の非線形イメージングで実空間と運動量空間の両方から追い、準BICのパルスが試料の端で反射する様子を観測した。反射に伴って準BICと真のBICの間の遷移が起こることを見いだした。",
+   "src": "physics.optics · new",
+   "issue": "12月22日 の新着",
+   "d": "2026-12-22",
+   "url": "https://arxiv.org/abs/2612.31584",
+   "k": [
+    "Bound state in the continuum",
+    "Metasurface",
+    "Nonlinear optics"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "BIC",
+   "t": "共振器に隙間を切った『ギャップBIC』で近接場を絞り遠方場を設計",
+   "orig": "Gap bound states in the continuum: Squeezing the near field and shaping the far field",
+   "s": "誘電体メタサーフェスの各共振器に対称なナノギャップを切ると、対称性保護BICを保ったまま電場が低屈折率のギャップに集まり、モード体積は約1/5、Purcell増強は約270になることを示した。ギャップの対称性を崩すと対称性で位相が固定された面内双極子が加わり、円偏光状態など遠方場を設計できる。",
+   "src": "physics.optics · new",
+   "issue": "12月22日 の新着",
+   "d": "2026-12-22",
+   "url": "https://arxiv.org/abs/2612.32858",
+   "k": [
+    "Bound state in the continuum",
+    "Purcell effect",
+    "Metasurface",
+    "Circular polarization"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "キラルメタサーフェス",
+   "t": "3R-MoS2のキラル平坦バンドメタサーフェスで角度に強い円偏光選択SHG",
+   "orig": "Angle-robust, helicity-selective second-harmonic generation in 3R-MoS$_2$ chiral flatband metasurfaces",
+   "s": "二重Z字型の3R-MoS2メタサーフェスで格子周期を2倍にし、X点付近の分散の小さい導波モードをΓ点近くの放射連続体へ折り返して、ブリルアンゾーン折り返し型BICから高Qのキラル平坦バンド共鳴をつくる設計を示した。入射角が変わっても共鳴がずれにくく、ヘリシティ選択的な第二高調波発生を角度に頑健に保てる。",
+   "src": "physics.optics · new",
+   "issue": "12月22日 の新着",
+   "d": "2026-12-22",
+   "url": "https://arxiv.org/abs/2612.34205",
+   "k": [
+    "Second-harmonic generation",
+    "Molybdenum disulfide",
+    "Bound state in the continuum",
+    "Chirality (electromagnetism)"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "トポロジカルフォトニクス",
+   "t": "バレー偏極を保つ広がったキラル共鳴をもつフォトニック・バルク共振器",
+   "orig": "Photonic Chiral Valley Bulk Cavity",
+   "s": "ギャップのないバレーDirac錐をもつバルク領域を、時間反転対称性を破るクラッドで囲んだフォトニック共振器を理論と実験で示した。モード包絡が空間的に広がるため各バレー周りの運動量の広がりが小さく、クラッドで閉じ込めながらバレー偏極したキラル共鳴を保てる。",
+   "src": "physics.optics · new",
+   "issue": "12月22日 の新着",
+   "d": "2026-12-22",
+   "url": "https://arxiv.org/abs/2612.32042",
+   "k": [
+    "Valleytronics",
+    "Topological photonics",
+    "Dirac cone",
+    "T-symmetry"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "非エルミート光学",
+   "t": "例外点の固有値ブレイドが位相剛性の臨界指数を決める",
+   "orig": "Braiding-resolved Exceptional Points and Phase Rigidity",
+   "s": "単一のJordanブロックをもつ例外点について、固有値のPuiseux展開から位相剛性の臨界指数を予測する枠組みをつくり、固有値ブレイドの大域的トポロジーが局所的な観測量である臨界指数に現れることを示した。ブレイドの各サイクル内では指数が共通だが、同じEPでもサイクルが違えば指数が異なりうる。",
+   "src": "cond-mat.mes-hall · cross",
+   "issue": "12月22日 の新着",
+   "d": "2026-12-22",
+   "url": "https://arxiv.org/abs/2612.33012",
+   "k": [
+    "Exceptional point",
+    "Braid group",
+    "Puiseux series",
+    "Non-Hermitian quantum mechanics"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "BIC",
+   "t": "時空間フォトニック結晶でBICと複数のトポロジカル特異点を設計",
+   "orig": "Engineering Bound States in the Continuum and Multiple Topological Singularities in Photonic Space-Time Crystals",
+   "s": "光学定数が空間と時間の両方に周期をもつ時空間フォトニック結晶でも、BICと遠方場放射のトポロジカル特異点が存在するかを調べ、時間的に調整できるバンド構造を使ってそれらを設計・操作する道を示した（要旨は途中までしか取得できず、詳細は未確認）。",
+   "src": "physics.optics · new",
+   "issue": "12月22日 の新着",
+   "d": "2026-12-22",
+   "url": "https://arxiv.org/abs/2612.34591",
+   "k": [
+    "Bound state in the continuum",
+    "Photonic crystal",
+    "Time crystal"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "BIC",
+   "t": "空間的に一様な光時間結晶に現れる『連続体中の準束縛リング』",
+   "orig": "Quasi-bound rings in the continuum with photonic time crystals",
+   "s": "空間的に一様で時間だけ周期変調された光時間結晶でもBICによる波の閉じ込めが起こるかを調べ、新しい型のBICとして準束縛リングが現れることを示した（要旨は途中までしか取得できず、詳細は未確認）。",
+   "src": "physics.optics · new",
+   "issue": "12月22日 の新着",
+   "d": "2026-12-22",
+   "url": "https://arxiv.org/abs/2612.34145",
+   "k": [
+    "Bound state in the continuum",
+    "Time crystal"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "非エルミート・準結晶",
+   "t": "準周期シンプレクティックHatano–Nelson模型のPT破れ・局在・もつれ転移",
+   "orig": "Symplectic Hatano-Nelson quasicrystal: $PT$ symmetry-breaking, localization, and entanglement phase transitions",
+   "s": "非相反ホッピング・準周期的な乱れ・スピン軌道結合を併せもつシンプレクティックHatano–Nelson準結晶模型を導入し、相境界をすべて解析的に求めた。周期境界条件では弱い乱れでPT対称性が破れ、乱れを強めるとアンダーソン局在が起こることを、スペクトル・状態分布・もつれエントロピーから統一的に調べた。",
+   "src": "cond-mat.mes-hall · cross",
+   "issue": "12月22日 の新着",
+   "d": "2026-12-22",
+   "url": "https://arxiv.org/abs/2612.33131",
+   "k": [
+    "Non-Hermitian quantum mechanics",
+    "Quasicrystal",
+    "Anderson localization",
+    "PT-symmetry"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "非エルミート表皮効果",
+   "t": "散逸SSH鎖で非エルミート表皮効果からスケールフリー局在・非局在へ",
+   "orig": "Non-Hermitian Skin Effect and Scale-Free Localization in a Phase-Modulated Spin--Orbit Coupled Su--Schrieffer--Heeger Dissipative Chain",
+   "s": "局所的な損失・利得チャネルをもつ浴に結合したスピン軌道結合SSH鎖をLindblad方程式で扱い、減衰行列が非相反ホッピングをもつ二量化準結晶に写ることを示した。準周期変調を強めると、境界に寄る表皮モードから非局在な金属相、さらに混合相へと移り変わる。",
+   "src": "cond-mat.mes-hall · new",
+   "issue": "12月22日 の新着",
+   "d": "2026-12-22",
+   "url": "https://arxiv.org/abs/2612.34866",
+   "k": [
+    "Non-Hermitian skin effect",
+    "Su–Schrieffer–Heeger model",
+    "Lindbladian"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "フォトニック結晶",
+   "t": "2次元バンドギャップ地形から全van der Waalsナノビーム共振器を決定論的に設計",
+   "orig": "Navigating two-dimensional bandgap landscapes for the deterministic design of all-van der Waals nanobeam photonic crystal cavities",
+   "s": "格子定数と穴の横寸法の2つで描くバンドギャップの地形を使い、ミラー強度の空間分布を指定してナノビーム・フォトニック結晶共振器を設計する方法を示した。大域最適化なしにQ値とモード体積のトレードオフを制御でき、MoSe2単層を組み込んだWS2/hBNヘテロ構造に適用した。",
+   "src": "physics.optics · new",
+   "issue": "12月22日 の新着",
+   "d": "2026-12-22",
+   "url": "https://arxiv.org/abs/2612.32374",
+   "k": [
+    "Photonic crystal",
+    "Optical cavity",
+    "Transition metal dichalcogenide monolayers"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "トポロジカルフォトニクス",
+   "t": "時間方向の乱れが生むトポロジカル・アンダーソン絶縁体を観測",
+   "orig": "Observation of Temporal Topological Anderson Insulators",
+   "s": "周期的に時間変調された電磁媒質で、時間方向の乱れそのものが運動量ギャップの非自明なトポロジーを誘起する『時間的トポロジカル・アンダーソン絶縁体』を理論的に構成し、観測したと報告した。",
+   "src": "physics.optics · new",
+   "issue": "12月22日 の新着",
+   "d": "2026-12-22",
+   "url": "https://arxiv.org/abs/2612.31970",
+   "k": [
+    "Topological Anderson insulator",
+    "Time crystal",
+    "Anderson localization"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "開放系・準粒子",
+   "t": "複素周波数励起で見える『時間領域の準粒子』",
+   "orig": "Time-Domain Quasiparticles from Complex-Frequency Excitation",
+   "s": "有限の閉じた量子系では準位がすべて実数で減衰する準粒子が隠れるが、減衰する駆動（複素周波数励起）への応答は観測時間ごとに準安定なプラトーを示し、それぞれに時間領域の準粒子が対応することを示した。相互作用するスピン鎖で、実周波数の駆動では見えない微細構造を明らかにした。",
+   "src": "cond-mat.mes-hall · new",
+   "issue": "12月22日 の新着",
+   "d": "2026-12-22",
+   "url": "https://arxiv.org/abs/2612.34225",
+   "k": [
+    "Quasiparticle",
+    "Quantum Heisenberg model"
+   ]
+  },
   {
    "rel": 2,
    "kind": "BIC",

@@ -1,6 +1,6 @@
 {
  "tab": "nature",
- "updatedAt": "2026-12-18T16:44:45+09:00",
+ "updatedAt": "2026-12-23T16:53:44+09:00",
  "latest": "2026-12-17",
  "items": [
   {
@@ -16,6 +16,21 @@
     "Perovskite solar cell",
     "Copper indium gallium selenide solar cell",
     "Tandem solar cell"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "物性（アルターマグネット）",
+   "t": "電子の『さざ波』でアルターマグネットの磁気構造を原子分解能で撮る",
+   "orig": "Electron ‘ripples’ used to image altermagnetism",
+   "s": "電子の制御に役立つ性質で注目されるアルターマグネットについて、その磁気構造が原子スケールの分解能で画像化されたことを解説する News & Views。",
+   "src": "News & Views",
+   "issue": "12月16日 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://www.nature.com/articles/d41586-026-03687-8",
+   "k": [
+    "Altermagnetism",
+    "Magnetic structure"
    ]
   },
   {

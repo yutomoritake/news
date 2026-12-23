@@ -1,8 +1,38 @@
 {
  "tab": "reviews",
- "updatedAt": "2026-12-19T07:40:38+09:00",
- "latest": "2026-12-17",
+ "updatedAt": "2026-12-23T16:53:44+09:00",
+ "latest": "2026-12-21",
  "items": [
+  {
+   "rel": 1,
+   "kind": "量子技術（マイクロ波–光変換）",
+   "t": "マイクロ波–光リンクで量子計算をスケールさせる",
+   "orig": "Scalable quantum computing with microwave–optical links",
+   "s": "量子プロセッサどうしをマイクロ波–光変換器でつなぐことで単一チップを超えて量子計算を拡張する道を論じるレビュー。近い将来の変換器で遠隔もつれをオンデマンドに配るプロトコルと、そうしたリンクが量子プロセッサに利点をもたらす状況を整理した。",
+   "src": "Nature Reviews Physics · Review",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-21",
+   "url": "https://www.nature.com/articles/s42254-026-01017-5",
+   "k": [
+    "Quantum computing",
+    "Quantum network",
+    "Transducer"
+   ]
+  },
+  {
+   "kind": "科学と社会",
+   "t": "環境に責任ある科学へ：競争・評価・協力のしくみを見直す",
+   "orig": "Reimagining competition, incentives and collaboration for environmentally responsible science",
+   "s": "先取権や威信を重んじる学術の報酬の仕組みが過度な競争を生み、研究の環境負荷を増やしていると指摘し、研究の組織と評価のあり方を見直して負荷を減らす方法を考えるPerspective。",
+   "src": "Nature Reviews Physics · Perspective",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-21",
+   "url": "https://www.nature.com/articles/s42254-026-01016-6",
+   "k": [
+    "Carbon footprint",
+    "Scientific community"
+   ]
+  },
   {
    "kind": "ナノ磁性・超伝導",
    "t": "集束電子・イオンビームで成長させた3次元ナノ構造の磁性と超伝導",
