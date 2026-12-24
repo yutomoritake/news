@@ -1,8 +1,23 @@
 {
  "tab": "nmat",
- "updatedAt": "2026-12-22T16:34:41+09:00",
- "latest": "2026-12-21",
+ "updatedAt": "2026-12-24T16:47:06+09:00",
+ "latest": "2026-12-23",
  "items": [
+  {
+   "kind": "メモリスタ",
+   "t": "Ru–Pt合金電極で高抵抗メモリスタを安定化し、省エネのAIハードウェアへ",
+   "orig": "Alloyed electrodes stabilize high-resistance memristors for low-energy artificial intelligence hardware",
+   "s": "ルテニウム電極に白金を合金化すると、メモリスタが高抵抗状態で安定に切り替わるようになった。ウェハースケールのアレイで医療用分光データの分類を行い、通常のメモリスタアレイより2桁以上少ないエネルギーで動いた。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-23",
+   "url": "https://www.nature.com/articles/s41563-026-02842-w",
+   "k": [
+    "Memristor",
+    "In-memory processing",
+    "Ruthenium"
+   ]
+  },
   {
    "rel": 1,
    "kind": "非エルミート光学・バイオセンサー",

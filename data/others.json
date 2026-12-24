@@ -1,8 +1,89 @@
 {
  "tab": "others",
- "updatedAt": "2026-12-24T14:30:12+09:00",
+ "updatedAt": "2026-12-24T16:47:06+09:00",
  "latest": "2027-01-01",
  "items": [
+  {
+   "rel": 2,
+   "kind": "非エルミート光学",
+   "t": "例外点センシングで標準量子限界を下回る",
+   "orig": "Exceptional-point sensing below the standard quantum limit",
+   "s": "利得や損失をもつ非エルミート系の例外点は信号を増やすと同時に雑音も増幅するという問題を出発点に、例外点センシングで標準量子限界を下回る感度を得る方法を扱う（要旨は冒頭のみ取得、題名から分かる範囲）。",
+   "k": [
+    "Exceptional point",
+    "Standard quantum limit",
+    "Non-Hermitian quantum mechanics"
+   ],
+   "src": "Photonics Research 15, 389",
+   "issue": "12月24日 掲載",
+   "d": "2026-12-24",
+   "url": "https://doi.org/10.1364/PRJ.586160"
+  },
+  {
+   "rel": 2,
+   "kind": "非エルミート光学・メタサーフェス",
+   "t": "ゼロ固有値の例外点で高次元のトポロジカルなベクトル波面変調",
+   "orig": "Zero-eigenvalue exceptional points for high-dimensional topological vectorial wavefront modulation",
+   "s": "非エルミートな例外点のうち固有値がゼロになるものを使い、偏光と位相を合わせた高次元のベクトル的な波面変調をトポロジカルに行う研究（要旨は冒頭のみ取得、題名から分かる範囲）。",
+   "k": [
+    "Exceptional point",
+    "Metasurface",
+    "Polarization (waves)",
+    "Optical vortex"
+   ],
+   "src": "Photonics Research 15, 380",
+   "issue": "12月23日 掲載",
+   "d": "2026-12-23",
+   "url": "https://doi.org/10.1364/PRJ.614391"
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "位相のみのプラズモニック・メタレンズを逆設計し、偏光変換と多焦点を同時に",
+   "orig": "Inverse-designed phase-only plasmonic metalens for simultaneous polarization conversion and deterministic multifocal power",
+   "s": "逆設計した位相のみのプラズモニック・メタレンズで、偏光変換と決まった配分の多焦点集光を一つの平面素子で同時に実現する研究（要旨は冒頭のみ取得、題名から分かる範囲）。",
+   "k": [
+    "Metalens",
+    "Surface plasmon",
+    "Polarization (waves)"
+   ],
+   "src": "Photonics Research 15, 282",
+   "issue": "12月23日 掲載",
+   "d": "2026-12-23",
+   "url": "https://doi.org/10.1364/PRJ.611929"
+  },
+  {
+   "rel": 1,
+   "kind": "非線形ナノフォトニクス",
+   "t": "非局所性が生む二重共鳴で、極性誘電体ナノ構造の第2高調波を増強",
+   "orig": "Nonlocality-induced double resonances for second-harmonic generation enhancement in deep-subwavelength polar dielectric nanostructures",
+   "s": "深いサブ波長の極性誘電体ナノ構造では第2高調波の変換効率が低いという課題に対し、非局所応答が生む二重共鳴で増強する方法を示す（要旨は冒頭のみ取得、題名から分かる範囲）。",
+   "k": [
+    "Second-harmonic generation",
+    "Phonon polariton",
+    "Spatial dispersion"
+   ],
+   "src": "Photonics Research 15, 326",
+   "issue": "12月23日 掲載",
+   "d": "2026-12-23",
+   "url": "https://doi.org/10.1364/PRJ.610258"
+  },
+  {
+   "rel": 1,
+   "kind": "トポロジカルフォトニクス",
+   "t": "トポロジーを使って超高密度伝送線路のクロストークを抑える",
+   "orig": "Topologically enabled crosstalk suppression in ultra-dense transmission lines",
+   "s": "高速配線では線間隔を広げたりガード配線を入れたりしてクロストークを抑えるが、その代わりにトポロジカルな設計で密に並べた伝送線路間の結合を抑える方法を示す（要旨は冒頭のみ取得、題名から分かる範囲）。",
+   "k": [
+    "Crosstalk",
+    "Transmission line",
+    "Topological insulator"
+   ],
+   "src": "Photonics Research 15, 338",
+   "issue": "12月23日 掲載",
+   "d": "2026-12-23",
+   "url": "https://doi.org/10.1364/PRJ.613100"
+  },
   {
    "rel": 1,
    "kind": "非エルミート・トポロジー",
@@ -142,6 +223,22 @@
     "Metasurface",
     "Chirality (electromagnetism)"
    ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "空間・時間・モードを符号化するメタサーフェスで全空間の波を制御",
+   "orig": "Space–time–mode-coding metasurfaces for full-space wave control",
+   "s": "空間・時間・モードの3つの自由度を符号化したプログラマブル・メタサーフェスで、反射側と透過側を含む全空間の電磁波を制御する研究（要旨は取得できず、題名から分かる範囲）。",
+   "k": [
+    "Metasurface",
+    "Reconfigurable intelligent surface",
+    "Electromagnetic radiation"
+   ],
+   "src": "Nature Electronics",
+   "issue": "12月16日 掲載",
+   "d": "2026-12-16",
+   "url": "https://doi.org/10.1038/s41928-026-01740-y"
   },
   {
    "rel": 1,

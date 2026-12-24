@@ -1,8 +1,140 @@
 {
  "tab": "arxiv",
- "updatedAt": "2026-12-23T16:53:44+09:00",
- "latest": "2026-12-23",
+ "updatedAt": "2026-12-24T16:47:06+09:00",
+ "latest": "2026-12-24",
  "items": [
+  {
+   "rel": 2,
+   "kind": "BIC・非線形メタサーフェス",
+   "t": "ハフニア製quasi-BICメタサーフェスで5倍高調波から深紫外206 nmを発生",
+   "orig": "Deep Ultraviolet Generation in a qBIC Hafnia Metasurface",
+   "s": "共鳴波長が870〜1045 nmに連続的に変わるquasi-BICの勾配をもつHfO₂メタサーフェスを作製・評価した。共鳴時に1030 nm励起の5倍高調波（206 nm）が無加工膜より約8×10⁵倍強まり、ポンプ波長での共鳴と高調波・励起場の空間的重なりの2つが増強の要因と分析した。",
+   "src": "physics.optics · new",
+   "issue": "12月24日 の新着",
+   "d": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.38924",
+   "k": [
+    "Bound state in the continuum",
+    "Metasurface",
+    "Hafnium(IV) oxide",
+    "High harmonic generation"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "トポロジカルフォトニクス",
+   "t": "レーザー描画導波路アレイでHofstadter格子を実現、逆向きに進むエッジ状態を観測",
+   "orig": "Realization of a Hofstadter Lattice with Counterpropagating Topological Edge States in Laser-Written Optical Waveguide Arrays",
+   "s": "フェムト秒レーザー描画の正方導波路格子で、円弧状に曲げた軌道と周期的な屈折率変調による共鳴的な変調支援トンネリングで複素結合をつくり、プラケットあたりπ/2の一様な合成磁束をもつFloquet型Hofstadter模型を実現した。位相を調整した2サイト入射で、異なる準エネルギーギャップにある逆向き伝搬のエッジ状態の励起比を変え、その伝搬を撮像した。",
+   "src": "physics.optics · new",
+   "issue": "12月24日 の新着",
+   "d": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.39514",
+   "k": [
+    "Hofstadter's butterfly",
+    "Topological insulator",
+    "Floquet theory",
+    "Waveguide (optics)"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "温度だけで切り替える2次元・多段ビームスイッチ型ゲルマニウム・メタサーフェスを逆設計",
+   "orig": "Inverse design of two-dimensional multi-level beam-switching metasurfaces under global thermo-optic control",
+   "s": "反射型Geメタサーフェスを波長6.5 µmで多温度逆設計し、300〜500 K（屈折率変化0.093）の温度だけで4〜16段の2次元回折次数を切り替える数値設計を示した。自由形状は矩形より有利で、4・8・12段で平均相対効率0.99・0.79・0.54を得、作製誤差への耐性も取り入れた。",
+   "src": "physics.optics · new",
+   "issue": "12月24日 の新着",
+   "d": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.38159",
+   "k": [
+    "Metasurface",
+    "Beam steering",
+    "Germanium",
+    "Diffraction grating"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "フォトニック結晶",
+   "t": "hBNを載せたフォトニック結晶で単一分子の蛍光を最大10倍に増強",
+   "orig": "Enhanced Fluorescence using 2D hBN-Photonic Crystals for Single-Molecule Detection",
+   "s": "窒化ケイ素フォトニック結晶に六方晶窒化ホウ素の薄片を重ね、結晶が励起場を集め、hBNが平坦で消光しない表面としてDNA分子を吸着させる複合基板を作った。RCWA計算と単一分子蛍光イメージングで、ATTO647N標識一本鎖DNAの蛍光が3〜6倍（薄片によっては10倍）増強された。",
+   "src": "physics.optics · new",
+   "issue": "12月24日 の新着",
+   "d": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.39614",
+   "k": [
+    "Photonic crystal",
+    "Hexagonal boron nitride",
+    "Single-molecule experiment",
+    "Fluorescence"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "構造化光",
+   "t": "磁場中の共鳴原子媒質で光スキルミオンのトポロジーが保たれる条件",
+   "orig": "Topology of optical skyrmion in a resonant atomic medium subject to a magnetic field",
+   "s": "偏光テクスチャがポアンカレ球を整数回覆う光スキルミオンを、磁場をかけた共鳴原子媒質に通したときの振る舞いを調べた。磁場の傾き角が大きいと1次のスキルミオンは境界条件を失ってトポロジーが壊れる一方、高次のスキルミオンはN個の単位スキルミオンに分かれてトポロジーを保つことを示した。",
+   "src": "physics.optics · new",
+   "issue": "12月24日 の新着",
+   "d": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.38853",
+   "k": [
+    "Skyrmion",
+    "Polarization (waves)",
+    "Poincaré sphere (optics)"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "プラズモニクス",
+   "t": "ゲート付き2次元電子系ストリップでプラズモンが光ドラッグ電流を増強する理論",
+   "orig": "Plasmon-Enhanced Photon Drag in a Gated Strip",
+   "s": "裏面ゲートで遮蔽された帯状の2次元電子系について、流体力学方程式とMaxwell方程式を連立して光ドラッグ効果の直流光電流・光電圧を解析的に求めた。明るいプラズモンで光電流が強まり、増強率はプラズモン平均自由行程と帯幅の比の2乗に比例し、光電圧には明・暗プラズモン付近に反共鳴が現れる。",
+   "src": "cond-mat.mes-hall · new",
+   "issue": "12月24日 の新着",
+   "d": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.38963",
+   "k": [
+    "Plasmon",
+    "Two-dimensional electron gas",
+    "Photoelectric effect"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "ナノフォトニクス計測",
+   "t": "回折層とSiナノ散乱体の2層マーカーで層間位置合わせ誤差72 pmを実証",
+   "orig": "Atomic-scale alignment with optical Fisher information routers",
+   "s": "ナノ構造の回折層とシリコンのナノ散乱体からなる2層マーカーを用い、層間の光学的相互作用がずれの情報（フィッシャー情報）を特定のチャネルへ振り分ける仕組みで位置合わせを測った。実験で誤差72 pm（ボーア半径程度）の位置合わせを達成した。",
+   "src": "physics.optics · new",
+   "issue": "12月24日 の新着",
+   "d": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.39203",
+   "k": [
+    "Fisher information",
+    "Photolithography",
+    "Diffraction"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "散逸多体系",
+   "t": "2体ロスのある1次元Bose-Hubbard格子を量子軌跡法で解析",
+   "orig": "Dissipative Bose-Hubbard with atom pair losses and Quantum Trajectories",
+   "s": "局所的な2体ロスがある単位充填の1次元周期Bose-Hubbard格子を、Lindblad方程式の直接積分・量子軌跡法・Gutzwiller平均場で調べた。トンネリングが強いほど粒子の減少と数揺らぎが大きく、凝縮体占有率は7〜13サイトでほぼ一つの曲線に重なる。ロスと揺らぎが抑えられる領域も示した。",
+   "src": "quant-ph · cross",
+   "issue": "12月24日 の新着",
+   "d": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.38024",
+   "k": [
+    "Bose–Hubbard model",
+    "Lindblad equation",
+    "Quantum jump method"
+   ]
+  },
   {
    "rel": 2,
    "kind": "BIC",
@@ -1481,102 +1613,6 @@
    "k": [
     "Superradiance",
     "Spontaneous emission"
-   ]
-  },
-  {
-   "d": "2026-12-10",
-   "issue": "12月10日 の新着",
-   "kind": "BIC・フォトニック結晶",
-   "orig": "Asymptotic scaling of Q-factors near bound states in the continuum: A multipolar radiation perspective",
-   "rel": 2,
-   "s": "フォトニック結晶スラブのBIC近傍でBlochモードのQ値がどう発散するかは、V点近傍の単位セルの放射強度の振る舞いと一致し、BIC自身の情報から読み取れると示した。",
-   "src": "physics.optics · new",
-   "t": "BIC近傍のQ値の漸近スケーリングを多重極放射から読む",
-   "url": "https://arxiv.org/abs/2612.14624",
-   "k": [
-    "Bound state in the continuum",
-    "Q factor",
-    "Multipole expansion"
-   ]
-  },
-  {
-   "d": "2026-12-10",
-   "issue": "12月10日 の新着",
-   "kind": "BIC・ポラリトン",
-   "orig": "Self-hybridized polariton critical coupling between excitons and Brillouin zone folding induced quasi-bound states in the continuum in bulk WS2 metasurfaces",
-   "rel": 2,
-   "s": "ブリルアンゾーンの折り畳みで生じるquasi-BICをWS2のA励起子と結合させ、246.5 meVのラビ分裂と、臨界結合での吸収0.5を得た。",
-   "src": "physics.optics · 改訂版",
-   "t": "バルクWS2メタサーフェスで励起子とゾーン折り畳み由来のquasi-BICが臨界結合",
-   "url": "https://arxiv.org/abs/2610.20103",
-   "k": [
-    "Exciton-polariton",
-    "Bound state in the continuum",
-    "Tungsten disulfide"
-   ]
-  },
-  {
-   "d": "2026-12-10",
-   "issue": "12月10日 の新着",
-   "kind": "メタサーフェス・回折",
-   "orig": "Synthesis of sub-micron spot arrays via the non-paraxial Montgomery effect",
-   "rel": 2,
-   "s": "位相型メタサーフェスや回折光学で厳密な自己結像条件を満たし、高NAで多数の面にわたるサブミクロンのスポットの軸方向配列をつくる。",
-   "src": "physics.optics · new",
-   "t": "非近軸のモンゴメリー効果でサブミクロンのスポット配列をつくる",
-   "url": "https://arxiv.org/abs/2612.13938",
-   "k": [
-    "Talbot effect",
-    "Metasurface",
-    "Numerical aperture"
-   ]
-  },
-  {
-   "d": "2026-12-10",
-   "issue": "12月10日 の新着",
-   "kind": "メタサーフェス応用",
-   "orig": "Versatile Parallel Image Processing with Single-Chip Optical Processor",
-   "rel": 1,
-   "s": "回折で多重化したチャネルを使い、エッジ検出やノイズ除去などの畳み込みを明視野像と同時に行う。",
-   "src": "physics.optics · new",
-   "t": "1枚のメタサーフェスチップで画像処理を並列に実行",
-   "url": "https://arxiv.org/abs/2612.14644",
-   "k": [
-    "Metasurface",
-    "Optical computing",
-    "Image processing"
-   ]
-  },
-  {
-   "d": "2026-12-10",
-   "issue": "12月10日 の新着",
-   "kind": "ミー共鳴・加工",
-   "orig": "Mie-lithography: void-resonance-assisted femtosecond laser printing for deep-ultraviolet to near-infrared nano dispersion devices",
-   "rel": 1,
-   "s": "レーザーで印刷した種ナノ共振器で空中のミー共鳴を励起して空洞共振器を育て、220〜800 nmの分光符号化を単一材料で実現。",
-   "src": "physics.optics · 改訂版",
-   "t": "空洞共鳴を使うフェムト秒レーザー印刷で深紫外〜近赤外の分散デバイス",
-   "url": "https://arxiv.org/abs/2603.22034",
-   "k": [
-    "Mie scattering",
-    "Femtosecond laser",
-    "Ultraviolet"
-   ]
-  },
-  {
-   "d": "2026-12-10",
-   "issue": "12月10日 の新着",
-   "kind": "メタマテリアル理論",
-   "orig": "Spinning metamaterial branes",
-   "rel": 1,
-   "s": "2次元・3次元の光学メタマテリアルでスピン1/2粒子の振る舞いをブレーン模型として模擬するための光学計量の仮定を提案。",
-   "src": "physics.optics · new",
-   "t": "回転するメタマテリアル・ブレーン",
-   "url": "https://arxiv.org/abs/2612.14965",
-   "k": [
-    "Metamaterial",
-    "Brane",
-    "Spin-½"
    ]
   }
  ]

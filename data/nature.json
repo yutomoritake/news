@@ -1,8 +1,220 @@
 {
  "tab": "nature",
- "updatedAt": "2026-12-23T16:53:44+09:00",
- "latest": "2026-12-17",
+ "updatedAt": "2026-12-24T16:47:06+09:00",
+ "latest": "2026-12-23",
  "items": [
+  {
+   "rel": 1,
+   "kind": "集積フォトニクス",
+   "t": "変調なしの安定化方式で、超安定レーザーと参照共振器を1チップに集積",
+   "orig": "Versatile photonic integration of modulation-free stabilized lasers",
+   "s": "波長可変の超安定レーザーとその参照共振器を、変調を使わない周波数安定化の構成で1枚のチップ上に集積した。小型で持ち運べる精密レーザーの実用化につながるとしている。",
+   "k": [
+    "Photonic integrated circuit",
+    "Laser",
+    "Optical cavity"
+   ],
+   "src": "Article",
+   "issue": "12月23日 オンライン掲載",
+   "d": "2026-12-23",
+   "url": "https://www.nature.com/articles/s41586-026-11487-3"
+  },
+  {
+   "kind": "量子計測",
+   "t": "光ピンセット配列に捕捉したCaF分子でスピンスクイーズド状態を生成",
+   "orig": "Creating spin-squeezed states of molecules trapped in optical tweezers",
+   "s": "光ピンセット配列に捕捉した極性分子CaFでスピンスクイーズド状態をつくった。計測への応用が見込め、ピンセット中の分子をよくコヒーレント制御できることも示した。",
+   "k": [
+    "Squeezed coherent state",
+    "Optical tweezers",
+    "Polar molecule"
+   ],
+   "src": "Article",
+   "issue": "12月23日 オンライン掲載",
+   "d": "2026-12-23",
+   "url": "https://www.nature.com/articles/s41586-026-11481-9"
+  },
+  {
+   "kind": "有機太陽電池",
+   "t": "塩基性フェノキシドで低い仕事関数を安定化し有機太陽電池に使う",
+   "orig": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
+   "s": "塩基性のフェノキシドを用いて電極の低い仕事関数を安定に保ち、有機太陽電池に応用する研究（RSSに要旨がなく、題名から分かる範囲）。",
+   "k": [
+    "Organic solar cell",
+    "Work function",
+    "Phenol"
+   ],
+   "src": "Article",
+   "issue": "12月23日 オンライン掲載",
+   "d": "2026-12-23",
+   "url": "https://www.nature.com/articles/s41586-026-11569-2"
+  },
+  {
+   "kind": "ニューロモルフィック",
+   "t": "メモリスタチップ上で認知地図の学習と経路計画をすべて行う",
+   "orig": "On-chip training and planning with cognitive maps on a memristive chip",
+   "s": "認知地図を学習するシステムをメモリスタチップに実装し、学習から計画までを完全にチップ上で行った。ウェアラブルやドローン、ロボットなどのエッジ機器向けの省ハードウェアな枠組みとしている。",
+   "k": [
+    "Memristor",
+    "Cognitive map",
+    "Neuromorphic computing"
+   ],
+   "src": "Article",
+   "issue": "12月23日 オンライン掲載",
+   "d": "2026-12-23",
+   "url": "https://www.nature.com/articles/s41586-026-11456-w"
+  },
+  {
+   "kind": "科学計量学",
+   "t": "LLM利用で存在しない文献の引用が急増、550万本の論文を分析",
+   "orig": "Large language model use distorts the scientific record with hallucinated citations",
+   "s": "550万本の論文を分析し、AIが作った架空の引用が急増していることを示した。小規模チームや経験の浅い著者に多く、著名な研究者や男性研究者が引用されやすく、出版時の対策をすり抜けて残ることが多い。",
+   "k": [
+    "Large language model",
+    "Hallucination (artificial intelligence)",
+    "Citation"
+   ],
+   "src": "Article",
+   "issue": "12月23日 オンライン掲載",
+   "d": "2026-12-23",
+   "url": "https://www.nature.com/articles/s41586-026-11457-9"
+  },
+  {
+   "kind": "構造生物学",
+   "t": "地球最大のメタン生成酵素、活性型メチルCoM還元酵素の構造",
+   "orig": "Structure of active methyl-CoM reductase, Earth’s main methane producer",
+   "s": "Ni(I)型のメチル補酵素M還元酵素の構造を調べ、水を介した補因子の組み替えがタンパク質全体の構造変化とC–H結合の生成・切断を引き起こすことを示した。メタン生成の分子機構の理解につながる。",
+   "k": [
+    "Methyl-coenzyme M reductase",
+    "Methanogenesis",
+    "Cofactor F430"
+   ],
+   "src": "Article",
+   "issue": "12月23日 オンライン掲載",
+   "d": "2026-12-23",
+   "url": "https://www.nature.com/articles/s41586-026-11442-2"
+  },
+  {
+   "kind": "神経科学",
+   "t": "樹状突起のプラトー電位が新皮質での速い可塑性と学習を駆動",
+   "orig": "Dendritic plateau potentials drive rapid plasticity and learning in the neocortex",
+   "s": "マウス一次視覚野5層錐体細胞の樹状突起プラトー電位が、1回で感覚表現を変え、刺激と報酬の連合学習に寄与することを示した。行動の時間スケールのシナプス可塑性が新皮質の速い学習の仕組みであることを示唆する。",
+   "k": [
+    "Dendrite",
+    "Synaptic plasticity",
+    "Neocortex"
+   ],
+   "src": "Article",
+   "issue": "12月23日 オンライン掲載",
+   "d": "2026-12-23",
+   "url": "https://www.nature.com/articles/s41586-026-11327-4"
+  },
+  {
+   "kind": "神経科学",
+   "t": "樹状突起プラトー誘発の可塑性で高次視覚野のネットワークが素早く変わる",
+   "orig": "Rapid neocortical network changes via dendritic plateau-induced plasticity",
+   "s": "マウス高次視覚野で、樹状突起のプラトー電位が神経応答を素早く作り変えることを示し、行動中の速い学習を支えるシナプス可塑性の仕組みを示唆した。",
+   "k": [
+    "Dendrite",
+    "Synaptic plasticity",
+    "Visual cortex"
+   ],
+   "src": "Article",
+   "issue": "12月23日 オンライン掲載",
+   "d": "2026-12-23",
+   "url": "https://www.nature.com/articles/s41586-026-11435-1"
+  },
+  {
+   "kind": "神経科学",
+   "t": "鳴禽の歌の記憶を支える神経時計",
+   "orig": "A neural clock underlying an auditory memory",
+   "s": "鳴禽の運動前野核HVCが、聴覚の手本の記憶・想起・歌の生成でどう働くかを統一的に説明する枠組みを提案し、検証した。",
+   "k": [
+    "Songbird",
+    "HVC (avian brain region)",
+    "Memory"
+   ],
+   "src": "Article",
+   "issue": "12月23日 オンライン掲載",
+   "d": "2026-12-23",
+   "url": "https://www.nature.com/articles/s41586-026-11469-5"
+  },
+  {
+   "kind": "発生生物学",
+   "t": "HOX遺伝子がないとヒトの体節形成が異常になる",
+   "orig": "Defective human somitogenesis in the absence of HOX genes",
+   "s": "HOX遺伝子を欠くとヒトの体節形成に異常が生じることを示した研究（RSSに要旨がなく、題名から分かる範囲）。",
+   "k": [
+    "Somitogenesis",
+    "Hox gene"
+   ],
+   "src": "Article",
+   "issue": "12月23日 オンライン掲載",
+   "d": "2026-12-23",
+   "url": "https://www.nature.com/articles/s41586-026-11564-7"
+  },
+  {
+   "kind": "抗生物質",
+   "t": "ボトロマイシンはEF-Tu–Gly-tRNAをリボソームに閉じ込めて翻訳を止める",
+   "orig": "Bottromycin inhibits translation by trapping EF-Tu–Gly-tRNA on the ribosome",
+   "s": "ディフィシル菌はボトロマイシンA2に非常に弱く、この薬がGly-tRNAと結合した伸長因子EF-Tuをリボソーム上に捕らえ、グリシンのコドンで翻訳を停止させることを示した。",
+   "k": [
+    "Bottromycin",
+    "EF-Tu",
+    "Ribosome",
+    "Clostridioides difficile"
+   ],
+   "src": "Article",
+   "issue": "12月23日 オンライン掲載",
+   "d": "2026-12-23",
+   "url": "https://www.nature.com/articles/s41586-026-11429-z"
+  },
+  {
+   "kind": "腫瘍免疫",
+   "t": "口腔の前がん病変が癌に進むかをT細胞応答で見分ける",
+   "orig": "T cell responses distinguish oral dysplasia cases that progressed to cancer",
+   "s": "口腔の前がん性異形成では浸潤癌の何年も前からT細胞による免疫応答が生じ、進行する病変としない病変を区別できることを示した。インターフェロンγ型の免疫の特徴が早期に検出できる。",
+   "k": [
+    "Dysplasia",
+    "T cell",
+    "Oral cancer",
+    "Interferon gamma"
+   ],
+   "src": "Article",
+   "issue": "12月23日 オンライン掲載",
+   "d": "2026-12-23",
+   "url": "https://www.nature.com/articles/s41586-026-11460-0"
+  },
+  {
+   "kind": "細胞生物学",
+   "t": "ZIP-3がエンドソームのリサイクルとATFS-1による細胞外タンパク質恒常性をつなぐ",
+   "orig": "ZIP-3 links endosomal recycling to ATFS-1-driven extracellular proteostasis",
+   "s": "細胞外のタンパク質凝集で起こるエンドソーム輸送の異常が、保存されたミトコンドリアのストレス応答経路を活性化し、エンドソームのリサイクルと細胞外の恒常性を高めて毒性凝集体の分解を促すことを示した。",
+   "k": [
+    "Endosome",
+    "Proteostasis",
+    "Mitochondrial unfolded protein response"
+   ],
+   "src": "Article",
+   "issue": "12月23日 オンライン掲載",
+   "d": "2026-12-23",
+   "url": "https://www.nature.com/articles/s41586-026-11451-1"
+  },
+  {
+   "kind": "ウイルス学",
+   "t": "新型コロナウイルスの成熟をヌクレオカプシド–RNA凝縮体の力学が駆動",
+   "orig": "SARS-CoV-2 maturation driven by a mechano-active nucleocapsid–RNA condensate",
+   "s": "ヌクレオカプシドとRNAの凝縮体がSARS-CoV-2粒子内部のタンパク質コアを形づくり、膜を効率よく変形させて新しい粒子に詰め込まれることで、ウイルスの成熟を進めることを示した。",
+   "k": [
+    "SARS-CoV-2",
+    "Nucleocapsid",
+    "Biomolecular condensate"
+   ],
+   "src": "Article",
+   "issue": "12月23日 オンライン掲載",
+   "d": "2026-12-23",
+   "url": "https://www.nature.com/articles/s41586-026-11420-8"
+  },
   {
    "kind": "太陽電池",
    "t": "機械学習で添加剤を選び、柔軟なペロブスカイト/CIGSタンデムで効率28%",

@@ -1,8 +1,74 @@
 {
  "tab": "ncomms",
- "updatedAt": "2026-12-22T16:34:41+09:00",
- "latest": "2026-12-21",
+ "updatedAt": "2026-12-24T16:47:06+09:00",
+ "latest": "2026-12-23",
  "items": [
+  {
+   "rel": 1,
+   "kind": "構造化光・テラヘルツ",
+   "t": "テラヘルツ電場ベクトルのトポロジーを時間分解で撮像",
+   "orig": "Time-resolved imaging of terahertz vector-field topology",
+   "s": "テラヘルツ波のベクトル場がもつトポロジカルな構造を時間分解で撮像した研究（要旨は取得できず、題名から分かる範囲）。",
+   "k": [
+    "Terahertz radiation",
+    "Vector field",
+    "Topology"
+   ],
+   "src": "Article",
+   "issue": "12月23日 オンライン掲載",
+   "d": "2026-12-23",
+   "url": "https://www.nature.com/articles/s41467-026-80753-9"
+  },
+  {
+   "rel": 1,
+   "kind": "ナノフォトニクス・バイオセンサー",
+   "t": "シリコンのMie voidで金ナノ粒子を1個ずつ数えるデジタル光バイオセンサー",
+   "orig": "Digital nanophotonic biosensing empowered by silicon Mie voids",
+   "s": "シリコンに周期配列したMie void（空気の空洞に光を閉じ込める共鳴構造）の近接場と、捕捉された単一金ナノ粒子との強い相互作用で高コントラストの信号を得て、粒子をCNNで数えるデジタル検出を示した。DUV露光で作製し、IL-6を1.84 pg/mLまで検出した（arXiv版の要旨による）。",
+   "k": [
+    "Mie scattering",
+    "Biosensor",
+    "Gold nanoparticle",
+    "Interleukin 6"
+   ],
+   "src": "Article",
+   "issue": "12月23日 オンライン掲載",
+   "d": "2026-12-23",
+   "url": "https://www.nature.com/articles/s41467-026-79876-w"
+  },
+  {
+   "rel": 1,
+   "kind": "ポラリトン",
+   "t": "WS₂単層の自己捕捉ディラック励起子ポラリトンで室温強結合レーザー発振",
+   "orig": "Room-temperature strong-coupling lasing of self-trapped Dirac exciton–polaritons in a WS₂ monolayer",
+   "s": "WS₂単層の励起子と光の強結合でできる、自己捕捉されたディラック型の励起子ポラリトンが室温でレーザー発振を示した研究（要旨は取得できず、題名から分かる範囲）。",
+   "k": [
+    "Exciton-polariton",
+    "Tungsten disulfide",
+    "Polariton laser",
+    "Exciton"
+   ],
+   "src": "Article",
+   "issue": "12月22日 オンライン掲載",
+   "d": "2026-12-22",
+   "url": "https://www.nature.com/articles/s41467-026-79661-9"
+  },
+  {
+   "rel": 1,
+   "kind": "量子プラズモニクス",
+   "t": "プラズモニック・ナノ共振器から非古典的な相関をもつ光子対",
+   "orig": "Non-classically correlated photon pairs from plasmonic nanocavities",
+   "s": "プラズモニック・ナノ共振器から、古典的には説明できない相関をもつ光子対が出ることを示した研究（要旨は取得できず、題名から分かる範囲）。",
+   "k": [
+    "Plasmon",
+    "Optical cavity",
+    "Photon antibunching"
+   ],
+   "src": "Article",
+   "issue": "12月22日 オンライン掲載",
+   "d": "2026-12-22",
+   "url": "https://www.nature.com/articles/s41467-026-80551-3"
+  },
   {
    "rel": 1,
    "kind": "ポラリトン",
@@ -212,22 +278,6 @@
     "Lidar",
     "Metasurface",
     "Stokes parameters"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "オプトメカニクス",
-   "t": "光に強い量子基底状態にあるオプトメカニカル結晶",
-   "orig": "Optomechanical crystal in light-resilient quantum ground state",
-   "s": "熱的な接続を強めたオプトメカニカル結晶が、宙づりのナノビームよりレーザーによる熱雑音に強く量子基底状態を保つことを示した（掲載ページの紹介文による）。",
-   "src": "Article",
-   "issue": "12月2日 オンライン掲載",
-   "d": "2026-12-02",
-   "url": "https://www.nature.com/articles/s41467-026-79092-6",
-   "k": [
-    "Optomechanics",
-    "Photonic crystal",
-    "Ground state"
    ]
   }
  ]
