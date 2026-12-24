@@ -1,8 +1,56 @@
 {
  "tab": "others",
- "updatedAt": "2026-12-23T16:53:44+09:00",
+ "updatedAt": "2026-12-24T14:30:12+09:00",
  "latest": "2027-01-01",
  "items": [
+  {
+   "rel": 1,
+   "kind": "非エルミート・トポロジー",
+   "t": "薄膜X線共振器で非エルミートSSH模型を実現し端状態を見る",
+   "orig": "Exploring topological effects in thin-film X-ray cavities",
+   "s": "共鳴原子核を埋め込んだ薄膜X線共振器を設計し、長距離結合をもつ非エルミートSSH模型を実現できることを理論で示した。共振器の形を変えると異なるトポロジカル相になり、端状態が反射スペクトルに現れる。単一X線光子の量子制御への足がかりを目指す。",
+   "src": "Communications Physics",
+   "issue": "12月22日 掲載",
+   "d": "2026-12-22",
+   "url": "https://doi.org/10.1038/s42005-026-02984-y",
+   "k": [
+    "Su–Schrieffer–Heeger model",
+    "X-ray",
+    "Mössbauer effect"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "BIC・センシング",
+   "t": "準BICメタサーフェスと4チャネル符号化による小型屈折率センサー",
+   "orig": "Compact refractive-index sensing via a quasi-BIC metasurface and four-channel spectral encoding",
+   "s": "二層の準BICメタサーフェスと2×2スーパーピクセルで屈折率変化を4つの強度に変換し、ニューラルネットで屈折率と透過スペクトルを復元する分光器不要のセンサーを提案した。計算で感度466 nm/RIU、屈折率1.0〜1.8で平均誤差0.014 RIUを得た。",
+   "src": "Journal of Optics",
+   "issue": "12月22日 掲載",
+   "d": "2026-12-22",
+   "url": "https://doi.org/10.1088/2040-8986/aed23b",
+   "k": [
+    "Bound state in the continuum",
+    "Refractive index",
+    "Metasurface"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "BIC",
+   "t": "U字型誘電体メタサーフェスでトロイダル双極子の偶発的BIC",
+   "orig": "Toroidal Dipole Accidental Bound States in the Continuum in All-Dielectric Metasurfaces with Controlled Asymmetry",
+   "s": "U字型の全誘電体メタサーフェスで長方形の空気孔の幅を調整すると、格子の種類によらずΓ点に偶発的BICができることを示した。BICの振る舞いは孔の拡大率や2方向の周期差に線形に依存し、遠方場偏光マップと多重極解析からトロイダル双極子が支配的と分かった。作製した試料で実験的に確かめた。",
+   "src": "Chinese Physics Letters 44(1), 010401",
+   "issue": "12月21日 掲載",
+   "d": "2026-12-21",
+   "url": "https://doi.org/10.1088/0256-307x/44/1/010401",
+   "k": [
+    "Bound state in the continuum",
+    "Toroidal moment",
+    "Metasurface"
+   ]
+  },
   {
    "rel": 1,
    "kind": "フォトニック結晶",

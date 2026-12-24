@@ -1,8 +1,88 @@
 {
  "tab": "prl",
- "updatedAt": "2026-12-21T16:32:10+09:00",
- "latest": "Vol. 137 Issue 25",
+ "updatedAt": "2026-12-24T14:30:12+09:00",
+ "latest": "Vol. 137 Issue 26",
  "items": [
+  {
+   "rel": 2,
+   "kind": "非エルミート光学",
+   "t": "層のずれに強い例外点：二層メタサーフェスのスライド不変性",
+   "orig": "Spectral invariance and exceptional-point robustness under interlayer sliding",
+   "s": "二層メタサーフェスでは層間のずれが例外点（EP）を壊しやすい。層のスライドが結合モードの内部回転として働けばスペクトルとEP条件がともに保たれるという一般的な判定条件を示し、3P–2P型の金属-誘電体二層回折格子で実証した。有限の幾何学的摂動ではこの保護が破れ、EPはずれに依存する線へほどける。フォトニック結晶二層膜の全波計算でも確かめた。",
+   "src": "Letter",
+   "issue": "Vol. 137 Issue 26（12月第4週）",
+   "d": "2026-12-21",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/h3bc-m5zw",
+   "k": [
+    "Exceptional point",
+    "Metasurface",
+    "Diffraction grating"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "光の量子幾何",
+   "t": "光子の運動量空間の量子計量と、光の非線形ホール効果",
+   "orig": "Quantum Metric and Nonlinear Hall Effect of Photons",
+   "s": "経路積分の方法で、光子が運動量空間に非自明な量子計量をもつことを示した。屈折率が空間的に変わる媒質では、この計量が屈折率勾配の2次で光線の軌道をずらし、その横成分が光の非線形ホール効果として働く。曲がった時空での光の伝搬（重力レンズ）にも補正を与える。",
+   "src": "Letter · PRL 137, 261601",
+   "issue": "Vol. 137 Issue 26（12月第4週）",
+   "d": "2026-12-22",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/h566-3p1d",
+   "k": [
+    "Quantum geometry",
+    "Hall effect",
+    "Gravitational lens"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "プラズモニクス",
+   "t": "曲がった金属表面で表面プラズモンが複屈折を示し、集団発光を変える",
+   "orig": "Birefringent Curvature Control of Surface Plasmons and Collective Emission",
+   "s": "任意形状のなめらかに曲がった金属-誘電体界面での表面プラズモンポラリトンの波動方程式を導き、曲率に比例する等方的な幾何ポテンシャル（実効屈折率）と、伝搬方向で屈折率が変わる異方的な項（複屈折）を見いだした。複屈折は誘電率比が黄金比の2乗の符号違いのとき消える。球面状の金属片近くの量子エミッタでは、曲率がプラズモンを介した集団減衰率と周波数シフトを変える。",
+   "src": "Letter · PRL 137, 266903",
+   "issue": "Vol. 137 Issue 26（12月第4週）",
+   "d": "2026-12-22",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/5h52-pt22",
+   "k": [
+    "Surface plasmon polariton",
+    "Birefringence",
+    "Golden ratio",
+    "Superradiance"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "プラズモン・物性",
+   "t": "単層・二層グラフェンのプラズモンに量子幾何が効く",
+   "orig": "Plasmon Dynamics in Monolayer and Bilayer Graphene",
+   "s": "テラヘルツの時空間計測で単層・二層グラフェンのプラズモンを調べ、Drude重みが非相互作用電子の予測を一貫して上回り、電荷中性点付近で差が最大になることを示した。クーロン相互作用とバンドの波動関数の幾何の組み合わせによると解釈し、量子幾何が集団励起を直接形づくりうると論じた。",
+   "src": "Letter · PRL 137, 266902",
+   "issue": "Vol. 137 Issue 26（12月第4週）",
+   "d": "2026-12-22",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/1cdm-9rx7",
+   "k": [
+    "Plasmon",
+    "Graphene",
+    "Drude model"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "非エルミート多体系",
+   "t": "エニオン統計が非エルミート多体系に臨界性と動的安定性をもたらす",
+   "orig": "Anyon-Induced Criticality and Dynamical Stability in Non-Hermitian Many-Body Systems",
+   "s": "エニオン統計が擬エルミート性を壊し、交換位相があるときだけ実-複素スペクトル転移が起こることを示した。大きな虚部ギャップで残りと隔てられたほぼ縮退した支配状態の対が、短時間ダイナミクスを異常に安定にし、この安定化をIBMの量子計算機で確かめた。",
+   "src": "Letter · PRL 137, 266501",
+   "issue": "Vol. 137 Issue 26（12月第4週）",
+   "d": "2026-12-22",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/ky68-5pv4",
+   "k": [
+    "Anyon",
+    "Non-Hermitian quantum mechanics"
+   ]
+  },
   {
    "rel": 2,
    "kind": "トポロジカルフォトニクス",
@@ -637,13 +717,6 @@
     "Unruh effect",
     "Trapped-ion quantum computer"
    ]
-  }
- ],
- "gaps": [
-  {
-   "period": "Vol. 137 Issue 25",
-   "what": "12月16〜18日に掲載された Editors' Suggestion と関心に近い論文（12月17日の Editors' Suggestion「Photonic Antiferromagnetic Quantum Anomalous Hall Effect…」は回収済み）",
-   "reason": "PRL の issues/137/25 は12月14日分だけの保存版、トップページは2017年の古い保存版、/prl/recent も11月の保存版で、論文ページは検索に出たものしか読めない（2026-12-21 確認）"
   }
  ]
 }

@@ -1,8 +1,57 @@
 {
  "tab": "physrev",
- "updatedAt": "2026-12-21T16:32:10+09:00",
- "latest": "2026-12-15",
+ "updatedAt": "2026-12-24T14:30:12+09:00",
+ "latest": "2026-12-22",
  "items": [
+  {
+   "rel": 2,
+   "kind": "トポロジカルBIC",
+   "t": "角に局在するトポロジカルBICの数をホッピングで調整できるパイロクロア格子",
+   "orig": "Topological bound states in the continuum with controllable multiplicity",
+   "s": "一般化した呼吸型パイロクロア格子（3次元）で角に局在するBICが現れ、セル間ホッピングを変えると各角のBICの数を制御できることを示した。分極電荷・節点・バルクのギャップ閉じでトポロジーを特徴づけ、3種類の相転移を見いだし、人工系での観測を提案した。arXiv で既報の研究の雑誌版。",
+   "src": "Phys. Rev. B 114, L351112",
+   "issue": "12月 掲載",
+   "d": "2026-12-21",
+   "url": "https://journals.aps.org/prb/abstract/10.1103/sbph-6nd7",
+   "k": [
+    "Bound state in the continuum",
+    "Pyrochlore lattice",
+    "Topological insulator"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "非エルミート表皮効果",
+   "t": "2段階クエンチで一般化ブリルアン領域を切り替える非エルミートSSH鎖",
+   "orig": "Floquet engineering of generalized Brillouin zones in non-Hermitian Su-Schrieffer-Heeger chains",
+   "s": "それぞれは実スペクトルをもつ準エルミートな非エルミートSSHハミルトニアンを交互に働かせる2段階クエンチで、Floquetのバルク表皮集積が生じることを示した。駆動周期だけで一般化ブリルアン領域が一方向型から双極型へ変わり、周期境界条件では乗数平面での点ギャップ巻き数も評価した。",
+   "src": "Phys. Rev. Research",
+   "issue": "12月 掲載",
+   "d": "2026-12-21",
+   "url": "https://journals.aps.org/prresearch/abstract/10.1103/8gqj-9brm",
+   "k": [
+    "Non-Hermitian skin effect",
+    "Su–Schrieffer–Heeger model",
+    "Floquet theory"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "プラズモニクス・トポロジー",
+   "t": "基板との相互作用でプラズモニックSSH鎖のトポロジーを変える",
+   "orig": "Substrate-driven topological engineering in plasmonic Su-Schrieffer-Heeger chains",
+   "s": "プラズモニックSSH鎖では、長距離の面内モードが基板由来の双極子バンドと混成し、短距離結合はブリルアン領域端でバンドの接触と反転を起こしてZak位相を変えることを示した。後者により、孤立鎖ではトポロジカルに自明な条件でも端に局在するモードが現れる。鎖と基板の距離・二量化・乱れの影響や、近接場熱輻射とLDOSへの効果も調べた。",
+   "src": "Phys. Rev. B",
+   "issue": "12月 掲載",
+   "d": "2026-12-22",
+   "url": "https://journals.aps.org/prb/abstract/10.1103/zbnd-tmfv",
+   "k": [
+    "Su–Schrieffer–Heeger model",
+    "Plasmon",
+    "Berry connection and curvature",
+    "Near-field radiative heat transfer"
+   ]
+  },
   {
    "rel": 2,
    "kind": "非エルミート光学",
@@ -81,6 +130,54 @@
     "Quasinormal mode",
     "Perfectly matched layer",
     "Optical resonator"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "人工波動系（マグノン-フォノン）",
+   "t": "磁場で調整できる無反射状態と例外点：マグノン-フォノン結合デバイス",
+   "orig": "Magnetic control of reflectionless states and an intrinsic-mode exceptional point in a magnon-phonon coupling system",
+   "s": "チップ上のFeGaB/32° YX-LiNbO3ヘテロ構造でマグノンとフォノンを結合させ、磁場で調整できる無反射状態と例外点を実現した。入出力理論により、無反射状態はマグノンが調整するフォノンの反共鳴に由来し、ほぼゼロの反射と2πの位相特異点を生むことを示した。磁場の向きで結合強度とEPの間隔を連続的に変えられる。",
+   "src": "Phys. Rev. B",
+   "issue": "12月 掲載",
+   "d": "2026-12-22",
+   "url": "https://journals.aps.org/prb/abstract/10.1103/p7f3-49yw",
+   "k": [
+    "Exceptional point",
+    "Magnon",
+    "Surface acoustic wave"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "原子-光子相互作用",
+   "t": "リュードベリ原子とポラリトンの相互作用：例外点から高速読み出しまで",
+   "orig": "Controlling Rydberg Atom-Polariton Interactions: From Exceptional Points to Fast Readout",
+   "s": "原子集団中のポラリトンと隣の1個のリュードベリ原子の相互作用を実験で調べ、透過で区別できるブロッケード・コヒーレント交換・確率的ホッピングの3領域を見いだした。理論ではブロッケードから交換への移り変わりが例外点を通ることを示し、高速で非破壊な原子状態の読み出しを原理実証した。",
+   "src": "Phys. Rev. X 16, 041080",
+   "issue": "12月 掲載",
+   "d": "2026-12-22",
+   "url": "https://journals.aps.org/prx/abstract/10.1103/bm5h-5jpx",
+   "k": [
+    "Rydberg atom",
+    "Polariton",
+    "Exceptional point"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "フーリエ光学・光計算",
+   "t": "フーリエ面の薄い透過素子で長距離スピン・ハミルトニアンを光で評価",
+   "orig": "Momentum-space planar optical operators for long-range spin Hamiltonians",
+   "s": "フーリエ面に置いたサブ波長厚の透過素子に相互作用カーネルを書き込み、スペクトル重み付けと全パワー検出で、密な長距離スピン・ハミルトニアンの2次形式を1つの光信号として求める構成を示した。フラストレートした系や全結合系で測ったエネルギーは数値計算とよく一致し、アニーリングで規格化解品質99.9%の低エネルギー配置に達した。",
+   "src": "Phys. Rev. Applied",
+   "issue": "12月 掲載",
+   "d": "2026-12-22",
+   "url": "https://journals.aps.org/prapplied/abstract/10.1103/xrrx-m3pm",
+   "k": [
+    "Fourier optics",
+    "Ising model",
+    "Optical computing"
    ]
   },
   {
@@ -340,13 +437,6 @@
     "Phononic crystal",
     "Acoustic metamaterial"
    ]
-  }
- ],
- "gaps": [
-  {
-   "period": "2026-12-15〜2026-12-20",
-   "what": "PRX・PRX Quantum・PRA・PRB・PR Research・PR Applied の関心に近い論文（PRA 114, 063513 は回収済み。候補 PR Applied 10.1103/1dn6-s63c、PRB 10.1103/2xyj-7c5b・z512-pk8z・pzr5-f3ps・cgdp-kn75 は掲載日未確認）",
-   "reason": "journals.aps.org の一覧は古い保存版か client_error、論文ページは一部しか読めず、日付つきで最近の論文を網羅できない（2026-12-21 確認）"
   }
  ]
 }

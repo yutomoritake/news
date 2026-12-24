@@ -1,7 +1,7 @@
 {
  "tab": "reviews",
- "updatedAt": "2026-12-23T16:53:44+09:00",
- "latest": "2026-12-21",
+ "updatedAt": "2026-12-24T14:30:12+09:00",
+ "latest": "2026-12-22",
  "items": [
   {
    "rel": 1,
@@ -17,6 +17,21 @@
     "Quantum computing",
     "Quantum network",
     "Transducer"
+   ]
+  },
+  {
+   "kind": "原子核時計",
+   "t": "Colloquium：原子核時計",
+   "orig": "Colloquium: Nuclear clocks",
+   "s": "既知の原子核励起状態で最もエネルギーの低いTh-229アイソマーは卓上レーザーで励起でき、イオントラップや固体中での光時計の候補になる。直接レーザー励起の進展を受けて、物理、時計の系統誤差、約半世紀の研究を概観し、基礎定数の変化への感度も論じるColloquium。",
+   "src": "Reviews of Modern Physics · Colloquium",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-22",
+   "url": "https://journals.aps.org/rmp/abstract/10.1103/81r5-4m8b",
+   "k": [
+    "Nuclear clock",
+    "Thorium-229",
+    "Atomic clock"
    ]
   },
   {
