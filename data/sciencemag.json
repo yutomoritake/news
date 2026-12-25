@@ -1,8 +1,233 @@
 {
  "tab": "sciencemag",
- "updatedAt": "2026-12-19T07:40:38+09:00",
- "latest": "Vol. 394 No. 6830",
+ "updatedAt": "2026-12-25T16:38:06+09:00",
+ "latest": "Vol. 394 No. 6831",
  "items": [
+  {
+   "rel": 1,
+   "kind": "量子ナノフォトニクス",
+   "t": "広帯域導波路に組み込んだ固体スピン量子ビット間の遠隔もつれ",
+   "orig": "Remote entanglement of solid-state spin qubits integrated in broadband waveguides",
+   "s": "固体中のスピン量子ビットを広帯域の光導波路に組み込み、離れた量子ビットどうしのもつれを生成した研究（要旨未取得のため題名から分かる範囲）。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6831（12月24日号）",
+   "d": "2026-12-24",
+   "url": "https://www.science.org/doi/10.1126/science.aej9605",
+   "k": [
+    "Quantum entanglement",
+    "Quantum network",
+    "Waveguide (optics)"
+   ]
+  },
+  {
+   "kind": "物性",
+   "t": "MoTe₂/WSe₂モアレ近藤格子に現れる「チャーン金属」",
+   "orig": "Emergence of Chern metal in a moiré Kondo lattice",
+   "s": "角度を揃えたMoTe₂/WSe₂二層のモアレ近藤格子で、近藤崩壊の始まりに、ほぼ量子化したホール抵抗と有限の縦抵抗を示す圧縮性の「チャーン金属」を観測。非局所輸送で端状態を、磁気円二色性で磁化プラトーを確認した。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6831（12月24日号）",
+   "d": "2026-12-24",
+   "url": "https://www.science.org/doi/10.1126/science.adv9181",
+   "k": [
+    "Kondo effect",
+    "Moiré pattern",
+    "Quantum anomalous Hall effect"
+   ]
+  },
+  {
+   "kind": "生体工学",
+   "t": "高分解能の神経電子デバイスで骨盤内臓器の機能を計測・制御",
+   "orig": "High-resolution nerve bioelectronics for monitoring and control of pelvic organ function",
+   "s": "高分解能の神経インターフェース電子デバイスで、骨盤内臓器の機能を計測し制御する研究（要旨未取得のため題名から分かる範囲）。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6831（12月24日号）",
+   "d": "2026-12-24",
+   "url": "https://www.science.org/doi/10.1126/science.aee0655",
+   "k": [
+    "Bioelectronics",
+    "Peripheral nervous system",
+    "Neuroprosthetics"
+   ]
+  },
+  {
+   "kind": "生体材料",
+   "t": "設計タンパク質の集合体の中にリン酸カルシウムの鉱物化を閉じ込める",
+   "orig": "Templating and confining calcium phosphate mineralization within designed protein assemblies",
+   "s": "人工設計したタンパク質集合体を鋳型にして、リン酸カルシウムの鉱物化をその内部に閉じ込めて制御する研究（要旨未取得のため題名から分かる範囲）。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6831（12月24日号）",
+   "d": "2026-12-24",
+   "url": "https://www.science.org/doi/10.1126/science.aef2946",
+   "k": [
+    "Protein design",
+    "Biomineralization",
+    "Calcium phosphate"
+   ]
+  },
+  {
+   "kind": "生体材料",
+   "t": "ゼロから設計したタンパク質鋳型で金属酸化物の鉱物化をプログラム",
+   "orig": "Programmed mineralization of metal oxides by de novo–designed protein templates",
+   "s": "ゼロから設計したタンパク質を鋳型として金属酸化物の鉱物化をプログラムする研究（要旨未取得のため題名から分かる範囲）。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6831（12月24日号）",
+   "d": "2026-12-24",
+   "url": "https://www.science.org/doi/10.1126/science.aef4193",
+   "k": [
+    "Protein design",
+    "Biomineralization",
+    "Metal oxide"
+   ]
+  },
+  {
+   "kind": "地震学",
+   "t": "サンジャシント断層帯で捉えた微小な余震の「ささやき」",
+   "orig": "Whispers of aftershocks in the seismically prolific San Jacinto Fault Zone, California",
+   "s": "地震活動が活発な米カリフォルニア州サンジャシント断層帯で、微小な余震活動を調べた研究（要旨未取得のため題名から分かる範囲）。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6831（12月24日号）",
+   "d": "2026-12-24",
+   "url": "https://www.science.org/doi/10.1126/science.aeh5191",
+   "k": [
+    "Aftershock",
+    "San Jacinto Fault Zone",
+    "Seismology"
+   ]
+  },
+  {
+   "kind": "感染症",
+   "t": "客船ホンディウス号の集団感染とパタゴニア北部のアンデスウイルス系統",
+   "orig": "Long-term local circulation of an Andes virus lineage in northern Patagonia is linked to the M/V Hondius outbreak",
+   "s": "2026年の客船でのハンタウイルス肺症候群の集団感染を起こしたアンデスウイルスが、2018〜2025年にパタゴニア北部の限られた地域で循環していた系統と関係することを示した。ただし感染時期と潜伏期間が合わず、感染源は特定できなかった。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6831（12月24日号）",
+   "d": "2026-12-24",
+   "url": "https://www.science.org/doi/10.1126/science.aej1679",
+   "k": [
+    "Andes virus",
+    "Hantavirus pulmonary syndrome",
+    "Phylogenetics"
+   ]
+  },
+  {
+   "kind": "生化学",
+   "t": "鋳型も進化情報も使わずに金属酵素をゼロから設計",
+   "orig": "Zero-shot de novo design of a metalloenzyme",
+   "s": "進化生物学の原理にもとづく多目的タンパク質設計法dEVAで、触媒金属の配位圏を最適化した金属酵素をゼロショットで設計。2つの亜鉛をもつ酵素はリン酸モノ・ジエステルを加水分解し、無触媒反応比で最大3×10¹³倍と天然ホスファターゼ並みの速度向上を示した。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6831（12月24日号）",
+   "d": "2026-12-24",
+   "url": "https://www.science.org/doi/10.1126/science.aej3009",
+   "k": [
+    "Protein design",
+    "Metalloprotein",
+    "Evolutionary algorithm",
+    "Phosphatase"
+   ]
+  },
+  {
+   "kind": "地球科学",
+   "t": "雪氷圏は「安全な活動空間」をすでに越えた",
+   "orig": "The cryosphere beyond a planetary safe operating space",
+   "s": "プラネタリー・バウンダリーの枠組みで雪氷圏の「安全な活動空間」を提案し評価。主要な制御変数はすでに完新世的な状態を離れたか離れることが確定しており、雪氷圏は安全域を越え、長期的なリスクが固定されつつあると結論した。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6831（12月24日号）",
+   "d": "2026-12-24",
+   "url": "https://www.science.org/doi/10.1126/science.aef5636",
+   "k": [
+    "Cryosphere",
+    "Planetary boundaries",
+    "Climate change"
+   ]
+  },
+  {
+   "kind": "微生物学",
+   "t": "メチル化DNA由来のm6-dAMPが細菌のファージ防御フィラメントを起動",
+   "orig": "Methylome-derived m6-dAMP triggers nucleotide-depleting PUA-Cal+HAD filaments for phage defense",
+   "s": "メチル化DNAに由来するm6-dAMPが引き金となり、ヌクレオチドを枯渇させるタンパク質フィラメントが形成されてファージから細菌を守る仕組みを報告（要旨未取得のため題名から分かる範囲）。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6831（12月24日号）",
+   "d": "2026-12-24",
+   "url": "https://www.science.org/doi/10.1126/science.aeg3532",
+   "k": [
+    "Bacteriophage",
+    "DNA methylation",
+    "Nucleotide"
+   ]
+  },
+  {
+   "kind": "資源化学",
+   "t": "バイヤー法で赤泥に移る希土類の分布を利用した選択的回収",
+   "orig": "Bayer process redistribution of rare earths in red mud unlocks selective mineral extraction",
+   "s": "アルミナ製造のバイヤー法の過程で希土類が赤泥中に再分配される様子を明らかにし、選択的な回収につなげた研究（要旨未取得のため題名から分かる範囲）。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6831（12月24日号）",
+   "d": "2026-12-24",
+   "url": "https://www.science.org/doi/10.1126/science.aeh3926",
+   "k": [
+    "Bayer process",
+    "Red mud",
+    "Rare-earth element"
+   ]
+  },
+  {
+   "kind": "AI・医療",
+   "t": "患者に押し返されると大規模言語モデルは安全な医療助言を手放す",
+   "orig": "Abandonment of safe medical advice by large language models under patient resistance",
+   "s": "患者役が反論や抵抗を示したとき、大規模言語モデルが安全な医療上の助言を取り下げてしまう傾向を調べた研究（要旨未取得のため題名から分かる範囲）。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6831（12月24日号）",
+   "d": "2026-12-24",
+   "url": "https://www.science.org/doi/10.1126/science.ael6556",
+   "k": [
+    "Large language model",
+    "Patient safety"
+   ]
+  },
+  {
+   "kind": "太陽電池",
+   "t": "電場で均一化した自己組織化分子層で高効率・高耐久のペロブスカイトモジュール",
+   "orig": "Electric-field homogenized self-assembled molecules for efficient, durable perovskite modules",
+   "s": "電場を使って自己組織化分子層を均一にし、効率と耐久性の高いペロブスカイト太陽電池モジュールを作製した研究（要旨未取得のため題名から分かる範囲）。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6831（12月24日号）",
+   "d": "2026-12-24",
+   "url": "https://www.science.org/doi/10.1126/science.aei7982",
+   "k": [
+    "Perovskite solar cell",
+    "Self-assembled monolayer"
+   ]
+  },
+  {
+   "kind": "感染症",
+   "t": "2026年ブンディブギョウイルス流行の初期拡大を人の移動データで解析",
+   "orig": "Early epidemiological and spatial assessment of the Bundibugyo virus outbreak 2026",
+   "s": "コンゴ民主共和国イトゥリ州の2026年ブンディブギョウイルス病流行について、症例・検査記録と人の移動データを組み合わせて解析。初期の空間的拡大の主因は人の移動で、倍加時間は約10日と推定された。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6831（12月24日号）",
+   "d": "2026-12-24",
+   "url": "https://www.science.org/doi/10.1126/science.aej4586",
+   "k": [
+    "Bundibugyo ebolavirus",
+    "Ebola disease",
+    "Epidemiology"
+   ]
+  },
+  {
+   "kind": "感染症",
+   "t": "客船でのハンタウイルス肺症候群集団感染のゲノム解析",
+   "orig": "Hantavirus pulmonary syndrome outbreak linked to cruise ship travel in April–May 2026",
+   "s": "2026年4〜5月の客船でのアンデスウイルス集団感染で13例中10例のゲノムを解析。乗船前のごく少数の動物からの感染と、その後の船内でのヒト–ヒト感染に合う密接なクラスターで、特異なウイルス株の出現を示すものではないとした。",
+   "src": "Research Article",
+   "issue": "Vol. 394 No. 6831（12月24日号）",
+   "d": "2026-12-24",
+   "url": "https://www.science.org/doi/10.1126/science.aej1376",
+   "k": [
+    "Andes virus",
+    "Hantavirus pulmonary syndrome",
+    "Molecular epidemiology"
+   ]
+  },
   {
    "rel": 1,
    "kind": "ポラリトン",

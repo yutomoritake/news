@@ -1,6 +1,6 @@
 {
  "tab": "others",
- "updatedAt": "2026-12-24T16:47:06+09:00",
+ "updatedAt": "2026-12-25T16:38:06+09:00",
  "latest": "2027-01-01",
  "items": [
   {
@@ -20,6 +20,72 @@
    "url": "https://doi.org/10.1364/PRJ.586160"
   },
   {
+   "rel": 1,
+   "kind": "プラズモニクス",
+   "t": "GaSb上のアルミニウム・プラズモニックナノ構造による短波長赤外フィルタ",
+   "orig": "Aluminum-based plasmonic nanostructures on GaSb for short-wavelength infrared filtering applications",
+   "s": "CMOSプロセスと相性がよく低コストなアルミニウムのプラズモニックナノ構造をGaSb上に作製し、赤外域の波長フィルタとして用いる研究（要旨未取得のため題名とフィードの説明から分かる範囲）。",
+   "src": "Optics Letters 52(1), 205–208",
+   "issue": "12月24日 掲載",
+   "d": "2026-12-24",
+   "url": "https://doi.org/10.1364/OL.623373",
+   "k": [
+    "Surface plasmon",
+    "Gallium antimonide",
+    "Optical filter"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "メタサーフェス・熱放射",
+   "t": "幾何学的位相を設計した金属メタサーフェスで広帯域のスピン選択熱放射",
+   "orig": "Spin Thermal Emission of Metal Metasurface: From Rashba‐Like Spin Splitting to Tailored Broadband Spin Selection",
+   "s": "回転する半波長板配列が示すラシュバ様のスピン分裂放射の予測をもとに、同一平面のアキラル素子で伝搬位相と幾何学的位相を独立に設計した金属メタサーフェスを作製。右円偏光成分だけを表面プラズモンに結合させ、広帯域のスピン選択的熱放射を実証し、波長をスピン軌道運動量整合条件から予測できることを示した。",
+   "src": "Advanced Functional Materials, e80423",
+   "issue": "12月23日 掲載",
+   "d": "2026-12-23",
+   "url": "https://doi.org/10.1002/adfm.80423",
+   "k": [
+    "Thermal radiation",
+    "Metasurface",
+    "Pancharatnam–Berry phase",
+    "Surface plasmon polariton"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "準固有モード",
+   "t": "準固有モードの複素周波数の軌跡を「感度の流れ」として積分する摂動論",
+   "orig": "Complex-sensitivity flow for finite perturbations of non-Hermitian photonic resonances",
+   "s": "開放系の準固有モード（QNM）を連続追跡し、一般化マクスウェル固有値問題の微分から複素固有周波数の局所感度をQNMの重なりで表す「感度フロー」を定式化。非対称二重スプリットリングのテラヘルツ共振器で、2次係数の大きさを0.6%以内・位相を0.04°以内で再現し、固定場の2次近似（5〜28%）を大きく上回った。",
+   "src": "Communications in Theoretical Physics 79, 025502",
+   "issue": "12月23日 掲載",
+   "d": "2026-12-23",
+   "url": "https://doi.org/10.1088/1572-9494/aec7ad",
+   "k": [
+    "Quasinormal mode",
+    "Perturbation theory",
+    "Split-ring resonator",
+    "Non-Hermitian quantum mechanics"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "準固有モード",
+   "t": "光円錐で制御する黒リン吸収体の混成準固有モードの放射漏れ",
+   "orig": "Light-cone-controlled radiative leakage of hybridized quasi-normal modes in black phosphorus absorbers",
+   "s": "黒リンを用いた吸収体で、混成した準固有モードの放射漏れを光円錐との関係で制御する研究（要旨未取得のため題名から分かる範囲）。",
+   "src": "Optics Letters",
+   "issue": "12月23日 掲載",
+   "d": "2026-12-23",
+   "url": "https://doi.org/10.1364/ol.625933",
+   "k": [
+    "Quasinormal mode",
+    "Phosphorene",
+    "Light cone"
+   ]
+  },
+  {
    "rel": 2,
    "kind": "非エルミート光学・メタサーフェス",
    "t": "ゼロ固有値の例外点で高次元のトポロジカルなベクトル波面変調",
@@ -35,6 +101,56 @@
    "issue": "12月23日 掲載",
    "d": "2026-12-23",
    "url": "https://doi.org/10.1364/PRJ.614391"
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "一般化格子メタサーフェスで単発フルストークス偏光撮像とエッジ強調",
+   "orig": "Generalized-Lattice Metasurfaces for Single-Shot Full-Stokes Polarization and Edge-Enhanced Imaging",
+   "s": "一般化した格子配置のメタサーフェスで、1回の撮影による全ストークスパラメータの偏光イメージングとエッジ強調イメージングを行う研究（要旨未取得のため題名から分かる範囲）。",
+   "src": "Photonics Research",
+   "issue": "12月23日 掲載",
+   "d": "2026-12-23",
+   "url": "https://doi.org/10.1364/prj.620401",
+   "k": [
+    "Metasurface",
+    "Stokes parameters",
+    "Polarimetry",
+    "Edge detection"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "面発光メタサーフェスレーザーの2波長帯高Qレーザーモード制御",
+   "orig": "Dual-band high-Q lasing mode control of surface-emitting metasurface lasers",
+   "s": "面発光型のメタサーフェスレーザーで、2つの波長帯の高Qレージングモードを制御する研究（要旨未取得のため題名から分かる範囲）。",
+   "src": "Photonics Research",
+   "issue": "12月23日 掲載",
+   "d": "2026-12-23",
+   "url": "https://doi.org/10.1364/prj.623842",
+   "k": [
+    "Metasurface",
+    "Laser",
+    "Q factor"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "構造化光",
+   "t": "放物面鏡集光でオフアクシス渦ビームが切り替える3次元スピン密度特異点",
+   "orig": "Topological switches of 3D spin density singularities via beams carrying an off-axis vortex in a parabolic mirror focusing system",
+   "s": "軸からずらした光渦をもつビームを高NAの放物面鏡で集光すると、横方向のスピン角運動量をもつ「光の車輪」状態が生じることを計算で示した。ずれ量と半開口角が焦点面のスピン密度特異点の生成・合体・対消滅を制御し、全トポロジカル電荷は保存される。",
+   "src": "Journal of Optics",
+   "issue": "12月23日 掲載",
+   "d": "2026-12-23",
+   "url": "https://doi.org/10.1088/2040-8986/aed2ce",
+   "k": [
+    "Optical vortex",
+    "Spin angular momentum of light",
+    "Singular optics",
+    "Parabolic reflector"
+   ]
   },
   {
    "rel": 1,
@@ -86,6 +202,38 @@
   },
   {
    "rel": 1,
+   "kind": "非線形光学",
+   "t": "薄膜PPLNの「虹色」非線形回折で変換効率と帯域を両立",
+   "orig": "Breaking the Efficiency‐Bandwidth Trade‐Off of Nonlinear Metasurfaces via Rainbow Nonlinear Diffraction",
+   "s": "サブミクロン厚の薄膜周期分極反転LiNbO₃で広帯域の非線形ラマン・ナス回折を起こし、450〜688 nmにわたる連続した第2高調波を発生。0次の絶対変換効率4.06×10⁻³と広い角度許容を両立し、分域壁による非線形性の増強が寄与するとした。",
+   "src": "Small, e76903",
+   "issue": "12月22日 掲載",
+   "d": "2026-12-22",
+   "url": "https://doi.org/10.1002/smll.76903",
+   "k": [
+    "Second-harmonic generation",
+    "Lithium niobate",
+    "Diffraction"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "近接場顕微鏡",
+   "t": "AFM像から地形に相関したs-SNOMコントラストを推定",
+   "orig": "Topography-correlated synthetic s-SNOM contrast inferred from AFM data",
+   "s": "敵対的生成モデルと拡散モデルでAFM像からハーモニクスごとのs-SNOM振幅像を合成し、対データで学習した拡散モデルが最も忠実であることを確認。あわせて探針運動と近接場散乱の変調を結ぶ解析模型を示し、地形由来のコントラスト成分を計算で見積もる道を示した。",
+   "src": "PhotoniX 7, 78",
+   "issue": "12月22日 掲載",
+   "d": "2026-12-22",
+   "url": "https://doi.org/10.1186/s43074-026-00293-9",
+   "k": [
+    "Near-field scanning optical microscope",
+    "Atomic force microscopy",
+    "Diffusion model"
+   ]
+  },
+  {
+   "rel": 1,
    "kind": "非エルミート・トポロジー",
    "t": "薄膜X線共振器で非エルミートSSH模型を実現し端状態を見る",
    "orig": "Exploring topological effects in thin-film X-ray cavities",
@@ -130,6 +278,23 @@
     "Bound state in the continuum",
     "Toroidal moment",
     "Metasurface"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "プラズモニクス",
+   "t": "単結晶Auナノピラー配列でMoSe₂原子層の第2高調波を96倍に増強",
+   "orig": "Strong second harmonic enhancement of atomic-layer molybdenum diselenide integrated with a single-crystal Au nanopillar array",
+   "s": "波長740 nmにプラズモン共鳴をもつ単結晶Auナノピラー配列にMoSe₂原子層を載せ、表面プラズモンと励起子の中間的な結合を確認。両共鳴の寄与でSHG強度が96倍に増強された。",
+   "src": "Optics Letters 52(1), 129–132",
+   "issue": "12月21日 掲載",
+   "d": "2026-12-21",
+   "url": "https://doi.org/10.1364/OL.621068",
+   "k": [
+    "Second-harmonic generation",
+    "Molybdenum diselenide",
+    "Surface plasmon",
+    "Exciton"
    ]
   },
   {
@@ -284,6 +449,23 @@
     "Fano resonance",
     "Surface plasmon",
     "Dephasing"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス・非線形光学",
+   "t": "AlInPスラブ導波路上の金ナノディスク・メタサーフェスで二重共鳴SHG増強",
+   "orig": "Doubly resonant enhancement of second-harmonic generation with in-plane phase matching in plasmonic metasurfaces on an AlInP slab waveguide",
+   "s": "低損失なAlInPスラブ導波路上に金ナノディスク配列を載せたハイブリッドメタサーフェスで、Q値400〜900超の導波モード共鳴を観測。周波数・運動量分解測定により、面内位相整合した二重共鳴条件でSHGが約2桁増強されることを示し、空間的なモード重なりが鍵とした。",
+   "src": "Nanoscale Advances",
+   "issue": "1月1日 掲載",
+   "d": "2027-01-01",
+   "url": "https://doi.org/10.1039/d6na00596a",
+   "k": [
+    "Second-harmonic generation",
+    "Guided-mode resonance",
+    "Metasurface",
+    "Nonlinear optics"
    ]
   },
   {

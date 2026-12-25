@@ -1,8 +1,25 @@
 {
  "tab": "optj",
- "updatedAt": "2026-12-22T16:34:41+09:00",
- "latest": "2026-12-20",
+ "updatedAt": "2026-12-25T16:38:06+09:00",
+ "latest": "2026-12-22",
  "items": [
+  {
+   "rel": 2,
+   "kind": "プラズモニクス",
+   "t": "フーリエ面のRGB画像1枚から単一ナノ共振器の散乱スペクトルを推定",
+   "orig": "Momentum‐Space Encoding of Plasmonic Spectra in Single Nanocavities",
+   "s": "金のナノ粒子オンミラー構造1万2千個以上の実測データで深層学習モデルを訓練し、単発のRGBフーリエ面（運動量空間）画像から共鳴波長・ピーク強度・Q値や全散乱スペクトルを再構成。暗視野像と組み合わせると精度がさらに上がることを示した。",
+   "src": "Nanophotonics 15(24), e70371",
+   "issue": "12月 掲載",
+   "d": "2026-12-22",
+   "url": "https://doi.org/10.1002/nap2.70371",
+   "k": [
+    "Fourier optics",
+    "Surface plasmon",
+    "Nanoparticle",
+    "Deep learning"
+   ]
+  },
   {
    "rel": 2,
    "kind": "フォトニック結晶・BIC",
@@ -52,6 +69,38 @@
     "Fabry–Pérot interferometer",
     "Q factor",
     "Coupled mode theory"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "トポロジカルフォトニクス",
+   "t": "薄膜LiTaO₃のトポロジカル界面状態で超小型・高耐電力の音響光学変調器",
+   "orig": "High‐Power‐Handling Ultra‐Compact Acousto‐Optic Modulators Using One‐Dimensional Topological Interface States on Thin‐Film Lithium Tantalate",
+   "s": "薄膜タンタル酸リチウム上で1次元トポロジカル界面状態に光を強く閉じ込め、130×120 µm²の超小型音響光学変調器を実証。半波長電圧長積0.491 V·cm、オンチップ光パワー28 dBm（約631 mW）での安定動作を示した。",
+   "src": "Laser & Photonics Reviews, e72383",
+   "issue": "12月 掲載",
+   "d": "2026-12-21",
+   "url": "https://doi.org/10.1002/lpor.72383",
+   "k": [
+    "Acousto-optic modulator",
+    "Lithium tantalate",
+    "Photonic integrated circuit"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "メタサーフェスのベクトル構造化照明で単発の超解像顕微鏡",
+   "orig": "Single‐Shot Super‐Resolution Imaging Enabled by Metasurface‐Based Vectorial Light Illumination",
+   "s": "メタサーフェスでベクトル構造化照明をつくり、位相をずらした複数の縞パターンを1回の露光で同時に取得する構造化照明顕微鏡を提案。回折限界を超える分解能を実験で示した。",
+   "src": "Laser & Photonics Reviews, e72388",
+   "issue": "12月 掲載",
+   "d": "2026-12-21",
+   "url": "https://doi.org/10.1002/lpor.72388",
+   "k": [
+    "Structured illumination microscopy",
+    "Metasurface",
+    "Super-resolution microscopy"
    ]
   },
   {

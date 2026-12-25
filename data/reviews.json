@@ -1,7 +1,7 @@
 {
  "tab": "reviews",
- "updatedAt": "2026-12-24T14:30:12+09:00",
- "latest": "2026-12-22",
+ "updatedAt": "2026-12-25T16:38:06+09:00",
+ "latest": "2026-12-24",
  "items": [
   {
    "rel": 1,
@@ -17,6 +17,50 @@
     "Quantum computing",
     "Quantum network",
     "Transducer"
+   ]
+  },
+  {
+   "kind": "中赤外フォトニクス",
+   "t": "中赤外半導体フォトニクスのロードマップ",
+   "orig": "Midinfrared semiconductor photonics: roadmap",
+   "s": "おおむね波長3 µm以上の中赤外域で動作する半導体フォトニクスデバイスについて、多数の研究者が現状と課題をまとめたロードマップ（要旨は冒頭のみ取得）。",
+   "src": "Advances in Optics and Photonics 18(4), 896–1243（Roadmap）",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-24",
+   "url": "https://opg.optica.org/aop/abstract.cfm?uri=aop-18-4-896",
+   "k": [
+    "Infrared",
+    "Quantum cascade laser",
+    "Infrared detector"
+   ]
+  },
+  {
+   "kind": "素粒子物理",
+   "t": "自然さと階層性問題のレビュー",
+   "orig": "Naturalness and the hierarchy problems",
+   "s": "素粒子物理における「自然さ」の考え方と階層性問題を論じたレビュー（要旨未取得のため題名から分かる範囲）。",
+   "src": "Reviews of Modern Physics · Review",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-22",
+   "url": "https://journals.aps.org/rmp/abstract/10.1103/h7xp-2h5l",
+   "k": [
+    "Naturalness (physics)",
+    "Hierarchy problem"
+   ]
+  },
+  {
+   "kind": "核融合",
+   "t": "欧州トカマクJETの物理と工学",
+   "orig": "Physics and engineering at JET",
+   "s": "欧州のトカマク型核融合実験装置JETで得られた物理と工学の成果をまとめたレビュー（要旨未取得のため題名から分かる範囲）。",
+   "src": "Reviews of Modern Physics · Review",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-22",
+   "url": "https://journals.aps.org/rmp/abstract/10.1103/336p-jhp6",
+   "k": [
+    "Joint European Torus",
+    "Tokamak",
+    "Fusion power"
    ]
   },
   {

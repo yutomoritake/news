@@ -1,8 +1,158 @@
 {
  "tab": "arxiv",
- "updatedAt": "2026-12-24T16:47:06+09:00",
- "latest": "2026-12-24",
+ "updatedAt": "2026-12-25T16:38:06+09:00",
+ "latest": "2026-12-25",
  "items": [
+  {
+   "rel": 2,
+   "kind": "BIC・キラル光学",
+   "t": "BICの放射ゼロを設計し運動量にロックした円偏光発光を最大化",
+   "orig": "Maximal Chiral Radiation Engineering with Bound States in the Continuum and Momentum-Locked Valley Emission",
+   "s": "親BICの放射ゼロと、運動量・非対称性に依存する漏れ則にもとづく対称性ベースの解析的逆設計を構築。3次元ナノらせん開口をもつ銀メタサーフェスでTE/TM共通極の放射を実現し、角度分解分光と多モードハミルトニアンで検証。単層WS₂のA励起子と合わせ、局所非対称度が理論上限2に迫る運動量ロックの円偏光発光を得た。",
+   "src": "physics.optics · new",
+   "issue": "12月25日 の新着",
+   "d": "2026-12-25",
+   "url": "https://arxiv.org/abs/2612.40808",
+   "k": [
+    "Bound state in the continuum",
+    "Circular polarization",
+    "Metasurface",
+    "Tungsten disulfide"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "キラル・メタサーフェス",
+   "t": "アキラルなSiメタサーフェスで円偏光発光のキラル輝度を5.5倍に",
+   "orig": "Chiral brightness enhancement of circularly polarized luminescence by silicon metasurfaces",
+   "s": "キラルなユウロピウム錯体の薄膜をアキラルなSiメタサーフェスに載せ、2つの光弾性変調器と時間タグ付き単一光子検出によるフルストークス偏光顕微鏡で円偏光発光を測定。キラル輝度は最大5.5倍に増え、偏光分解の後焦点面イメージングから、発光を狭い角度円錐に集めると構造由来の外因性円偏光を避けられることを示した。",
+   "src": "physics.optics · new",
+   "issue": "12月25日 の新着",
+   "d": "2026-12-25",
+   "url": "https://arxiv.org/abs/2612.40140",
+   "k": [
+    "Circularly polarized luminescence",
+    "Metasurface",
+    "Stokes parameters",
+    "Chirality (chemistry)"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "フォトニック結晶",
+   "t": "2枚のPhCスラブのねじれ角を連続に変えるモアレフォトニクス",
+   "orig": "Continuous twist engineering of moiré photonic bilayers",
+   "s": "2枚のフォトニック結晶スラブを接触させ、相対ねじれ角を連続的に変えながら反射スペクトルをその場測定。共鳴の分散・交差・再編を運動量折り返し模型で説明し、複数のモアレ逆格子殻の寄与を特定した。整列付近では、横ずれで活性化する準BICと整合する位置依存の応答が現れた。",
+   "src": "physics.optics · cross",
+   "issue": "12月25日 の新着",
+   "d": "2026-12-25",
+   "url": "https://arxiv.org/abs/2612.40801",
+   "k": [
+    "Photonic crystal",
+    "Moiré pattern",
+    "Bound state in the continuum"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "非エルミート光学",
+   "t": "光時間結晶で高次EPに合流する時間的完全吸収と位相の巻き数",
+   "orig": "High-order exceptional points and the topology of temporal coherent perfect absorption",
+   "s": "光時間結晶の運動量バンドギャップ内で、時間的なコヒーレント完全吸収（CPA）状態が2次・3次の例外点で合流することを理論的に示した。Floquet成長率が最大の波数で3つのCPA状態が合流し、CPAの維持に必要な相対位相は3次EPのスペクトル電荷ν₃で決まる巻き数ν_φ=−2ν₃で2回巻く。",
+   "src": "physics.optics · 改訂版",
+   "issue": "12月25日 の新着",
+   "d": "2026-12-25",
+   "url": "https://arxiv.org/abs/2607.14912",
+   "k": [
+    "Exceptional point",
+    "Time crystal",
+    "Coherent perfect absorber",
+    "Winding number"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "ポラリトン・BIC",
+   "t": "宙吊りSiNxフォトニック結晶で単層WS₂の室温励起子ポラリトン",
+   "orig": "Room temperature exciton polaritons in monolayer WS2 with suspended SiNx photonic crystal",
+   "s": "サブ波長厚の宙吊り1次元SiNxフォトニック結晶共振器（Γ点のBICモードで理論Q値が非常に高い）に単層WS₂を載せ、室温で強結合を実現。PLの分散と反交差から、ラビ分裂34.6 meVのポラリトンを確認した。",
+   "src": "physics.optics · new",
+   "issue": "12月25日 の新着",
+   "d": "2026-12-25",
+   "url": "https://arxiv.org/abs/2612.40496",
+   "k": [
+    "Exciton-polariton",
+    "Photonic crystal",
+    "Bound state in the continuum",
+    "Tungsten disulfide"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "フォトニック結晶",
+   "t": "屈折率1.444のシリカガラスでも完全フォトニックバンドギャップ",
+   "orig": "Complete photonic band gap in silica glass",
+   "s": "シリカガラス（n=1.444）と空気のフォトニック結晶で周波数幅0.31%の完全バンドギャップを計算し、n=1.40でもギャップが残ることを示した。大きな単位胞内の多数の弱いブラッグ格子が全方向を遮る。弱いコントラストではギャップ幅がおおむねコントラストの2乗程度に限られることも示した。",
+   "src": "physics.optics · new",
+   "issue": "12月25日 の新着",
+   "d": "2026-12-25",
+   "url": "https://arxiv.org/abs/2612.41370",
+   "k": [
+    "Photonic crystal",
+    "Band gap",
+    "Fused quartz",
+    "Bragg's law"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "構造化光・量子光学",
+   "t": "スクイーズド光の量子揺らぎにトポロジーを担わせる「スクイージング・スキルミオン」",
+   "orig": "Quantum squeezing skyrmions",
+   "s": "軌道角運動量をもつポンプによる自発パラメトリック下方変換で2モードスクイーズド真空をつくり、位相感応増幅で共分散を空間分解測定。局所的なスクイーズの強さと角度がネール型・ブロッホ型・反スキルミオン型の組織をなし、伝搬や摂動に対してトポロジカル電荷が保たれることを示した。",
+   "src": "physics.optics · cross",
+   "issue": "12月25日 の新着",
+   "d": "2026-12-25",
+   "url": "https://arxiv.org/abs/2612.40357",
+   "k": [
+    "Skyrmion",
+    "Squeezed coherent state",
+    "Orbital angular momentum of light",
+    "Spontaneous parametric down-conversion"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "波動理論",
+   "t": "空間的にも時間的にも変化する媒質での源と受信点の相反定理",
+   "orig": "Reciprocity in space- and time-variant materials",
+   "s": "空間的かつ時間的に変化する媒質に対して、波源と受信点を入れ替える相反関係を導出し、定常な空間変化媒質と一様な時間変化媒質の極限と整合することを確認した。時間反転イメージングや相互相関によるグリーン関数抽出を一般化する基礎となる。",
+   "src": "physics.app-ph · new",
+   "issue": "12月25日 の新着",
+   "d": "2026-12-25",
+   "url": "https://arxiv.org/abs/2612.40725",
+   "k": [
+    "Reciprocity (electromagnetism)",
+    "Green's function",
+    "Time reversal signal processing"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "量子ナノフォトニクス",
+   "t": "原子–ナノ共振器界面を逆設計し遠隔もつれの速度と忠実度を改善",
+   "orig": "Inverse design of a nanophotonic atom-cavity interface for photonic entanglement links",
+   "s": "原子位置の熱的広がり、多重励起、検出ゲートを目的関数に含めた高自由度の逆設計でナノビーム共振器を数値最適化。HOM可視度0.95〜0.99の目標で光子対生成率を従来設計比23〜34%向上させ、作製制約も満たした。",
+   "src": "physics.optics · cross",
+   "issue": "12月25日 の新着",
+   "d": "2026-12-25",
+   "url": "https://arxiv.org/abs/2612.39961",
+   "k": [
+    "Hong–Ou–Mandel effect",
+    "Optical cavity",
+    "Quantum network"
+   ]
+  },
   {
    "rel": 2,
    "kind": "BIC・非線形メタサーフェス",
@@ -1439,180 +1589,6 @@
     "Bound state in the continuum",
     "Spontaneous emission",
     "Photonic crystal"
-   ]
-  },
-  {
-   "rel": 2,
-   "kind": "BIC・開放系",
-   "t": "開放構造に閉じ込められた波を3つの整数で分類する「周期表」",
-   "orig": "A periodic table of waves trapped in open structures",
-   "s": "構造の対称性と、その周波数で開いている放射チャネルから決まる3つの整数で、放射しない閉じ込め波が満たすべき条件の数を整理し、最も単純な10区画の表にまとめた。実験済み2区画・計算済み5区画に加え、空白3区画を含む8区画の実現構造を予測し、全波動計算と時間変調共振器模型で裏づけた。",
-   "src": "physics.optics · new",
-   "issue": "12月11日 の新着",
-   "d": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.15878",
-   "k": [
-    "Bound state in the continuum",
-    "Group theory",
-    "Scattering"
-   ]
-  },
-  {
-   "rel": 2,
-   "kind": "BIC・理論",
-   "t": "群論的ハミルトニアンでBICのQ値スケーリング則を統一する",
-   "orig": "Group-theoretical Hamiltonian framework for Q-factor scaling and classification of bound states in the continuum",
-   "s": "既約表現に適合した基底でハミルトニアンを書くと、構造の非対称性も面内波数も既約表現間の非対角結合として現れる。これにより別々に知られていたQ値のスケーリング則を「対称性の破れによる交差結合」という一つの機構で説明し、対称性保護BICと偶発的BICも区別できる。",
-   "src": "physics.optics · cross",
-   "issue": "12月11日 の新着",
-   "d": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.16672",
-   "k": [
-    "Bound state in the continuum",
-    "Q factor",
-    "Group representation"
-   ]
-  },
-  {
-   "rel": 2,
-   "kind": "準固有モード・数値手法",
-   "t": "通常のFDTD計算から準固有モードと量子化した交換関係を得る",
-   "orig": "Quasinormal modes, regularized quasinormal modes and quantum commutators from ordinary FDTD simulations",
-   "s": "双極子励起のFDTD計算1回をハーモニック・インバージョンとグリーン関数の留数で解析し、固有値ソルバーなしで規格化された準固有モードを得る（正則化モードは追加2回の計算）。1次元系と誘電体球で厳密解と一致し、3次元スラブ中のL3フォトニック結晶共振器では量子化理論がパーセル因子を調整パラメータなしで0.4%以内に再現した。",
-   "src": "physics.optics · new",
-   "issue": "12月11日 の新着",
-   "d": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.17266",
-   "k": [
-    "Quasinormal mode",
-    "Finite-difference time-domain method",
-    "Purcell effect"
-   ]
-  },
-  {
-   "rel": 2,
-   "kind": "トポロジカルフォトニクス",
-   "t": "ハニカム型フォトニック結晶の界面モードの頑健性をスペクトルフローで示す",
-   "orig": "Spectral flow and stability of interface modes in honeycomb photonic crystals",
-   "s": "空間対称性を破ったハニカム結晶と時間反転対称性を破ったハニカム結晶の界面を境界積分方程式で解析し、共通バンドギャップを横切るスペクトルフローが±1（符号は時間反転を破る摂動で決まる）になることを示した。ホモトピー不変性から、エルミートで一様楕円型の摂動に対して界面モードが頑健であることを導く。",
-   "src": "physics.optics · new",
-   "issue": "12月11日 の新着",
-   "d": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.15927",
-   "k": [
-    "Topological photonics",
-    "Photonic crystal",
-    "Spectral flow"
-   ]
-  },
-  {
-   "rel": 2,
-   "kind": "ポラリトン・フォトニック結晶",
-   "t": "遠方場で打ち消し合うナノ共振器で狭線幅の励起子ポラリトン",
-   "orig": "Subradiant Nanocavity Exciton-Polaritons",
-   "s": "単層MoSe2に結合したフォトニック結晶ナノ共振器で、場の符号が交互に変わるモードの遠方場での相殺により放射を抑えつつ励起子–光子結合を強めた。ポラリトン線幅は0.25 meVと一般的な2D励起子ポラリトンの約1/10で、1パルス約100アトジュールでの全光スイッチングを示した。",
-   "src": "physics.optics · new",
-   "issue": "12月11日 の新着",
-   "d": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.15919",
-   "k": [
-    "Exciton-polariton",
-    "Photonic crystal",
-    "Molybdenum diselenide"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "メタマテリアル・光学力",
-   "t": "異方性ENZ多孔質メタマテリアルで光学力の向きと捕捉位置を切り替える",
-   "orig": "Tunable Optical Forces in Anisotropic ENZ Pore Metamaterials",
-   "s": "多孔質ITOメタマテリアルのENZ領域内外で、プラズモンに変調された共振モードが誘電体ナノ粒子にはたらく光学力を形づくる。波長・偏光・入射角で引力と斥力を切り替え捕捉位置を動かせることを、マクスウェル応力テンソル計算で示した。",
-   "src": "physics.optics · new",
-   "issue": "12月11日 の新着",
-   "d": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.15744",
-   "k": [
-    "Metamaterial",
-    "Optical tweezers",
-    "Indium tin oxide"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "非局所光学",
-   "t": "空間分散をもつ板ではスネルの法則が破れる",
-   "orig": "Breakdown of Snell's law with spatially dispersive materials",
-   "s": "空間分散をもつ誘電体板を通る細い光束は平行に出ず、発散する複数の光束に分かれてスネルの法則の予測から外れる。その起源を解析し、板が十分厚いか光束より十分薄い場合にだけ法則が厳密に成り立つことを示した。",
-   "src": "physics.optics · new",
-   "issue": "12月11日 の新着",
-   "d": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.15540",
-   "k": [
-    "Snell's law",
-    "Spatial dispersion"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "メタサーフェス・吸収",
-   "t": "吸収しないInPメタサーフェスで平坦なInGaAsの通信波長吸収を約90%に",
-   "orig": "Broadband Absorption at Telecom Wavelengths in Planar InGaAs by Monolithically Integrated Nonabsorbing InP Metasurface",
-   "s": "平坦なInGaAs層上に吸収しないInPナノピラーを並べ、反射低減と漏洩・準導波モードへの結合で、1.55 µmの吸収を素の1 µm層の約40%から約87%に高め、1.25–1.65 µmで平均90±5%を得た。",
-   "src": "physics.optics · new",
-   "issue": "12月11日 の新着",
-   "d": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.15813",
-   "k": [
-    "Metasurface",
-    "Indium gallium arsenide",
-    "Photodetector"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "構造化光",
-   "t": "レーザーパルスの回折は必然的に時空間渦を伴う",
-   "orig": "The diffraction of laser pulses is inherently mediated by space-time vortices",
-   "s": "超短パルスの色に依存する回折だけで、意図的な時空間結合なしに時空間光渦が生じることを焦点場の解析近似で示し、瞳の空間構造から特異点の位置と電荷を求めた。瞳の設計で高次の電荷や時空間のリンク・結び目も作れる。",
-   "src": "physics.optics · new",
-   "issue": "12月11日 の新着",
-   "d": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.16468",
-   "k": [
-    "Optical vortex",
-    "Ultrashort pulse",
-    "Diffraction"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "プラズモニクス",
-   "t": "プラズモニックナノ共振器で量子ドットのトリオンを反ストークス励起",
-   "orig": "Nanocavity-enabled anti-Stokes initialisation of trions in quantum dots",
-   "s": "プラズモニックナノ共振器中のCdSe/CdS量子ドットで、励起子より最大400 meV低い光で励起しても反ストークス発光が出ることを観測した。励起子下360 meVの狭い励起共鳴、線形のパワー依存、速い減衰から、表面準位を経てトリオン様状態に入る経路を提案した。",
-   "src": "cond-mat.mes-hall · new",
-   "issue": "12月11日 の新着",
-   "d": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.17341",
-   "k": [
-    "Quantum dot",
-    "Plasmonics",
-    "Photoluminescence"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "集団放射",
-   "t": "強いホッピングをもつ原子鎖での多体亜放射の時間発展",
-   "orig": "Kinetics of many-body subradiance in atom chains with strong hopping",
-   "s": "サブ波長間隔のN個の二準位原子鎖を数値計算し、約0.89N個の光子が寿命の2–2.6倍以内に放出され、その後の亜放射崩壊は指数が約0.42から1/2へ向かうほぼべき乗則になることを示した。",
-   "src": "physics.optics · cross",
-   "issue": "12月11日 の新着",
-   "d": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.16374",
-   "k": [
-    "Superradiance",
-    "Spontaneous emission"
    ]
   }
  ]

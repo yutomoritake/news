@@ -1,7 +1,7 @@
 {
  "tab": "nnano",
- "updatedAt": "2026-12-22T16:34:41+09:00",
- "latest": "2026-12-21",
+ "updatedAt": "2026-12-25T16:38:06+09:00",
+ "latest": "2026-12-24",
  "items": [
   {
    "d": "2026-12-04",
@@ -164,6 +164,36 @@
     "Optically detected magnetic resonance",
     "Hexagonal boron nitride",
     "Pentacene"
+   ]
+  },
+  {
+   "kind": "DNAナノテクノロジー",
+   "t": "非平面に曲がるらせんを精密に設計できるDNAオリガミの幾何学的手法",
+   "orig": "Geometric design of DNA nanostructures with non-planar curved helices",
+   "s": "3次元に曲がったらせんに沿ってヌクレオチドを正確に配置できるアルゴリズム的なDNAオリガミ設計の枠組みを開発し、ねじれの多い区画化された生体模倣ナノ構造を、表面のすべての位置を指定できる形で作製した。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-24",
+   "url": "https://www.nature.com/articles/s41565-026-02353-4",
+   "k": [
+    "DNA origami",
+    "DNA nanotechnology",
+    "Helix"
+   ]
+  },
+  {
+   "kind": "電池",
+   "t": "クラウンエーテルの「スライディングロック」高分子電解質で500 Wh/kg超のLi金属電池",
+   "orig": "Local vehicular transport in sliding-lock polymer electrolytes enables high-energy lithium metal batteries",
+   "s": "クラウンエーテルの配位で局所的なビークル型Liイオン輸送を促しつつ機械的安定性を保つ高分子電解質を開発。4.12 Ahのリチウム金属パウチセルで、初期のセル重量エネルギー密度500 Wh/kg超を得た。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-24",
+   "url": "https://www.nature.com/articles/s41565-026-02351-6",
+   "k": [
+    "Lithium metal battery",
+    "Polymer electrolyte",
+    "Crown ether"
    ]
   },
   {

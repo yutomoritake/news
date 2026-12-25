@@ -1,7 +1,7 @@
 {
  "tab": "nanolett",
- "updatedAt": "2026-12-19T16:32:08+09:00",
- "latest": "2026-12-17",
+ "updatedAt": "2026-12-25T16:38:06+09:00",
+ "latest": "2026-12-23",
  "items": [
   {
    "rel": 2,
@@ -83,6 +83,39 @@
     "Metasurface",
     "Geometric phase",
     "Polarization (waves)"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "プラズモニクス",
+   "t": "5 nm金ナノ粒子単層超格子で面全体に広がる均一なプラズモン場",
+   "orig": "Macroscopic Surface Plasmonic Fields on ∼5 nm Au Nanoparticle Monolayer Superlattices Enabled by Electronic Coupling and a Visible-Range Epsilon-Near-Zero Response",
+   "s": "約5 nmの金ナノ粒子を間隔約0.8 nmで並べた単層超格子で、s-SNOMと電子エネルギー損失分光により面全体に広がる均一なプラズモン応答を観測。粒子間の電子的結合と可視域のイプシロン・ニア・ゼロ応答が、均一で再現性の高いSERS増強に寄与するとした。",
+   "src": "Nano Letters",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-21",
+   "url": "https://pubs.acs.org/doi/10.1021/acs.nanolett.6c04920",
+   "k": [
+    "Surface plasmon",
+    "Epsilon-near-zero metamaterial",
+    "Surface-enhanced Raman spectroscopy",
+    "Near-field scanning optical microscope"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "近接場分光",
+   "t": "探針増強アップコンバージョン発光でコアシェルナノプレートを可視化",
+   "orig": "Visualizing the Localized Upconversion Luminescence of Er3+–Tm3+–Yb3+ Codoped NaYF4 Core–Shell Nanoplates Using Tip-Enhanced Nanoscopy",
+   "s": "980 nmの低パワー励起で熱損傷を抑えた側方照射型の探針増強アップコンバージョン発光系を開発し、Er/Tm/Yb共添加NaYF₄コアシェルナノプレートのコアとシェルを識別。界面の消光領域や発光中心の分布をナノスケールで可視化した。",
+   "src": "Nano Letters",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-23",
+   "url": "https://pubs.acs.org/doi/10.1021/acs.nanolett.6c05064",
+   "k": [
+    "Photon upconversion",
+    "Near-field scanning optical microscope",
+    "Lanthanide"
    ]
   },
   {

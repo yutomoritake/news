@@ -1,8 +1,25 @@
 {
  "tab": "prl",
- "updatedAt": "2026-12-24T14:30:12+09:00",
+ "updatedAt": "2026-12-25T16:38:06+09:00",
  "latest": "Vol. 137 Issue 26",
  "items": [
+  {
+   "rel": 2,
+   "kind": "ポラリトン・BIC",
+   "t": "GaN導波路のBICポラリトンレーザーで明るいソリトンが形成",
+   "orig": "Soliton formation in a bound state in the continuum GaN waveguide polariton laser",
+   "s": "GaN導波路に生じる対称性保護BICを、発光の抑制と運動量空間の偏光渦で確認。励起を強めるとBICにポラリトンが集まり、ブルーシフトしたBICからレージングする。実空間・運動量空間の波動関数の密度依存性から、負の有効質量と斥力相互作用による明るいソリトンの形成を示した。",
+   "src": "Letter",
+   "issue": "Vol. 137 Issue 26（12月第4週）",
+   "d": "2026-12-23",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/cq6c-8xpv",
+   "k": [
+    "Bound state in the continuum",
+    "Polariton laser",
+    "Soliton",
+    "Gallium nitride"
+   ]
+  },
   {
    "rel": 2,
    "kind": "非エルミート光学",
@@ -17,6 +34,71 @@
     "Exceptional point",
     "Metasurface",
     "Diffraction grating"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "キラル光学",
+   "t": "分子とナノ構造のキラリティを光と物質の連成から測る統一指標",
+   "orig": "Unified Light-Matter Metric of Molecular and Nanophotonic Chirality",
+   "s": "物質と電磁場の支配方程式を連立させて、複素値の擬スカラーとしてのキラリティ指標を定式化。構造的にキラルな物体群の固有モードと固有場がもつ励起のキラリティを、鏡像異性体状態がキラルにつながる場合も含めて区別できることを示した。",
+   "src": "Letter · PRL 137, 266901",
+   "issue": "Vol. 137 Issue 26（12月第4週）",
+   "d": "2026-12-21",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/ttlv-f17t",
+   "k": [
+    "Chirality (electromagnetism)",
+    "Normal mode",
+    "Pseudoscalar"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "時変メタサーフェス",
+   "t": "時間境界で前後非対称な透過を示すテラヘルツメタサーフェス",
+   "orig": "Observation of temporal boundary-induced asymmetric transmission in terahertz metasurfaces",
+   "s": "半導体を組み込んだ二層の時変テラヘルツメタサーフェスで、媒質の特性を急変させる「時間境界」により前後方向で透過が異なる非対称透過を実証。過渡的な損失で非対称性を切り替えられ、差は0.73 THz付近で最大。偏光子や磁場は不要。",
+   "src": "Letter",
+   "issue": "Vol. 137 Issue 26（12月第4週）",
+   "d": "2026-12-22",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/bygc-g696",
+   "k": [
+    "Metasurface",
+    "Terahertz radiation",
+    "Reciprocity (electromagnetism)"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "近接場分光",
+   "t": "STMのプラズモニックナノギャップで分子振動の「はしご登り」を観測",
+   "orig": "Tip-Enhanced Vibrational Ladder Climbing in Surface Molecular System",
+   "s": "STMの探針と基板がつくるプラズモニックなナノギャップ内でPt(111)上のCOを赤外パルスで励起し、探針増強和周波発生（TE-SFG）で検出。パルスエネルギーを上げると3→4遷移までのホットバンドが順に現れ、振動準位を段階的に登る様子を光学ブロッホ方程式で再現した。",
+   "src": "Letter · PRL 137, 266202",
+   "issue": "Vol. 137 Issue 26（12月第4週）",
+   "d": "2026-12-23",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/26tr-1jdy",
+   "k": [
+    "Sum-frequency generation",
+    "Scanning tunneling microscope",
+    "Surface plasmon",
+    "Molecular vibration"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "物性光学",
+   "t": "時間反転対称性を破らずに量子計量の異方性がカー様の偏光回転を生む",
+   "orig": "Quantum-metric-nematicity-induced Kerr-like polarization rotation without time-reversal symmetry breaking",
+   "s": "時間反転対称な2次元絶縁体で、n回回転対称性（n≥3）の破れによる量子計量の異方性（ネマティシティ）が、入射偏光に依存した反射光の偏光回転を生む機構を理論的に示した。磁気秩序もスピン軌道結合も不要で、ひずみをかけたMoS₂の模型で例示した。",
+   "src": "Letter",
+   "issue": "Vol. 137 Issue 26（12月第4週）",
+   "d": "2026-12-22",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/gpq3-fpyv",
+   "k": [
+    "Magneto-optic Kerr effect",
+    "Fubini–Study metric",
+    "Molybdenum disulfide"
    ]
   },
   {

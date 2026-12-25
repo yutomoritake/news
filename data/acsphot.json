@@ -1,8 +1,58 @@
 {
  "tab": "acsphot",
- "updatedAt": "2026-12-21T16:32:10+09:00",
- "latest": "2026-12-02",
+ "updatedAt": "2026-12-25T16:38:06+09:00",
+ "latest": "2026-12-22",
  "items": [
+  {
+   "rel": 1,
+   "kind": "強結合・プラズモニクス",
+   "t": "プレキシトンの離調で単層MoS₂の共鳴ラマン散乱を制御",
+   "orig": "Plexciton Modulated Resonant Raman Scattering",
+   "s": "MoS₂単層とAl₂O₃スペーサーを挟んだ金ナノ粒子オンミラー構造で、プラズモンと励起子の離調を変えてプレキシトン状態を固定励起波長に対して掃引。共鳴ラマン散乱が強まり2LAモードが3.3倍に増強されるなど、上側プレキシトン分枝の関与を示した。",
+   "src": "ACS Photonics",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-21",
+   "url": "https://pubs.acs.org/doi/10.1021/acsphotonics.6c02031",
+   "k": [
+    "Raman scattering",
+    "Molybdenum disulfide",
+    "Surface plasmon",
+    "Exciton"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "Siナノピラー幅だけで波長を変える平面16チャネル近赤外メタサーフェスフィルタ",
+   "orig": "Planar Pixelated Near-Infrared Metasurface Filter Array for Multispectral Imaging Applications",
+   "s": "2枚の分布ブラッグ反射鏡で挟んだファブリ・ペロー共振器内のSiナノピラーの幅だけで透過波長を横方向に変える、平面の16チャネル近赤外メタサーフェスフィルタ配列を作製。画素寸法と分光応答の関係を調べ、エタノール濃度の推定に応用した。",
+   "src": "ACS Photonics",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-21",
+   "url": "https://pubs.acs.org/doi/10.1021/acsphotonics.6c02610",
+   "k": [
+    "Metasurface",
+    "Fabry–Pérot interferometer",
+    "Multispectral imaging",
+    "Distributed Bragg reflector"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "フォトニック結晶",
+   "t": "3次元フォトニック結晶の積層を散乱行列で組み合わせ反射スペクトルを再現",
+   "orig": "Combinatorial Design of Heterogeneous 3D Photonic Crystal Stacks for Adaptive NIR–SWIR Hyperspectral Camouflage",
+   "s": "近接場ナノパターニングで作れる3次元フォトニック結晶390種を2ポート散乱行列として扱い、積層を最適化して植生などの背景反射スペクトル（700〜2500 nm）を再現する設計を数値的に示した。空隙への充填で各層の反射帯をオン・オフでき、作製誤差も設計資源として活かせる。",
+   "src": "ACS Photonics",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-22",
+   "url": "https://pubs.acs.org/doi/10.1021/acsphotonics.6c02392",
+   "k": [
+    "Photonic crystal",
+    "Scattering parameters",
+    "Camouflage"
+   ]
+  },
   {
    "rel": 1,
    "kind": "トポロジカルフォトニクス",
@@ -68,13 +118,6 @@
     "Single-photon source",
     "Optical microcavity"
    ]
-  }
- ],
- "gaps": [
-  {
-   "period": "2026-12-03〜2026-12-21",
-   "what": "関心に近い論文",
-   "reason": "pubs.acs.org は curl で 403・WebFetch で client_error（latest-articles も同じ）、ACS Photonics は PubMed にほぼ未登録で掲載日を確認できない（2026-12-21 確認）"
   }
  ]
 }

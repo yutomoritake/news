@@ -1,8 +1,42 @@
 {
  "tab": "physrev",
- "updatedAt": "2026-12-24T14:30:12+09:00",
- "latest": "2026-12-22",
+ "updatedAt": "2026-12-25T16:38:06+09:00",
+ "latest": "2026-12-23",
  "items": [
+  {
+   "rel": 2,
+   "kind": "フォトニック結晶",
+   "t": "ずらした双層モアレスラブで偏光を切り替える単一モード高Q共振器",
+   "orig": "Polarization-reconfigurable single-mode moiré cavity with extraordinary winding of L lines",
+   "s": "ねじった2枚のフォトニック結晶スラブからなるモアレ共振器に面内のずれを加えて縮退を解き、分散のない単一モード高Q共振を実現。場の偶奇対称性で偏光を決定的に切り替えられ、パラメータ空間に現れるL線が運動量空間で特異な巻き付きを示すことを明らかにし、ベクトル渦ビームも生成した。",
+   "src": "Phys. Rev. B 114, 345306",
+   "issue": "12月 掲載",
+   "d": "2026-12-23",
+   "url": "https://journals.aps.org/prb/abstract/10.1103/mxxg-18dr",
+   "k": [
+    "Photonic crystal",
+    "Moiré pattern",
+    "Optical vortex",
+    "Q factor"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "トポロジカルフォトニクス",
+   "t": "2次元フォトニック結晶のトポロジカルバンドを最局在ワニエ関数で表す",
+   "orig": "Wannier representation of topological bands in two-dimensional photonic crystals",
+   "s": "2次元フォトニック結晶のマクスウェル・ブロッホモードからチャーン数ゼロの部分空間を選んで最局在ワニエ関数を構成し、固有値問題を射影してタイトバインディング模型を得た。ベリー曲率・チャーン数・端状態を効率よく計算でき、利得・損失系の非エルミートなチャーン転移、例外点、固有値ブレイディングも再現した。",
+   "src": "Phys. Rev. B",
+   "issue": "12月 掲載",
+   "d": "2026-12-23",
+   "url": "https://journals.aps.org/prb/abstract/10.1103/hjs3-nt9r",
+   "k": [
+    "Wannier function",
+    "Photonic crystal",
+    "Berry connection and curvature",
+    "Exceptional point"
+   ]
+  },
   {
    "rel": 2,
    "kind": "トポロジカルBIC",
@@ -130,6 +164,87 @@
     "Quasinormal mode",
     "Perfectly matched layer",
     "Optical resonator"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタマテリアル",
+   "t": "双曲型メタマテリアルを含むタム構造で小角度でも位相特異点センシング",
+   "orig": "Loss-engineered wide-angle ultrasensitive optical detection near topological phase singularities in Tamm heterostructures with layered hyperbolic metamaterials",
+   "s": "薄いCu膜と層状の双曲型メタマテリアルを含む1次元フォトニック結晶からなるタム構造で、反射ゼロに伴う位相特異点を小さな入射角から広い角度範囲で実現。TM/TEタム状態の縮退を解き、内部損失と放射損失を釣り合わせる損失設計の機構を示した。",
+   "src": "Phys. Rev. B",
+   "issue": "12月 掲載",
+   "d": "2026-12-23",
+   "url": "https://journals.aps.org/prb/abstract/10.1103/8v7z-t3yq",
+   "k": [
+    "Hyperbolic metamaterial",
+    "Tamm states",
+    "Photonic crystal",
+    "Ellipsometry"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "量子ナノフォトニクス",
+   "t": "ダイヤモンド的モードの微小共振器でSnV中心と高協同度結合",
+   "orig": "High-Cooperativity Coupling and Spin-Resolved Extinction of Tin-Vacancy Centers in a Diamond-Like Microcavity",
+   "s": "ダイヤモンド膜を組み込んだ可変ファブリ・ペロー微小共振器で、場がダイヤモンド内に集中する「ダイヤモンド的」ハイブリッドモードを用い、1 Kでスズ空孔（SnV）中心と結合。有効パーセル因子は空気的モードの2倍超（C₀=4.1）、共鳴消光コントラスト96%を得て、磁場下でスピン選択的な消光を観測した。",
+   "src": "PRX Quantum 7, 043055",
+   "issue": "12月 掲載",
+   "d": "2026-12-21",
+   "url": "https://journals.aps.org/prxquantum/abstract/10.1103/jhhs-kls1",
+   "k": [
+    "Crystallographic defects in diamond",
+    "Purcell effect",
+    "Fabry–Pérot interferometer"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "弾性波メタサーフェス",
+   "t": "バイモード極限材料で任意偏光の弾性バルク波を操るメタサーフェス",
+   "orig": "Metasurface based on a bimode extremal metamaterial for manipulation of arbitrarily polarized elastic bulk waves",
+   "s": "ゼロ固有値を2つもつ「バイモード」極限弾性材料をトラス格子で設計し、任意偏光の弾性バルク波の透過位相を整えるサブ波長メタサーフェスを理論提案。円筒波を平面波に変換し、弾性波によるアナログ演算も示した。",
+   "src": "Phys. Rev. Applied",
+   "issue": "12月 掲載",
+   "d": "2026-12-23",
+   "url": "https://journals.aps.org/prapplied/abstract/10.1103/dng4-4xm7",
+   "k": [
+    "Metasurface",
+    "Metamaterial",
+    "Linear elasticity"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "ポラリトン",
+   "t": "非平衡ポラリトン超固体の集団励起と安定性",
+   "orig": "Collective excitations and stability of nonequilibrium polariton supersolids",
+   "s": "非共鳴励起のポラリトン凝縮体で報告された非平衡超固体の集団励起スペクトルを計算し、位相と並進の対称性の自発的破れに伴うギャップレスな南部・ゴールドストーンモードを示した。半導体メタサーフェスでの実験系では、励起子リザーバーによる相互作用のくりこみが安定性の鍵となる。",
+   "src": "Phys. Rev. B",
+   "issue": "12月 掲載",
+   "d": "2026-12-23",
+   "url": "https://journals.aps.org/prb/abstract/10.1103/t158-8tnm",
+   "k": [
+    "Supersolid",
+    "Exciton-polariton",
+    "Goldstone boson"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "ポラリトン",
+   "t": "ウロボロス形リングのポラリトン渦で万能論理ゲート",
+   "orig": "Universal exciton-polariton logic gates in ouroboros rings",
+   "s": "半導体微小共振器内のウロボロス形リングに捕らえたポラリトン凝縮体が、非線形性と励起法で決まる電荷の量子渦をつくることを示し、渦の位相で2値を表して光パルスで制御。3つのリングをつないでAND・OR・NIMPLYの論理演算を実現した。",
+   "src": "Phys. Rev. Applied",
+   "issue": "12月 掲載",
+   "d": "2026-12-23",
+   "url": "https://journals.aps.org/prapplied/abstract/10.1103/kv8v-x9k4",
+   "k": [
+    "Polariton",
+    "Optical vortex",
+    "Logic gate"
    ]
   },
   {
