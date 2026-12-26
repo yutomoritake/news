@@ -1,7 +1,7 @@
 {
  "tab": "nanolett",
- "updatedAt": "2026-12-25T16:38:06+09:00",
- "latest": "2026-12-23",
+ "updatedAt": "2026-12-26T16:31:15+09:00",
+ "latest": "2026-12-24",
  "items": [
   {
    "rel": 2,
@@ -83,6 +83,23 @@
     "Metasurface",
     "Geometric phase",
     "Polarization (waves)"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "ナノフォトニクス",
+   "t": "ミー共鳴をもつシリコン「メタ原子」を光の強度最小点に3次元捕捉",
+   "orig": "3D Trapping of a Meta-Atom in an Intensity Minimum",
+   "s": "高屈折率のシリコン粒子を光の定在波中で捕捉し、シリカ粒子と光学力のスケーリングや捕捉の振る舞いを比較。ミー共鳴によって、シリカでは不可能な強度最小点での安定な3次元捕捉を実証し、青方離調の原子トラップとの類推を示した。",
+   "src": "Nano Letters",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-24",
+   "url": "https://doi.org/10.1021/acs.nanolett.6c04101",
+   "k": [
+    "Optical tweezers",
+    "Mie scattering",
+    "Silicon",
+    "Standing wave"
    ]
   },
   {

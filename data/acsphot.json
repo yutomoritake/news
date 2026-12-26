@@ -1,8 +1,24 @@
 {
  "tab": "acsphot",
- "updatedAt": "2026-12-25T16:38:06+09:00",
- "latest": "2026-12-22",
+ "updatedAt": "2026-12-26T16:31:15+09:00",
+ "latest": "2026-12-24",
  "items": [
+  {
+   "rel": 1,
+   "kind": "BIC",
+   "t": "屈折率を調整したSRN装荷・無エッチングTFLN導波路でBIC支援の高効率波長変換",
+   "orig": "Refractive-Index-Engineered BIC-Assisted Efficient Poling-Free Frequency Conversion in SRN-Loaded Etchless TFLN Waveguides",
+   "s": "薄膜ニオブ酸リチウムに屈折率可変のシリコンリッチ窒化膜を載せた無エッチング導波路で、BICを利用したモード位相整合と第2高調波の放射損失抑制を両立。分極反転なしで規格化SHG効率939 %W⁻¹cm⁻²を得て、和周波発生も示した。",
+   "src": "ACS Photonics",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-24",
+   "url": "https://doi.org/10.1021/acsphotonics.6c02492",
+   "k": [
+    "Bound state in the continuum",
+    "Lithium niobate",
+    "Second-harmonic generation"
+   ]
+  },
   {
    "rel": 1,
    "kind": "強結合・プラズモニクス",

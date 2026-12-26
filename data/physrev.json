@@ -1,8 +1,25 @@
 {
  "tab": "physrev",
- "updatedAt": "2026-12-25T16:38:06+09:00",
- "latest": "2026-12-23",
+ "updatedAt": "2026-12-26T16:31:15+09:00",
+ "latest": "2026-12-24",
  "items": [
+  {
+   "rel": 2,
+   "kind": "非エルミート光学",
+   "t": "基板上Siナノ球と2D層状ペロブスカイトの結合で例外点近傍と強結合を分ける閾値",
+   "orig": "Non-Hermitian threshold hierarchy in supported Mie-exciton coupling",
+   "s": "基板上のSiナノ球（電気・磁気双極子のミー共鳴）と2D層状ペロブスカイト（RP相・DJ相）の励起子結合を、界面近接場と実測光学定数に基づく非エルミート2振動子模型で解析。例外点近傍と線幅分解できる混成を分ける閾値ギャップを定義し、磁気/電気双極子の結合比0.71、光子線幅211・121 meVを見積もった。",
+   "src": "Phys. Rev. B 114, 345420",
+   "issue": "12月 掲載",
+   "d": "2026-12-24",
+   "url": "https://journals.aps.org/prb/abstract/10.1103/954x-95ps",
+   "k": [
+    "Exceptional point",
+    "Mie scattering",
+    "Exciton-polariton",
+    "Perovskite (structure)"
+   ]
+  },
   {
    "rel": 2,
    "kind": "フォトニック結晶",
@@ -164,6 +181,121 @@
     "Quasinormal mode",
     "Perfectly matched layer",
     "Optical resonator"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "BIC",
+   "t": "集中定数回路で作るファブリ・ペロー型BIC：小さいまま高Qを得る",
+   "orig": "Fabry-Pérot-like bound states in the continuum in lumped electrical circuits with supernode mirrors",
+   "s": "受動的な集中定数回路網でファブリ・ペロー型の連続体中束縛状態を実現。メイソンの信号流れ図則と開放量子系の非エルミートPQ形式の対応を示し、散乱零点が高次に縮退した「透過スーパーノード」（ダイアボリック点）で、サブ波長サイズのまま放射Qを指数的に高められることを示した。",
+   "src": "Phys. Rev. Applied 26, 064066",
+   "issue": "12月 掲載",
+   "d": "2026-12-23",
+   "url": "https://journals.aps.org/prapplied/abstract/10.1103/s6p8-m542",
+   "k": [
+    "Bound state in the continuum",
+    "Lumped-element model",
+    "Q factor"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "フォトニック結晶",
+   "t": "マイクロ波フォトニック結晶内の双極子間エネルギー移動を直接撮像",
+   "orig": "Direct imaging and control of dipole-dipole energy-transfer scaling in microwave photonic crystals",
+   "s": "サブ波長分解能のマイクロ波測定系で、フォトニック結晶中に置いた2つの双極子間のエネルギー移動を直接測定。バンドギャップ内では距離に対し指数減衰、ディラックコーン付近では散逸の抑制によりべき乗の長距離減衰となり、双極子の向きとモード偏光の重なりでも移動が制御できることを示した。",
+   "src": "Phys. Rev. Applied",
+   "issue": "12月 掲載",
+   "d": "2026-12-24",
+   "url": "https://journals.aps.org/prapplied/abstract/10.1103/t13h-tsxm",
+   "k": [
+    "Photonic crystal",
+    "Dirac cone",
+    "Förster resonance energy transfer"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "ポラリトン",
+   "t": "hBN帯状導波路のフォノンポラリトンで作る中赤外集積光学素子",
+   "orig": "Integrated infrared photonics with van der Waals polaritonic waveguides",
+   "s": "hBNの帯状導波路を伝わる中赤外ポラリトンを使い、分岐器・共振器・入力結合器などの基本素子を数値設計。ポラリトン波長が自由空間の10分の1以下のためサブマイクロメートルの素子が可能で、1400〜1500 cm⁻¹での固有伝搬損失は2〜6.5 dB/µmと見積もった。",
+   "src": "Phys. Rev. Applied 26, 064071",
+   "issue": "12月 掲載",
+   "d": "2026-12-24",
+   "url": "https://journals.aps.org/prapplied/abstract/10.1103/bygx-49p4",
+   "k": [
+    "Phonon polariton",
+    "Hexagonal boron nitride",
+    "Photonic integrated circuit"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "非エルミート物理",
+   "t": "非エルミート・フォノニック格子で散逸が生むブロッホモードの内部位相",
+   "orig": "Dissipation-induced internal phase of Bloch modes in non-Hermitian phononic lattices",
+   "s": "散逸をもつ非エルミートなフォノニック格子で、散逸がブロッホモードに内部位相を生じさせることを扱う（要旨は取得できず、題名から分かる範囲）。",
+   "src": "Phys. Rev. B 114, 324307",
+   "issue": "12月 掲載",
+   "d": "2026-12-23",
+   "url": "https://journals.aps.org/prb/abstract/10.1103/2qrx-t56g",
+   "k": [
+    "Non-Hermitian quantum mechanics",
+    "Phononic crystal",
+    "Bloch's theorem"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "トポロジカル音響・弾性波",
+   "t": "合成次元による弾性メタマテリアル板でのラム波のトポロジカルポンピング",
+   "orig": "Robust topological pumping and focusing of Lamb waves via synthetic dimension in elastic metamaterials",
+   "s": "構造パラメータを空間的に変えて合成次元を作り、2次元弾性メタマテリアル板にタイプIIワイル点を構成。ワイル点まわりの表面状態のスペクトル流でラム波を境界沿いに運び、穴の障害物があってもエネルギーが頑健に伝わることを実験で示し、集束素子にも応用した。",
+   "src": "Phys. Rev. B 114, 334108",
+   "issue": "12月 掲載",
+   "d": "2026-12-23",
+   "url": "https://journals.aps.org/prb/abstract/10.1103/mf6m-jkz6",
+   "k": [
+    "Lamb waves",
+    "Weyl semimetal",
+    "Metamaterial",
+    "Topological order"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "トポロジー",
+   "t": "準周期乱れを入れた長距離SSH模型のトポロジカル・アンダーソン相と再入転移",
+   "orig": "Topological Anderson insulators and reentrant topological transitions in a quasiperiodic long-range Su-Schrieffer-Heeger model",
+   "s": "第3近接ホッピングまで含むSSH模型の1つのホッピング経路だけに準周期乱れを入れ、巻き数−1〜2のトポロジカル・アンダーソン相、多重の再入転移、実空間巻き数の階段状変化を見いだした。高次散乱を含む多q運動量散乱の枠組みで、孤立した零点の局所トポロジカル電荷から転移を説明した。",
+   "src": "Phys. Rev. B",
+   "issue": "12月 掲載",
+   "d": "2026-12-24",
+   "url": "https://journals.aps.org/prb/abstract/10.1103/phxn-rcyl",
+   "k": [
+    "Su–Schrieffer–Heeger model",
+    "Topological Anderson insulator",
+    "Quasicrystal",
+    "Winding number"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "構造化光",
+   "t": "ランダム波のスペックル渦まわりのスカーミオン的偏光テクスチャは普遍的な面積に局在",
+   "orig": "Universal localization of non-transverse skyrmionic textures in random waves",
+   "s": "光と音響の近軸スペックル場の渦の周りに現れる非横波偏光のスカーミオン的テクスチャを解析し、角度スペクトルによらず平均面積が光でλ²/(2π)、音響でλ²/πのサブ波長領域に局在する普遍性を示した。",
+   "src": "Phys. Rev. Research",
+   "issue": "12月 掲載",
+   "d": "2026-12-21",
+   "url": "https://journals.aps.org/prresearch/abstract/10.1103/cp3l-m6sl",
+   "k": [
+    "Skyrmion",
+    "Speckle (interference)",
+    "Optical vortex",
+    "Polarization (waves)"
    ]
   },
   {

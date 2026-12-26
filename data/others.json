@@ -1,8 +1,139 @@
 {
  "tab": "others",
- "updatedAt": "2026-12-25T16:38:06+09:00",
+ "updatedAt": "2026-12-26T16:31:15+09:00",
  "latest": "2027-01-01",
  "items": [
+  {
+   "rel": 1,
+   "kind": "メタサーフェス・非線形光学",
+   "t": "AlInPスラブ導波路上の金ナノディスク・メタサーフェスで二重共鳴SHG増強",
+   "orig": "Doubly resonant enhancement of second-harmonic generation with in-plane phase matching in plasmonic metasurfaces on an AlInP slab waveguide",
+   "s": "低損失なAlInPスラブ導波路上に金ナノディスク配列を載せたハイブリッドメタサーフェスで、Q値400〜900超の導波モード共鳴を観測。周波数・運動量分解測定により、面内位相整合した二重共鳴条件でSHGが約2桁増強されることを示し、空間的なモード重なりが鍵とした。",
+   "src": "Nanoscale Advances",
+   "issue": "1月1日 掲載",
+   "d": "2027-01-01",
+   "url": "https://doi.org/10.1039/d6na00596a",
+   "k": [
+    "Second-harmonic generation",
+    "Guided-mode resonance",
+    "Metasurface",
+    "Nonlinear optics"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "α-MoO₃を組み込んだメタサーフェスでQの異なる2つのFano共鳴",
+   "orig": "Van der Waals-Integrated Metasurfaces for Fano Resonance Sensing",
+   "s": "TiO₂ナノバー対メタサーフェスの間隙に二軸異方性結晶α-MoO₃を埋め込み、Q値の異なる2つのFano共鳴を得た（TE共鳴は863.3 nmでQ=87）。異方性ファンデルワールス材料による共鳴センシングを提案する。",
+   "src": "Nanoscale Advances",
+   "issue": "1月1日 掲載",
+   "d": "2027-01-01",
+   "url": "https://doi.org/10.1039/d6na00552g",
+   "k": [
+    "Fano resonance",
+    "Metasurface",
+    "Molybdenum trioxide"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "ナノレーザー",
+   "t": "2枚のDBRで強化したタム・プラズモン近赤外ナノレーザー",
+   "orig": "A dual-DBR-enhanced Tamm plasmon nanolaser with enhanced emission, output power and wide near-infrared tunability",
+   "s": "2つの分布ブラッグ反射鏡で挟んだタム・プラズモン型ナノレーザーを提案・解析し、前方に強く出る近赤外発振、低いしきい値、反射側の損失低減、広い波長可変性が得られることを示した。",
+   "src": "Nanoscale Advances",
+   "issue": "1月1日 掲載",
+   "d": "2027-01-01",
+   "url": "https://doi.org/10.1039/d6na00180g",
+   "k": [
+    "Tamm states",
+    "Distributed Bragg reflector",
+    "Nanolaser"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "構造色",
+   "t": "極薄TiO₂被膜で共鳴多重散乱を調整し構造色を変える",
+   "orig": "Tailored resonant multiple scattering for adaptable structural color",
+   "s": "コロイド状フォトニックガラスに被せた極薄TiO₂層の厚さを変えるだけで共鳴的な多重散乱を調整し、構造そのものを変えずに構造色を可視域全体でシフトさせた。",
+   "src": "Materials Horizons",
+   "issue": "1月1日 掲載",
+   "d": "2027-01-01",
+   "url": "https://doi.org/10.1039/d6mh01785a",
+   "k": [
+    "Structural coloration",
+    "Multiple scattering theory",
+    "Titanium dioxide"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "微小共振器",
+   "t": "マイクロリング共振器でペロブスカイト量子ドットの明・暗励起子発光を増強",
+   "orig": "Purcell-enhanced bright and dark exciton emission from selectively integrated perovskite quantum dots in micro-ring resonators",
+   "s": "ペロブスカイト量子ドットをマイクロリング共振器に選択的に組み込み、明励起子と暗励起子の発光をパーセル効果で増強した研究。",
+   "src": "Nanoscale",
+   "issue": "1月1日 掲載",
+   "d": "2027-01-01",
+   "url": "https://doi.org/10.1039/d6nr02428a",
+   "k": [
+    "Purcell effect",
+    "Quantum dot",
+    "Exciton",
+    "Optical ring resonators"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "近接場分光",
+   "t": "ギャップモードに頼らない探針増強ラマン用のプラズモン導波路プローブ",
+   "orig": "Multi-excitation plasmon waveguide probe for non-gap-mode tip-enhanced Raman spectroscopy",
+   "s": "複数の励起方式に対応するプラズモン導波路プローブを作り、金属基板とのギャップモードを使わない探針増強ラマン分光（TERS）に用いた研究。",
+   "src": "Nanoscale Horizons",
+   "issue": "1月1日 掲載",
+   "d": "2027-01-01",
+   "url": "https://doi.org/10.1039/d6nh00305b",
+   "k": [
+    "Tip-enhanced Raman spectroscopy",
+    "Surface plasmon polariton",
+    "Near-field scanning optical microscope"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "非エルミート光学",
+   "t": "高次例外点の「部分的な分裂」で残る低次の例外点とその判定法",
+   "orig": "Remaining exceptional points from nongeneric splitting in non-Hermitian systems",
+   "s": "n次の例外点に非一般的な摂動を加えると縮退が一部しか解けず、未分裂の固有値が1つの固有ベクトルを共有する低次の「残存例外点」になることを証明。線形部分有向グラフの基準で次数と応答を、巻き数で分裂指数を決め、結合マイクロ共振器の4次例外点センサーで4乗根分裂を得る設計を示した。",
+   "src": "JOSA B 44, 235",
+   "issue": "12月24日 掲載",
+   "d": "2026-12-24",
+   "url": "https://doi.org/10.1364/josab.618941",
+   "k": [
+    "Exceptional point",
+    "Jordan normal form",
+    "Non-Hermitian quantum mechanics",
+    "Optical microcavity"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "非エルミート光学",
+   "t": "局所的に結合したPT対称リング共振器で現れる再入型のPT相転移",
+   "orig": "Re-entrant parity–time phase transitions in locally coupled ring resonators",
+   "s": "有限の角度範囲だけで結合した利得・損失リング共振器対を解析。局所結合が角度高調波を混ぜて対向伝搬モードの縮退を解き、分枝どうしの衝突で複数の例外点境界と離れた破れ相領域が生じ、利得損失や結合幅を変えると非破れ→破れ→非破れの再入転移が起こることを示した（要旨は同じ研究のarXiv版による）。",
+   "src": "Chaos, Solitons & Fractals 217, 119673",
+   "issue": "12月24日 掲載",
+   "d": "2026-12-24",
+   "url": "https://doi.org/10.1016/j.chaos.2026.119673",
+   "k": [
+    "PT-symmetry",
+    "Exceptional point",
+    "Optical ring resonators"
+   ]
+  },
   {
    "rel": 2,
    "kind": "非エルミート光学",
@@ -21,6 +152,22 @@
   },
   {
    "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "S字スリットを回転配置した2層ジグザグ・キラルメタサーフェスで非対称透過",
+   "orig": "A Bi-layered zigzag metasurface with chiral structure for polarization conversion and asymmetric transmission",
+   "s": "S字スリット付き金属パッチを回転させて基板両面に置いた2層キラルメタサーフェスを設計・測定し、8.76〜9.48 GHzで非対称透過パラメータ60%超、8.96〜9.31 GHzでx→y偏光変換率80%超を得た。順・逆入射で異なる有効屈折率と逆向き表面電流から機構を説明した。",
+   "src": "J. Phys. D: Appl. Phys. 60, 015104",
+   "issue": "12月24日 掲載",
+   "d": "2026-12-24",
+   "url": "https://doi.org/10.1088/1361-6463/aecea8",
+   "k": [
+    "Metasurface",
+    "Chirality (electromagnetism)",
+    "Stokes parameters"
+   ]
+  },
+  {
+   "rel": 1,
    "kind": "プラズモニクス",
    "t": "GaSb上のアルミニウム・プラズモニックナノ構造による短波長赤外フィルタ",
    "orig": "Aluminum-based plasmonic nanostructures on GaSb for short-wavelength infrared filtering applications",
@@ -33,6 +180,22 @@
     "Surface plasmon",
     "Gallium antimonide",
     "Optical filter"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "プラズモニクス",
+   "t": "ミラー上ナノ円柱のアンテナ・空洞モード混成を準固有モードで解析",
+   "orig": "Quasi-normal mode analysis of antenna-cavity mode hybridization in nanocylinder-on-mirror structure",
+   "s": "金属ミラー上に置いたナノ円柱構造で、アンテナモードとギャップ空洞モードの混成を準固有モード（QNM）解析で調べた研究（要旨は取得できず、題名から分かる範囲）。",
+   "src": "Optics Communications 627, 134131",
+   "issue": "12月23日 掲載",
+   "d": "2026-12-23",
+   "url": "https://doi.org/10.1016/j.optcom.2026.134131",
+   "k": [
+    "Quasinormal mode",
+    "Surface plasmon",
+    "Nanoantenna"
    ]
   },
   {
@@ -282,6 +445,71 @@
   },
   {
    "rel": 1,
+   "kind": "トポロジカルフォトニクス",
+   "t": "ショットキーダイオードを並べた電気制御トポロジカル・フォトニック結晶でミリ波を切替",
+   "orig": "Electrically controlled topological photonic crystal chip for broadband high-contrast millimeter-wave switching",
+   "s": "金属膜トポロジカル・フォトニック結晶の磁壁に沿って格子定数と同じ周期でGaAsショットキーダイオードを配置し、バイアスでエッジ状態の分散をずらして透過を切替。10 GHz帯域全体で30 dB超、最大48 dBのスイッチングコントラストを実証した。",
+   "src": "Applied Physics Letters 129, 251104",
+   "issue": "12月21日 掲載",
+   "d": "2026-12-21",
+   "url": "https://doi.org/10.1063/5.0362586",
+   "k": [
+    "Topological insulator",
+    "Photonic crystal",
+    "Extremely high frequency"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "BIC",
+   "t": "折り返し型quasi-BICシリコンメタサーフェスで深掘りエッチングの深さを監視",
+   "orig": "Bound state in the continuum enabled high-sensitivity monitoring of deep reactive-ion etching",
+   "s": "櫛状構造と一緒に作ったシリコンメタサーフェスの折り返し型quasi-BIC共鳴をテラヘルツで読み、エッチング深さを高Qのスペクトルシフトに変換。感度は浅い所で約4 GHz/µm、深い所で45 GHz/µm超で、109 µmの範囲で深さ推定誤差1.75 µm以下を実験で示した。",
+   "src": "Applied Physics Letters 129, 251701",
+   "issue": "12月21日 掲載",
+   "d": "2026-12-21",
+   "url": "https://doi.org/10.1063/5.0354682",
+   "k": [
+    "Bound state in the continuum",
+    "Metasurface",
+    "Deep reactive-ion etching",
+    "Terahertz radiation"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "ナノフォトニクス",
+   "t": "全誘電体ナノアンテナからの非線形テラヘルツ放射の放射パターンを光で制御",
+   "orig": "All‐Optical Pattern Management of Nonlinear THz Emission in All‐Dielectric Nanoantennas",
+   "s": "可視〜近赤外にミー共鳴をもつ全誘電体ナノアンテナの光整流によるテラヘルツ発生で、赤外ポンプの偏光状態を変えると差周波発生のテラヘルツ遠方場パターンを全光学的に制御できることを理論的に示し、再構成可能なメタサーフェスへの展開を提案した。",
+   "src": "Advanced Optical Materials",
+   "issue": "12月21日 掲載",
+   "d": "2026-12-21",
+   "url": "https://doi.org/10.1002/adom.72175",
+   "k": [
+    "Mie scattering",
+    "Optical rectification",
+    "Terahertz radiation"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "プラズモニクス",
+   "t": "ミラー上の切頂金ナノ球の量子プラズモニクス特性",
+   "orig": "Quantum plasmonic properties of truncated Au nanospheres on mirror",
+   "s": "金属ミラー上に置いた、底面を切り落とした金ナノ球（ナノ粒子・オン・ミラー構造）の量子プラズモニクス的な性質を調べた研究（要旨は取得できず、題名から分かる範囲）。",
+   "src": "Optics Letters",
+   "issue": "12月21日 掲載",
+   "d": "2026-12-21",
+   "url": "https://doi.org/10.1364/ol.621938",
+   "k": [
+    "Quantum plasmonics",
+    "Surface plasmon",
+    "Gold"
+   ]
+  },
+  {
+   "rel": 1,
    "kind": "プラズモニクス",
    "t": "単結晶Auナノピラー配列でMoSe₂原子層の第2高調波を96倍に増強",
    "orig": "Strong second harmonic enhancement of atomic-layer molybdenum diselenide integrated with a single-crystal Au nanopillar array",
@@ -340,6 +568,22 @@
    "k": [
     "Bound state in the continuum",
     "PT-symmetry"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタマテリアル",
+   "t": "磁化した2階層フォトニック・ハイパークリスタルで磁場の向きで反転する和周波発生",
+   "orig": "Magnetic-field-odd sum-frequency generation in a two-scale photonic hypercrystal",
+   "s": "フェライト・半導体のハイパークリスタルに挟んだCdS層からの和周波発生を計算し、逆向きの横波数で線形のポンプ強度は等しいのに和周波強度が異なり、その差が磁場で反転することを示した。半導体の電気ジャイロトロピーが原因で、どの構造スケールを均質化してはいけないかも明らかにした。",
+   "src": "Optics Letters 52, 93",
+   "issue": "12月18日 掲載",
+   "d": "2026-12-18",
+   "url": "https://doi.org/10.1364/ol.619737",
+   "k": [
+    "Hyperbolic metamaterial",
+    "Sum-frequency generation",
+    "Gyrotropy"
    ]
   },
   {
@@ -453,100 +697,18 @@
   },
   {
    "rel": 1,
-   "kind": "メタサーフェス・非線形光学",
-   "t": "AlInPスラブ導波路上の金ナノディスク・メタサーフェスで二重共鳴SHG増強",
-   "orig": "Doubly resonant enhancement of second-harmonic generation with in-plane phase matching in plasmonic metasurfaces on an AlInP slab waveguide",
-   "s": "低損失なAlInPスラブ導波路上に金ナノディスク配列を載せたハイブリッドメタサーフェスで、Q値400〜900超の導波モード共鳴を観測。周波数・運動量分解測定により、面内位相整合した二重共鳴条件でSHGが約2桁増強されることを示し、空間的なモード重なりが鍵とした。",
-   "src": "Nanoscale Advances",
-   "issue": "1月1日 掲載",
-   "d": "2027-01-01",
-   "url": "https://doi.org/10.1039/d6na00596a",
+   "kind": "スピン光学",
+   "t": "フロケ・トポロジカル絶縁体薄膜で光のスピンホール効果の角度シフトを制御",
+   "orig": "Floquet-engineered angular photonic spin Hall shifts in topological insulator thin films",
+   "s": "円偏光の非共鳴光で駆動したトポロジカル絶縁体薄膜の光学伝導度を求め、反射ガウスビームの光スピンホール効果による角度シフトを計算。ブルースター角付近で大きなシフトが現れ、ディラック質量の符号反転（トポロジカル相転移）で大きく変わることを示した。",
+   "src": "Optical Materials Express 17, 98",
+   "issue": "12月14日 掲載",
+   "d": "2026-12-14",
+   "url": "https://doi.org/10.1364/ome.616069",
    "k": [
-    "Second-harmonic generation",
-    "Guided-mode resonance",
-    "Metasurface",
-    "Nonlinear optics"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "メタサーフェス",
-   "t": "α-MoO₃を組み込んだメタサーフェスでQの異なる2つのFano共鳴",
-   "orig": "Van der Waals-Integrated Metasurfaces for Fano Resonance Sensing",
-   "s": "TiO₂ナノバー対メタサーフェスの間隙に二軸異方性結晶α-MoO₃を埋め込み、Q値の異なる2つのFano共鳴を得た（TE共鳴は863.3 nmでQ=87）。異方性ファンデルワールス材料による共鳴センシングを提案する。",
-   "src": "Nanoscale Advances",
-   "issue": "1月1日 掲載",
-   "d": "2027-01-01",
-   "url": "https://doi.org/10.1039/d6na00552g",
-   "k": [
-    "Fano resonance",
-    "Metasurface",
-    "Molybdenum trioxide"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "ナノレーザー",
-   "t": "2枚のDBRで強化したタム・プラズモン近赤外ナノレーザー",
-   "orig": "A dual-DBR-enhanced Tamm plasmon nanolaser with enhanced emission, output power and wide near-infrared tunability",
-   "s": "2つの分布ブラッグ反射鏡で挟んだタム・プラズモン型ナノレーザーを提案・解析し、前方に強く出る近赤外発振、低いしきい値、反射側の損失低減、広い波長可変性が得られることを示した。",
-   "src": "Nanoscale Advances",
-   "issue": "1月1日 掲載",
-   "d": "2027-01-01",
-   "url": "https://doi.org/10.1039/d6na00180g",
-   "k": [
-    "Tamm states",
-    "Distributed Bragg reflector",
-    "Nanolaser"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "構造色",
-   "t": "極薄TiO₂被膜で共鳴多重散乱を調整し構造色を変える",
-   "orig": "Tailored resonant multiple scattering for adaptable structural color",
-   "s": "コロイド状フォトニックガラスに被せた極薄TiO₂層の厚さを変えるだけで共鳴的な多重散乱を調整し、構造そのものを変えずに構造色を可視域全体でシフトさせた。",
-   "src": "Materials Horizons",
-   "issue": "1月1日 掲載",
-   "d": "2027-01-01",
-   "url": "https://doi.org/10.1039/d6mh01785a",
-   "k": [
-    "Structural coloration",
-    "Multiple scattering theory",
-    "Titanium dioxide"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "微小共振器",
-   "t": "マイクロリング共振器でペロブスカイト量子ドットの明・暗励起子発光を増強",
-   "orig": "Purcell-enhanced bright and dark exciton emission from selectively integrated perovskite quantum dots in micro-ring resonators",
-   "s": "ペロブスカイト量子ドットをマイクロリング共振器に選択的に組み込み、明励起子と暗励起子の発光をパーセル効果で増強した研究。",
-   "src": "Nanoscale",
-   "issue": "1月1日 掲載",
-   "d": "2027-01-01",
-   "url": "https://doi.org/10.1039/d6nr02428a",
-   "k": [
-    "Purcell effect",
-    "Quantum dot",
-    "Exciton",
-    "Optical ring resonators"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "近接場分光",
-   "t": "ギャップモードに頼らない探針増強ラマン用のプラズモン導波路プローブ",
-   "orig": "Multi-excitation plasmon waveguide probe for non-gap-mode tip-enhanced Raman spectroscopy",
-   "s": "複数の励起方式に対応するプラズモン導波路プローブを作り、金属基板とのギャップモードを使わない探針増強ラマン分光（TERS）に用いた研究。",
-   "src": "Nanoscale Horizons",
-   "issue": "1月1日 掲載",
-   "d": "2027-01-01",
-   "url": "https://doi.org/10.1039/d6nh00305b",
-   "k": [
-    "Tip-enhanced Raman spectroscopy",
-    "Surface plasmon polariton",
-    "Near-field scanning optical microscope"
+    "Spin Hall effect of light",
+    "Topological insulator",
+    "Floquet theory"
    ]
   }
  ]

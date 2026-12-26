@@ -1,8 +1,25 @@
 {
  "tab": "prl",
- "updatedAt": "2026-12-25T16:38:06+09:00",
+ "updatedAt": "2026-12-26T16:31:15+09:00",
  "latest": "Vol. 137 Issue 26",
  "items": [
+  {
+   "rel": 2,
+   "kind": "非エルミート物理",
+   "t": "運動量ギャップのモードを使う非エルミート・フロケセンサー",
+   "orig": "Non-Hermitian Floquet sensors with momentum gaps",
+   "s": "フロケ変調と非相反結合をもつ格子で、運動量ギャップ（kギャップ）に現れる固有モードが最大の虚部固有値をもち時間発展を支配することを利用。双直交重なりの指数的減少により摂動で虚部が系の長さに対し指数的にずれ、駆動・散逸の釣り合いで定常振幅の変化として読み出せる、高感度かつ短時間のセンシング方式を理論提案した。",
+   "src": "Letter",
+   "issue": "Vol. 137 Issue 26（12月第4週）",
+   "d": "2026-12-24",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/5swd-7ttf",
+   "k": [
+    "Non-Hermitian quantum mechanics",
+    "Floquet theory",
+    "Non-reciprocal",
+    "Sensor"
+   ]
+  },
   {
    "rel": 2,
    "kind": "ポラリトン・BIC",
@@ -34,6 +51,38 @@
     "Exceptional point",
     "Metasurface",
     "Diffraction grating"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "トポロジー",
+   "t": "駆動散逸ボソン格子でエネルギー分解したStreda応答と量子幾何を測る",
+   "orig": "Energy-resolved quantum geometry from Streda response: Driven-dissipative bosonic lattices and disordered systems",
+   "s": "一様な強さでランダム位相のポンプと一様な損失をかけた駆動散逸ボソン格子では、固有モード占有がローレンツ型に選別され、状態密度の磁場応答（エネルギー分解Streda応答）を再構成できることを示した。強い乱れの下のトポロジカル・アンダーソン絶縁体の量子幾何の解析にも応用した。",
+   "src": "Letter",
+   "issue": "Vol. 137 Issue 26（12月第4週）",
+   "d": "2026-12-24",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/r2s9-zw81",
+   "k": [
+    "Chern class",
+    "Quantum geometry",
+    "Topological Anderson insulator"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "量子光学",
+   "t": "モアレ超格子を「人工原子アレイ」として量子光学に使う提案",
+   "orig": "Artificial-atom arrays in moire superlattices for quantum optics",
+   "s": "モアレ超格子がほぼ同一の光学遷移エネルギーをもつ人工原子状態の周期配列を自然に作ることに着目し、間隔や電子構造を調整できる原子層厚の発光体アレイとして、単一光子レベルで光を操る固体量子光学基盤になりうることを提案した。",
+   "src": "Letter",
+   "issue": "Vol. 137 Issue 26（12月第4週）",
+   "d": "2026-12-24",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/ls1z-2cbv",
+   "k": [
+    "Moiré pattern",
+    "Quantum optics",
+    "Single-photon source"
    ]
   },
   {
