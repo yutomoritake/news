@@ -1,8 +1,25 @@
 {
  "tab": "optj",
- "updatedAt": "2026-12-25T16:38:06+09:00",
+ "updatedAt": "2026-12-27T16:30:45+09:00",
  "latest": "2026-12-22",
  "items": [
+  {
+   "rel": 2,
+   "kind": "メタサーフェス・量子光学",
+   "t": "量子ドットを埋め込んだ非局所GaAsメタサーフェスで構造化単一光子を直接生成",
+   "orig": "Structured single-photon metasource",
+   "s": "単一量子ドットを非局所GaAsメタサーフェスに直接埋め込み、自然放出を広がった準BICモードに結合させた。横方向のコア・バリア構造でモード体積と分布を調整してパーセル増強とホログラム分解能を両立し、空間的な幾何学位相で軌道角運動量ビームやホログラム像の単一光子放射パターンを生成した。",
+   "src": "eLight 6, 35",
+   "issue": "12月 掲載",
+   "d": "2026-12-21",
+   "url": "https://doi.org/10.1186/s43593-026-00152-x",
+   "k": [
+    "Metasurface",
+    "Bound state in the continuum",
+    "Quantum dot",
+    "Purcell effect"
+   ]
+  },
   {
    "rel": 2,
    "kind": "プラズモニクス",
@@ -69,6 +86,23 @@
     "Fabry–Pérot interferometer",
     "Q factor",
     "Coupled mode theory"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "BIC・テラヘルツ",
+   "t": "Friedrich–Wintgen型BICメタサーフェスでテラヘルツ帯の生体小分子を高感度に識別",
+   "orig": "All‐in‐One Terahertz Biosensors Enabled by FW‐BIC Metadevices for General Applicability and Specific Detection",
+   "s": "2つのモードの干渉で生じるFriedrich–Wintgen型BICを使うテラヘルツメタサーフェスを設計し、2つのパラメータを独立に調整でき作製誤差にも強い素子とした。グルタチオン・グルタミン酸・グリシンを0.1 nmol/µLまで検出し、表面修飾なしで周波数・透過応答の違いから識別した。",
+   "src": "Laser & Photonics Reviews, e72385",
+   "issue": "12月 掲載",
+   "d": "2026-12-20",
+   "url": "https://doi.org/10.1002/lpor.72385",
+   "k": [
+    "Bound state in the continuum",
+    "Terahertz radiation",
+    "Metasurface",
+    "Biosensor"
    ]
   },
   {

@@ -1,8 +1,91 @@
 {
  "tab": "others",
- "updatedAt": "2026-12-26T16:31:15+09:00",
+ "updatedAt": "2026-12-27T16:30:45+09:00",
  "latest": "2027-01-01",
  "items": [
+  {
+   "rel": 1,
+   "kind": "ナノフォトニクス・非周期構造",
+   "t": "超一様（ハイパーユニフォーム）乱れの穴配列でペロブスカイト太陽電池の広帯域吸収増強",
+   "orig": "Nature-inspired hyperuniform nanohole patterning for robust broadband absorption enhancement in perovskite solar cells",
+   "s": "MAPbI3太陽電池の前面ガラスに超一様な乱れを持つナノ穴配列を入れ、周期構造と比べて反射低減・長波長の結合改善・偏光と入射角への鈍感さをFDTDとドリフト拡散の連成計算で示した。短絡電流は21.57から23.92 mA/cm²、効率は21.03%から23.62%に上がると見積もった。",
+   "src": "Nanoscale Advances",
+   "issue": "1月1日 掲載",
+   "d": "2027-01-01",
+   "url": "https://doi.org/10.1039/d6na00570e",
+   "k": [
+    "Hyperuniformity",
+    "Perovskite solar cell",
+    "Light trapping",
+    "Finite-difference time-domain method"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "2層メタサーフェスの相対回転で非回折ベッセルビームを±28.7°走査",
+   "orig": "Cascaded metasurfaces for non-diffracting Bessel beam scanning",
+   "s": "ベッセル位相＋勾配位相の層と勾配位相だけの層を重ね、異なる速さで回転させて勾配位相を連続に変える全誘電体メタデバイスを提案。焦点が非回折領域に留まったままテラヘルツ実験で−28.7°〜+28.7°の連続走査を示し、ピーク強度85%以上、強度・焦点サイズの変動5.1%・3.2%に抑えた。",
+   "src": "Photonics Research 15, 36",
+   "issue": "1月1日 掲載",
+   "d": "2027-01-01",
+   "url": "https://doi.org/10.1364/PRJ.614091",
+   "k": [
+    "Bessel beam",
+    "Metasurface",
+    "Beam steering",
+    "Terahertz radiation"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "有効媒質",
+   "t": "中空ナノ柱・格子配列で屈折率ほぼ1と形状複屈折を同時に調整",
+   "orig": "Near-unity index hollow-core nanostructure arrays with tunable optical anisotropy",
+   "s": "干渉露光と原子層堆積・鋳型除去で大面積の中空ナノ柱・ナノ格子配列を作製。周期300 nmのナノ柱で633 nmにおける有効屈折率は面内1.014・面外1.075、複屈折0.061、ナノ格子では3つの主屈折率を持つ二軸異方性を示し、FDTD計算とも一致した。",
+   "src": "Optical Materials Express 17, 34",
+   "issue": "1月1日 掲載",
+   "d": "2027-01-01",
+   "url": "https://doi.org/10.1364/OME.619460",
+   "k": [
+    "Effective medium approximations",
+    "Birefringence",
+    "Atomic layer deposition",
+    "Interference lithography"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "プラズモニクス",
+   "t": "ギャッププラズモンと金膜SPPを結合させる多段プラズモニック構造でSERS約12倍",
+   "orig": "Hierarchical plasmon hybridization in cascading plasmonic nanostructures through spatial mode overlap and cluster momentum engineering",
+   "s": "ナノギャップの寸法を変えずに、ナノクラスター配列のギャッププラズモンと金膜の表面プラズモンポラリトンを結合させ、結合のない配列に比べSERSを約12倍に高めた。最適なスペーサー厚はSPPの減衰長と結びつくとした。",
+   "src": "Journal of Materials Chemistry C",
+   "issue": "1月1日 掲載",
+   "d": "2027-01-01",
+   "url": "https://doi.org/10.1039/d6tc03367a",
+   "k": [
+    "Surface plasmon polariton",
+    "Plasmonic nanoparticles",
+    "Surface-enhanced Raman spectroscopy"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス（レビュー）",
+   "t": "メタサーフェスを光情報処理の演算器「メタ処理ユニット」として整理するレビュー",
+   "orig": "Meta-processing units: metasurface-based operators for optical information processing [Invited]",
+   "s": "光電変換の前に入出力変換を物理的に実装するメタサーフェス前段をメタ処理ユニットと定義し、光場に直接演算を施す代数型、高次元情報を強度分布に符号化する射影型、回折ニューラルネット型の3段階に分けて、機構・実装例・システム上のトレードオフをまとめた招待レビュー。",
+   "src": "Optical Materials Express 17, 10（Invited Review）",
+   "issue": "1月1日 掲載",
+   "d": "2027-01-01",
+   "url": "https://doi.org/10.1364/OME.605720",
+   "k": [
+    "Metasurface",
+    "Optical computing",
+    "Optical neural network"
+   ]
+  },
   {
    "rel": 1,
    "kind": "メタサーフェス・非線形光学",
@@ -103,6 +186,57 @@
   },
   {
    "rel": 2,
+   "kind": "BIC・キラルメタサーフェス",
+   "t": "テラヘルツメタサーフェスのBICでキラルな超低速光を実現",
+   "orig": "Chiral Ultra-Slow Light Enabled by Bound States in the Continuum in Terahertz Metasurfaces",
+   "s": "テラヘルツ帯のメタサーフェスで連続体中の束縛状態（BIC）を使い、円偏光に依存するキラルな超低速光を実現する研究（要旨未取得のため題名から分かる範囲）。",
+   "src": "Optics Express",
+   "issue": "12月25日 掲載",
+   "d": "2026-12-25",
+   "url": "https://doi.org/10.1364/oe.620409",
+   "k": [
+    "Bound state in the continuum",
+    "Slow light",
+    "Chirality (electromagnetism)",
+    "Terahertz radiation"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス・レーザー",
+   "t": "メタサーフェスを集積したGaNフォトニック結晶面発光レーザーで青色渦ビーム",
+   "orig": "Metasurface-integrated GaN PCSEL architecture for blue vortex-beam generation",
+   "s": "GaN系フォトニック結晶面発光レーザー（PCSEL）にメタサーフェスを組み込み、青色の渦ビームを出す構成を提案した研究（要旨未取得のため題名から分かる範囲）。",
+   "src": "Optics & Laser Technology 210, 117563",
+   "issue": "12月25日 掲載",
+   "d": "2026-12-25",
+   "url": "https://doi.org/10.1016/j.optlastec.2026.117563",
+   "k": [
+    "Photonic crystal",
+    "Optical vortex",
+    "Gallium nitride",
+    "Metasurface"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "人工波動系",
+   "t": "非対称リンク機構で減衰比ゼロの「特異エッジモード」、境界1セルに完全局在",
+   "orig": "Extreme Localization Via a Singular Edge Mode in an Asymmetric Linkage System",
+   "s": "長さの違う2本の剛体棒をねじりばねでつないだセルの鎖を三重対角模型に落とし、エッジモードの周波数と空間減衰比を閉じた式で導出。減衰比がゼロになり境界の1セルだけが動く配置を特定し、実験でも幾何に応じてバルク伝搬から境界閉じ込めへ移る様子を再現した。",
+   "src": "Advanced Science, e79441",
+   "issue": "12月25日 掲載",
+   "d": "2026-12-25",
+   "url": "https://doi.org/10.1002/advs.79441",
+   "k": [
+    "Mechanical metamaterial",
+    "Edge states",
+    "Localization",
+    "Tight binding"
+   ]
+  },
+  {
+   "rel": 2,
    "kind": "非エルミート光学",
    "t": "高次例外点の「部分的な分裂」で残る低次の例外点とその判定法",
    "orig": "Remaining exceptional points from nongeneric splitting in non-Hermitian systems",
@@ -149,6 +283,23 @@
    "issue": "12月24日 掲載",
    "d": "2026-12-24",
    "url": "https://doi.org/10.1364/PRJ.586160"
+  },
+  {
+   "rel": 1,
+   "kind": "トポロジカルフォトニクス・量子光学",
+   "t": "チャーン絶縁体のエッジに2点で結合した巨大原子で光子の保存と方向性放出",
+   "orig": "Phase-Controlled Loading and Directional Release of a Giant-Atom Memory at a Photonic Chern Edge",
+   "s": "2か所でフォトニックなチャーンエッジに結合した巨大原子を考え、2接点の干渉が搬送波周波数で打ち消すと放射が止まり励起を局在状態に保持、片方の結合の符号を反転すると一方向エッジモードへ光子を放出する方式を提案。損失込みのQi–Wu–Zhang格子計算で保存94.7%・取り出し89.5%を示し、乱れへの補正も論じた。",
+   "src": "Photonics 14, 13",
+   "issue": "12月24日 掲載",
+   "d": "2026-12-24",
+   "url": "https://doi.org/10.3390/photonics0004781395",
+   "k": [
+    "Chern insulator",
+    "Edge states",
+    "Quantum memory",
+    "Topological insulator"
+   ]
   },
   {
    "rel": 1,

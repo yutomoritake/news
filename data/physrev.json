@@ -1,6 +1,6 @@
 {
  "tab": "physrev",
- "updatedAt": "2026-12-26T16:31:15+09:00",
+ "updatedAt": "2026-12-27T16:30:45+09:00",
  "latest": "2026-12-24",
  "items": [
   {
@@ -181,6 +181,91 @@
     "Quasinormal mode",
     "Perfectly matched layer",
     "Optical resonator"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "非エルミート物理",
+   "t": "局所・大域マスター方程式を非エルミート有効ハミルトニアンと例外点から比べる",
+   "orig": "Local and global master equations through the lens of non-Hermitian physics",
+   "s": "熱流を運ぶ2量子ビット模型で、局所・大域のLindblad方程式と、量子ジャンプなしの条件付き発展を表す非エルミートハミルトニアンを比較。局所形では例外点が現れる一方、永年近似の大域形では有効ハミルトニアンが正規行列となり例外点を持たないことを示し、片方の熱浴のジャンプだけを除く部分ポストセレクションも調べた。",
+   "src": "Phys. Rev. A 114, 062453",
+   "issue": "12月 掲載",
+   "d": "2026-12-24",
+   "url": "https://journals.aps.org/pra/abstract/10.1103/jz9m-xd4j",
+   "k": [
+    "Exceptional point",
+    "Lindbladian",
+    "Non-Hermitian quantum mechanics",
+    "Open quantum system"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "プラズモニクス",
+   "t": "交互ねじれ多層グラフェンの逆位相プラズモンにギャップが開き減衰しない条件",
+   "orig": "Gapped out-of-phase plasmon modes in alternating-twist multilayer graphene",
+   "s": "交互にねじった多層グラフェンのプラズモンをToeplitz行列の手法で理論解析。同位相モードは通常の√q分散を示す一方、逆位相モードは速度の異なるDiracコーン間の遷移で決まるギャップを持ち、ねじれ角が臨界値（三層で約2.75°）を超えると減衰しないことと、垂直電場での調整を示した。",
+   "src": "Phys. Rev. B 114, 345129",
+   "issue": "12月 掲載",
+   "d": "2026-12-24",
+   "url": "https://journals.aps.org/prb/abstract/10.1103/zndx-6xv5",
+   "k": [
+    "Plasmon",
+    "Twisted bilayer graphene",
+    "Moiré pattern",
+    "Dirac cone"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "トポロジカル音響",
+   "t": "深層学習でフォノニック結晶の界面状態・角状態の周波数を直接逆設計",
+   "orig": "Inverse design of topological interface and corner states in two-dimensional phononic crystals via deep learning",
+   "s": "32×32画素の自由形状単位セルを条件付き変分オートエンコーダで10次元の潜在空間に圧縮し、バンドギャップ・トポロジー・界面状態ギャップ・角状態周波数を予測する順モデルと、狙った周波数のトポロジカル界面状態・角状態を与える構造を出す逆設計ネットワークを構築した。",
+   "src": "Phys. Rev. Applied 26, 064072",
+   "issue": "12月 掲載",
+   "d": "2026-12-24",
+   "url": "https://journals.aps.org/prapplied/abstract/10.1103/rbyr-f3wj",
+   "k": [
+    "Phononic crystal",
+    "Topological order",
+    "Inverse problem",
+    "Autoencoder"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "人工波動系・近接場",
+   "t": "近接場音響ホログラフィーでDirac的超音波結晶のエバネッセント場を3次元再構成",
+   "orig": "High-efficiency experimental nearfield acoustic holography for Dirac-like ultrasonic crystals",
+   "s": "半開放の円筒空洞を六方格子に並べたDirac的超音波結晶の上で、エバネッセント場内の2次元圧力分布を測り、角スペクトル（空間フーリエ変換）で前後に伝搬させて3次元の場を再構成。測定時間を70分の1にし、バンドの各周波数で面外減衰係数とエバネッセント場から自由場への遷移高さを求めた。",
+   "src": "Phys. Rev. Applied",
+   "issue": "12月 掲載",
+   "d": "2026-12-22",
+   "url": "https://journals.aps.org/prapplied/abstract/10.1103/yxkq-twpy",
+   "k": [
+    "Acoustic holography",
+    "Phononic crystal",
+    "Evanescent field",
+    "Angular spectrum method"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタマテリアル・構造化光",
+   "t": "トポロジカル電荷を持つメタ円柱の異常散乱で回転に比例する幾何学位相を得る",
+   "orig": "Coherent geometric phase in anomalous scattering from a single topological meta-cylinder",
+   "s": "金属円柱とメタサーフェス位相変調を組み合わせ固有のトポロジカル電荷を持たせたメタ円柱で、TM偏光入射時の軌道角運動量モード変換を理論・数値で解析。散乱場に構造の回転角に比例して0〜2πで連続に変わる幾何学位相が生じ、干渉で全磁場振幅が周期的に強め合い・打ち消し合うことを示した。",
+   "src": "Phys. Rev. A",
+   "issue": "12月 掲載",
+   "d": "2026-12-21",
+   "url": "https://journals.aps.org/pra/abstract/10.1103/y1mp-6gff",
+   "k": [
+    "Geometric phase",
+    "Orbital angular momentum of light",
+    "Metasurface",
+    "Scattering"
    ]
   },
   {

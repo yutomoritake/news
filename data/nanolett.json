@@ -1,8 +1,25 @@
 {
  "tab": "nanolett",
- "updatedAt": "2026-12-26T16:31:15+09:00",
- "latest": "2026-12-24",
+ "updatedAt": "2026-12-27T16:30:45+09:00",
+ "latest": "2026-12-25",
  "items": [
+  {
+   "rel": 2,
+   "kind": "トポロジカルフォトニクス",
+   "t": "2つのトポロジカル角状態を結合した「光分子」で高β単一モードナノレーザー",
+   "orig": "High-β Single-Mode Nanolaser Based on Topological Corner-State Optical Molecule",
+   "s": "量子ドットを含む2次元SSH格子フォトニック結晶で2つの角状態を強く結合させ、C2パリティが逆の混成モード（蝶ネクタイ状の局在）をつくった。中央の空孔を除いて片方のモードと利得領域の重なりを高め単一モード化し、連続光励起で閾値0.57 μW、自然放出結合係数β=0.84を得た。",
+   "src": "Nano Letters",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-25",
+   "url": "https://pubs.acs.org/doi/10.1021/acs.nanolett.6c04926",
+   "k": [
+    "Topological insulator",
+    "Su–Schrieffer–Heeger model",
+    "Nanolaser",
+    "Quantum dot"
+   ]
+  },
   {
    "rel": 2,
    "kind": "メタサーフェス・キラル光学",
