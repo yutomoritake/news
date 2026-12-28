@@ -1,8 +1,41 @@
 {
  "tab": "physrev",
- "updatedAt": "2026-12-27T16:30:45+09:00",
- "latest": "2026-12-24",
+ "updatedAt": "2026-12-28T16:30:50+09:00",
+ "latest": "2026-12-26",
  "items": [
+  {
+   "rel": 2,
+   "kind": "トポロジカルフォトニクス",
+   "t": "二重ゼロ屈折率媒質を挟み、トポロジカルエッジ状態を幅の広い一方向伝搬路に拡張",
+   "orig": "Unidirectional propagation of spatially extended topological edge states in a double-zero-index photonic crystal",
+   "s": "異なるバルクトポロジーをもつフォトニック結晶の間に、誘電率と透磁率がともにほぼゼロの媒質を挿入。内部で位相がほとんど進まない性質により、界面波数ゼロのカイラルエッジ状態が幅の広いチャネルに拡がることを示し、理想・有効媒質の両方のフルウェーブ計算で直線路と鋭い曲がりでの一方向で頑健な伝搬を確認した。",
+   "src": "Phys. Rev. B",
+   "issue": "12月 掲載",
+   "d": "2026-12-22",
+   "url": "https://journals.aps.org/prb/abstract/10.1103/hhtj-nntd",
+   "k": [
+    "Photonic crystal",
+    "Topological insulator",
+    "Metamaterial"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "キラル光学",
+   "t": "非キラルなメタ原子の低対称格子で、円偏光の掌性を保つ共鳴反射",
+   "orig": "Low-symmetry lattices of nonchiral meta-atoms for resonant handedness-preserving reflection",
+   "s": "円形の誘電体ディスクや穴を菱形・単斜格子に並べた周期構造で、反射後も円偏光の掌性が保たれる共鳴反射をフルウェーブ計算で探索し、ほぼ完全な掌性保存反射の領域を特定。形状ずれ・材料損失・入射角への頑健性を調べ、水平鏡面について偶奇の異なるほぼ縮退した2モードの干渉が起源であることを結合モード理論で示した。",
+   "src": "Phys. Rev. B 114, 365420",
+   "issue": "12月 掲載",
+   "d": "2026-12-21",
+   "url": "https://journals.aps.org/prb/abstract/10.1103/s9jm-ckfg",
+   "k": [
+    "Circular polarization",
+    "Chirality (electromagnetism)",
+    "Coupled mode theory",
+    "Metasurface"
+   ]
+  },
   {
    "rel": 2,
    "kind": "非エルミート光学",
@@ -181,6 +214,71 @@
     "Quasinormal mode",
     "Perfectly matched layer",
     "Optical resonator"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "プラズモニクス",
+   "t": "オットー配置の金属サブ波長格子でのスプーフ表面プラズモン励起を解析模型で記述",
+   "orig": "Modal theory of spoof surface plasmons excitation on one-dimensional subwavelength metal gratings in the Otto configuration: Unimodal approximation",
+   "s": "1次元の金属矩形溝格子に全反射減衰（オットー配置）でスプーフ表面プラズモンを励起する問題を、溝内を単一モードで近似したモード展開で解き、反射係数の閉形式を導出。反射を背景と共鳴の寄与に分けて臨界結合条件を与え、プリズム–格子間隔の臨界ギャップ曲線が金属損失や溝内吸収に敏感なことを示した（テラヘルツ域）。",
+   "src": "Phys. Rev. B 114, 345419",
+   "issue": "12月 掲載",
+   "d": "2026-12-22",
+   "url": "https://journals.aps.org/prb/abstract/10.1103/4239-73nz",
+   "k": [
+    "Surface plasmon polariton",
+    "Attenuated total reflectance",
+    "Diffraction grating"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "熱放射",
+   "t": "長距離の近接場熱輻射輸送を、材料パラメータの相図で整理",
+   "orig": "Transport phase diagrams for long-range near-field thermal radiation: A materials genome perspective",
+   "s": "極性材料とプラズモニック材料（ローレンツ・ドルーデ模型）の多層平板系で、共鳴周波数・Q値・留数を軸に熱伝達係数の減衰指数から輸送相図を作成。高Q・低留数の材料が長距離輸送に有利で、主偏光のTMからTEへの移行だけでなく、低損失なTM表面ポラリトン単独でもバリスティック的な輸送が起こることを示した。",
+   "src": "Phys. Rev. B",
+   "issue": "12月 掲載",
+   "d": "2026-12-22",
+   "url": "https://journals.aps.org/prb/abstract/10.1103/yzp7-4vgh",
+   "k": [
+    "Near-field radiative heat transfer",
+    "Thermal radiation",
+    "Polariton"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "ハイブリッド量子系",
+   "t": "YIGナノビームの光・磁気・機械結晶で、光子–マグノン–フォノンの三者結合を設計",
+   "orig": "On-chip YIG optomagnomechanical crystal for tripartite photon-magnon-phonon coupling",
+   "s": "円孔を並べた1次元YIGナノビームの欠陥共振器に、光モード（202 THz、Q≈7×10^5）、5.87 GHzの機械呼吸モード、マグノンを同時に閉じ込める構造を提案。光機械結合と磁歪結合を介して実効的な光子–マグノン結合37 MHz・協同度7.92が得られると計算し、作製誤差への頑健性も評価した。",
+   "src": "Phys. Rev. B",
+   "issue": "12月 掲載",
+   "d": "2026-12-22",
+   "url": "https://journals.aps.org/prb/abstract/10.1103/5vp5-ldx2",
+   "k": [
+    "Yttrium iron garnet",
+    "Optomechanics",
+    "Magnon",
+    "Photonic crystal"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "ポラリトン",
+   "t": "結合した2つの励起子ポラリトン凝縮体に時間結晶が現れる条件を理論で導出",
+   "orig": "Time crystals in coupled exciton-polariton condensates",
+   "s": "非コヒーレントな利得と線形・非線形散逸をもつ半導体微小共振器中の同一な2凝縮体を量子論で扱い、平均場の相図を解析的に求めた。Kerr非線形性と非線形散逸の比が5/4を超えると、粒子数が初期条件によらず周期振動する時間結晶相が現れ、数値の分岐図とも一致した。",
+   "src": "Phys. Rev. Research",
+   "issue": "12月 掲載",
+   "d": "2026-12-26",
+   "url": "https://journals.aps.org/prresearch/abstract/10.1103/gmgw-1z85",
+   "k": [
+    "Time crystal",
+    "Exciton-polariton",
+    "Bose–Einstein condensate"
    ]
   },
   {

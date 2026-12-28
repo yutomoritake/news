@@ -1,8 +1,25 @@
 {
  "tab": "acsphot",
- "updatedAt": "2026-12-26T16:31:15+09:00",
- "latest": "2026-12-24",
+ "updatedAt": "2026-12-28T16:30:50+09:00",
+ "latest": "2026-12-26",
  "items": [
+  {
+   "rel": 1,
+   "kind": "ナノフォトニクス",
+   "t": "金基板上のWS2マイクロディスクで、ささやきの回廊モードが間接発光を縁に移し増強",
+   "orig": "Plasmon-Assisted Whispering-Gallery Radiation Relocates and Brightens Indirect Emission in Multilayer WS2 Microdisks",
+   "s": "Al2O3スペーサを挟んだ金基板上の多層WS2マイクロディスクで、間接遷移の発光が励起した中心ではなく縁からリング状に強く出ることを観測。金属と結合したTE系のささやきの回廊モードが面外のプラズモン近接場成分をもち縁での外部結合を助けるためで、SiO2上の薄片に比べ最大34.6倍に増強した。",
+   "src": "ACS Photonics",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-26",
+   "url": "https://doi.org/10.1021/acsphotonics.6c01718",
+   "k": [
+    "Whispering-gallery wave",
+    "Tungsten disulfide",
+    "Surface plasmon",
+    "Photoluminescence"
+   ]
+  },
   {
    "rel": 1,
    "kind": "BIC",

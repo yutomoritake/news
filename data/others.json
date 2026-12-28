@@ -1,6 +1,6 @@
 {
  "tab": "others",
- "updatedAt": "2026-12-27T16:30:45+09:00",
+ "updatedAt": "2026-12-28T16:30:50+09:00",
  "latest": "2027-01-01",
  "items": [
   {
@@ -199,6 +199,23 @@
     "Slow light",
     "Chirality (electromagnetism)",
     "Terahertz radiation"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "陽極酸化で作るTiO2ナノスロット構造で、電場と磁場が別々の場所に局在",
+   "orig": "Wavelength-dependent Spatial Localization of Electric and Magnetic Fields in a TiO2 Nano-Slot Metasurface Formed by High-Voltage Anodization",
+   "s": "レーザー干渉リソグラフィと高電圧陽極酸化を組み合わせ、周期400 nm・溝幅約20 nmのTiO2/Tiナノスロット構造を電子線描画なしで作製。可視域に複数の共鳴（548〜741 nm）を観測し、RCWA・FDTD計算から電場はスロット内の空気に、磁場は変位電流のループでTiO2殻内に局在し、その分離が波長に依存することを示した。",
+   "src": "ACS Omega",
+   "issue": "12月25日 掲載",
+   "d": "2026-12-25",
+   "url": "https://doi.org/10.1021/acsomega.6c09729",
+   "k": [
+    "Metamaterial",
+    "Anodizing",
+    "Titanium dioxide",
+    "Rigorous coupled-wave analysis"
    ]
   },
   {
