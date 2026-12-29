@@ -1,8 +1,25 @@
 {
  "tab": "physrev",
- "updatedAt": "2026-12-28T16:30:50+09:00",
+ "updatedAt": "2026-12-29T16:30:10+09:00",
  "latest": "2026-12-26",
  "items": [
+  {
+   "rel": 2,
+   "kind": "導波路QED・光の多体物理",
+   "t": "相互作用する導波路QEDの不純物模型で、光子のモット絶縁体的状態と超流動相を予言",
+   "orig": "Quantum optical impurity models in interacting waveguide QED",
+   "s": "結合共振器列の各サイトにカー非線形があり、原子不純物のまわりに光子が束縛される模型を解析。Jaynes–Cummings型の引力的束縛と光子間斥力の競合で少数光子束縛状態がどう形成されるかを調べ、不純物の周期配列と充填率に応じてモット的絶縁状態や長距離相関をもつ超流動相が現れる相図を大規模数値計算で示した。",
+   "src": "Phys. Rev. A",
+   "issue": "12月 掲載",
+   "d": "2026-12-24",
+   "url": "https://journals.aps.org/pra/abstract/10.1103/73tr-tf82",
+   "k": [
+    "Waveguide quantum electrodynamics",
+    "Bose–Hubbard model",
+    "Jaynes–Cummings model",
+    "Mott insulator"
+   ]
+  },
   {
    "rel": 2,
    "kind": "トポロジカルフォトニクス",
@@ -214,6 +231,40 @@
     "Quasinormal mode",
     "Perfectly matched layer",
     "Optical resonator"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "人工ゲージ場・平坦バンド",
+   "t": "スピントに依存する人工磁束を入れたLieb格子で、片方のスピンだけ平坦バンドで伝搬を抑える",
+   "orig": "Spin-selective spectral flattening and wave-packet dynamics in a flux-engineered Lieb lattice",
+   "s": "スピン依存のパイエルス位相で上向きスピンに半磁束、下向きにゼロ磁束がかかるLieb格子を解析。上向きスピンのスペクトルに零エネルギーの平坦サブバンドが2本現れ、厳密なAharonov–Bohmケージングではないが波束の広がりが強く抑えられること、磁束の反転で遅い・速いチャネルが入れ替わることを示した。",
+   "src": "Phys. Rev. A 114, 063323",
+   "issue": "12月 掲載",
+   "d": "2026-12-24",
+   "url": "https://journals.aps.org/pra/abstract/10.1103/csks-8yq9",
+   "k": [
+    "Lieb lattice",
+    "Flat band",
+    "Peierls substitution",
+    "Aharonov–Bohm effect"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "非エルミート物理・開放量子系",
+   "t": "自然放出を正しく扱うと、損失のある系は非相反（非エルミート）な貯蔵庫結合で記述される",
+   "orig": "Spontaneous emission as a bridge from lindbladian to nonreciprocal reservoirs",
+   "s": "2つの貯蔵庫をつなぐ状態が、誘導・自然放出で反トラップ状態に結合して粒子を失う系を考察。通常のリンドブラッド形式では足りず、非相反（非エルミート）な貯蔵庫結合を含む有効記述が必要であることを示し、損失電流の量子ゼノン効果などの観測可能な帰結を計算した。冷却原子での実験との関係も論じた。",
+   "src": "Phys. Rev. Research",
+   "issue": "12月 掲載",
+   "d": "2026-12-26",
+   "url": "https://journals.aps.org/prresearch/abstract/10.1103/jccb-msgs",
+   "k": [
+    "Lindbladian",
+    "Spontaneous emission",
+    "Non-Hermitian quantum mechanics",
+    "Quantum Zeno effect"
    ]
   },
   {

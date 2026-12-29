@@ -1,8 +1,41 @@
 {
  "tab": "others",
- "updatedAt": "2026-12-28T16:30:50+09:00",
+ "updatedAt": "2026-12-29T16:30:10+09:00",
  "latest": "2027-01-01",
  "items": [
+  {
+   "rel": 1,
+   "kind": "プラズモニクス・強結合",
+   "t": "ドープ半導体ナノ粒子の内部でプラズモンと励起子が結合し発光を増強・調整",
+   "orig": "Intrinsic plasmon–exciton coupling enables enhanced and tunable photoluminescence in Zn-doped AgIn5S8 nanoparticles",
+   "s": "ZnドープAgIn5S8ナノ粒子では、ドーパントで決まる自由キャリアが局在プラズモンを生み、粒子内の励起子と結合して外部の金属構造なしに発光が増強・青方偏移することを励起発光マップで示した。結合振動子模型でスペクトルを再現し結合強度を求めた。",
+   "src": "Materials Horizons",
+   "issue": "1月1日 掲載",
+   "d": "2027-01-01",
+   "url": "https://doi.org/10.1039/d6mh01779g",
+   "k": [
+    "Localized surface plasmon",
+    "Exciton",
+    "Photoluminescence",
+    "Strong coupling"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "プラズモニクス",
+   "t": "ナノポーラス金の光化学合成を追い、局在プラズモンから混成プラズモンへの移り変わりを観測",
+   "orig": "Tracking plasmon hybridization during the photochemical synthesis of nanoporous gold",
+   "s": "液晶テンプレートと紫外光による室温のボトムアップ合成でナノポーラス金膜を作り、消光スペクトルと計算で、並んだ金ナノ粒子の局在表面プラズモンから、連結した網目構造の幅広い混成プラズモンモードへ移る過程を追跡した。膜は均一なSERS活性を示した。",
+   "src": "Nanoscale Advances",
+   "issue": "1月1日 掲載",
+   "d": "2027-01-01",
+   "url": "https://doi.org/10.1039/d6na00813e",
+   "k": [
+    "Nanoporous gold",
+    "Plasmon",
+    "Surface-enhanced Raman spectroscopy"
+   ]
+  },
   {
    "rel": 1,
    "kind": "ナノフォトニクス・非周期構造",
@@ -182,6 +215,39 @@
     "Tip-enhanced Raman spectroscopy",
     "Surface plasmon polariton",
     "Near-field scanning optical microscope"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "非エルミート光学・メタサーフェス",
+   "t": "ディラック半金属メタサーフェスの例外点を電気的に呼び出してテラヘルツ論理ゲート",
+   "orig": "Optical logic gates with ultrahigh contrast ratios enabled by actively addressed exceptional points in Dirac semimetal metasurfaces",
+   "s": "ディラック半金属と金のストリップを周期配列し、近接場で結合した直交2モードの例外点（EP）をフェルミ準位の調整で能動的に実現する設計を計算で提案。円偏光入射でEP近傍に非対称な円偏光変換が現れ、その2つの透過状態でNAND・NOT演算を消光比約47 dBで実現できるとした。",
+   "src": "Journal of Nanophotonics 20(4), 046004",
+   "issue": "12月27日 掲載",
+   "d": "2026-12-27",
+   "url": "https://doi.org/10.1117/1.JNP.20.046004",
+   "k": [
+    "Exceptional point",
+    "Metasurface",
+    "Dirac semimetal",
+    "Terahertz radiation"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス・センシング",
+   "t": "有機結晶DASTを使い電気的に調整できる多重共鳴メタサーフェスで屈折率センシング",
+   "orig": "DAST-based electrically tunable multiresonant metasurface for refractive index sensing",
+   "s": "電気光学有機結晶DASTを用いて電気的に共鳴を調整できる多重共鳴メタサーフェスを、屈折率センサーとして提案した論文（要旨は取得できず、題名から分かる範囲のみ）。",
+   "src": "Optics Communications 627, 134125",
+   "issue": "12月26日 掲載",
+   "d": "2026-12-26",
+   "url": "https://doi.org/10.1016/j.optcom.2026.134125",
+   "k": [
+    "Metasurface",
+    "Electro-optic effect",
+    "Refractive index"
    ]
   },
   {
@@ -845,6 +911,22 @@
    "k": [
     "Hong–Ou–Mandel effect",
     "Metasurface"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "可変メタサーフェス",
+   "t": "伸縮する2層メタサーフェスで、超広帯域の色消しのまま焦点距離を連続可変",
+   "orig": "Ultra-broadband achromatic continuously tunable varifocal metalens based on stretchable bilayer metasurfaces",
+   "s": "色消し集光の位相を基準波長での集光位相と分散補償に分け、PDMS中の2層メタサーフェスに別々に担わせた。1050〜1600 nmで円偏光の色消し集光を保ちつつ、半径方向の伸長で焦点距離を55〜98 μmに連続可変でき、平均集光効率約50%を計算で示した。",
+   "src": "Optical Materials Express 17(1), 115",
+   "issue": "12月15日 掲載",
+   "d": "2026-12-15",
+   "url": "https://doi.org/10.1364/OME.620136",
+   "k": [
+    "Metalens",
+    "Achromatic lens",
+    "Polydimethylsiloxane"
    ]
   },
   {

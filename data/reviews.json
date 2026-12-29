@@ -1,8 +1,25 @@
 {
  "tab": "reviews",
- "updatedAt": "2026-12-25T16:38:06+09:00",
+ "updatedAt": "2026-12-29T16:30:10+09:00",
  "latest": "2026-12-24",
  "items": [
+  {
+   "rel": 1,
+   "kind": "物性（レビュー）",
+   "t": "第一原理から見るポーラロン：有効ハミルトニアンと多体計算を一つの枠組みに",
+   "orig": "Polarons from first principles",
+   "s": "電子・正孔が格子のひずみをまとった準粒子ポーラロンについて、歴史的な有効ハミルトニアン、密度汎関数理論にもとづく手法、多体の第一原理手法を概観し、これらをつなぐ場の理論的な枠組みを示したレビュー。スペクトル関数・輸送・光学特性の計算や、励起子ポーラロン・自己束縛励起子も扱う。",
+   "src": "Rev. Mod. Phys. 98, 045004",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-16",
+   "url": "https://journals.aps.org/rmp/abstract/10.1103/pkz4-pqhv",
+   "k": [
+    "Polaron",
+    "Quasiparticle",
+    "Density functional theory",
+    "Electron–phonon coupling"
+   ]
+  },
   {
    "rel": 1,
    "kind": "量子技術（マイクロ波–光変換）",

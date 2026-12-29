@@ -1,8 +1,25 @@
 {
  "tab": "optj",
- "updatedAt": "2026-12-28T16:30:50+09:00",
- "latest": "2026-12-25",
+ "updatedAt": "2026-12-29T16:30:10+09:00",
+ "latest": "2026-12-27",
  "items": [
+  {
+   "rel": 2,
+   "kind": "メタサーフェス・ホログラフィー",
+   "t": "全ストークス最適化で、波長ごとに偏光分布まで設計したベクトル・メタホログラム",
+   "orig": "Dispersion-engineered vectorial meta-holography via full-Stokes optimization",
+   "s": "異方性アモルファスSiナノピラーの波長依存応答をニューラルネットで微分可能に模型化し、再生像の空間的な全ストークス分布そのものを目的関数にして逆設計。3波長でそれぞれ偏光が連続的に変わるベクトルホログラムを実験で再生し、偏光次数の異なる構造化ベクトル光の多重生成や3次元への拡張も示した。",
+   "src": "Advanced Photonics 9(2), 026005",
+   "issue": "12月 掲載",
+   "d": "2026-12-27",
+   "url": "https://doi.org/10.1117/1.AP.9.2.026005",
+   "k": [
+    "Metasurface",
+    "Holography",
+    "Stokes parameters",
+    "Inverse design"
+   ]
+  },
   {
    "rel": 2,
    "kind": "メタサーフェス・量子光学",
@@ -86,6 +103,38 @@
     "Fabry–Pérot interferometer",
     "Q factor",
     "Coupled mode theory"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス・イメージング",
+   "t": "角度に感じるメタ画素3種で表面テクスチャを見分ける「テクスチャ撮像」",
+   "orig": "Texture imaging with angle-sensitive meta-pixels",
+   "s": "入射光の角度分布に情報があることに着目し、色覚が3種類の錐体で色を見分けるのにならって、角度応答の異なる3種のメタサーフェス画素と簡単な後処理で多様な表面テクスチャやホログラム的特徴を識別する新しい撮像法を提案した。",
+   "src": "eLight 6, 34",
+   "issue": "12月 掲載",
+   "d": "2026-12-18",
+   "url": "https://doi.org/10.1186/s43593-026-00142-z",
+   "k": [
+    "Metasurface",
+    "Image sensor",
+    "Computer vision"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "ランダムレーザー・乱れた媒質",
+   "t": "散乱境界の粗さを設計し、拡散型ランダムレーザーの拡がったモードの振る舞いを制御",
+   "orig": "Soft-Template-Engineered Scattering Boundaries Reveal Boundary-Mediated Extended-Mode Dynamics in Diffusive Random Lasers",
+   "s": "ソフトテンプレートの座屈で粗さを調整できる散乱境界を弱散乱ランダムレーザーの周囲に作り、拡がった準モードが相関した状態から独立発振へ急変して線幅0.06 nmの少数の発振線が現れることを示した。計算では境界が準モードの減衰率の分布とモード間相互作用を変えていた。",
+   "src": "Nanophotonics 15(24), e70424",
+   "issue": "12月 掲載",
+   "d": "2026-12-25",
+   "url": "https://doi.org/10.1002/nap2.70424",
+   "k": [
+    "Random laser",
+    "Quasinormal mode",
+    "Scattering"
    ]
   },
   {

@@ -1,6 +1,6 @@
 {
  "tab": "arxiv",
- "updatedAt": "2026-12-28T16:30:50+09:00",
+ "updatedAt": "2026-12-29T16:30:10+09:00",
  "latest": "2026-12-25",
  "items": [
   {
@@ -1440,38 +1440,6 @@
     "Bloch oscillations",
     "Quantum entanglement",
     "Landau–Zener formula"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "メタサーフェス",
-   "t": "MgF2ナノ構造で遠紫外120〜150 nm帯のメタレンズを設計",
-   "orig": "MgF$_2$ metaoptics for FUV applications",
-   "s": "バルクMgF2基板上のナノ構造MgF2層・膜を用い、波長120〜150 nmの遠紫外で動く色収差型と広帯域アクロマート型のメタレンズを数値設計した。厚い透過光学系の吸収損失と色分散を抑えられると提案している。",
-   "src": "physics.optics · new",
-   "issue": "12月15日 の新着",
-   "d": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.19304",
-   "k": [
-    "Metasurface",
-    "Metalens",
-    "Ultraviolet"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "非エルミート光学",
-   "t": "時間遅れコヒーレント帰還で共振器系に例外点を任意パラメータで作る",
-   "orig": "Feedback control of exceptional points and topological phases",
-   "s": "光共振器と補助ボソンモードの結合系に、利得と位相シフトを持つ時間遅れコヒーレント帰還を加える理論。精密なパラメータ調整なしに例外点を生成でき、例外点が固有値曲面で幾何的に特徴づけられるトポロジカル相を分けることを示した。",
-   "src": "cond-mat.mtrl-sci · new（quant-ph にもクロスリスト）",
-   "issue": "12月15日 の新着",
-   "d": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.19278",
-   "k": [
-    "Exceptional point",
-    "Non-Hermitian quantum mechanics",
-    "Feedback"
    ]
   }
  ]

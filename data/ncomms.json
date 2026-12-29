@@ -1,6 +1,6 @@
 {
  "tab": "ncomms",
- "updatedAt": "2026-12-24T16:47:06+09:00",
+ "updatedAt": "2026-12-29T16:30:10+09:00",
  "latest": "2026-12-23",
  "items": [
   {
@@ -246,38 +246,6 @@
     "Metasurface",
     "Holography",
     "Multiplexing"
-   ]
-  },
-  {
-   "rel": 2,
-   "kind": "非局所メタサーフェス・キラリティ",
-   "t": "ニオブ酸リチウム非局所メタサーフェスで第二高調波のキラリティを連続制御",
-   "orig": "Continuous control of second-harmonic chirality through lithium niobate nonlocal metasurface",
-   "s": "キラルでないニオブ酸リチウムの非局所メタサーフェスで、ポンプ光の偏光を回すだけで第二高調波の円偏光の向きと度合いを連続的に変えた（掲載ページの紹介文による）。",
-   "src": "Article",
-   "issue": "12月7日 オンライン掲載",
-   "d": "2026-12-07",
-   "url": "https://www.nature.com/articles/s41467-026-80096-5",
-   "k": [
-    "Second-harmonic generation",
-    "Metasurface",
-    "Chirality (electromagnetism)"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "メタサーフェス",
-   "t": "メタサーフェスを使った偏光LiDARで多次元の物体認識",
-   "orig": "Metasurface-empowered polarization LiDAR for multi-dimensional perception",
-   "s": "1台のLiDARで距離・速度・全ストークス偏光を測り、実物体と鏡像などの虚像を区別した（掲載ページの紹介文による）。",
-   "src": "Article",
-   "issue": "12月5日 オンライン掲載",
-   "d": "2026-12-05",
-   "url": "https://www.nature.com/articles/s41467-026-79950-3",
-   "k": [
-    "Lidar",
-    "Metasurface",
-    "Stokes parameters"
    ]
   }
  ]

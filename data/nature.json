@@ -1,6 +1,6 @@
 {
  "tab": "nature",
- "updatedAt": "2026-12-24T16:47:06+09:00",
+ "updatedAt": "2026-12-29T16:30:10+09:00",
  "latest": "2026-12-23",
  "items": [
   {
@@ -1144,20 +1144,6 @@
     "HIV",
     "Polo-like kinase",
     "T helper cell"
-   ]
-  },
-  {
-   "kind": "有機化学",
-   "t": "遊離アミンのC–Hアミノ化でアゼチジンを一段階合成",
-   "orig": "One-step azetidine synthesis by C(sp3)–H amination of free amines",
-   "s": "（要旨は未取得）原題によると、遊離アミンのC(sp3)–H結合をアミノ化し、四員環のアゼチジンを一段階で合成する方法を報告している。",
-   "src": "Article",
-   "issue": "12月8日 オンライン掲載",
-   "d": "2026-12-08",
-   "url": "https://www.nature.com/articles/s41586-026-11516-1",
-   "k": [
-    "Azetidine",
-    "Amination"
    ]
   }
  ]
