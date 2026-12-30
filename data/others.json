@@ -1,8 +1,88 @@
 {
  "tab": "others",
- "updatedAt": "2026-12-29T16:30:10+09:00",
+ "updatedAt": "2026-12-30T16:31:03+09:00",
  "latest": "2027-01-01",
  "items": [
+  {
+   "rel": 2,
+   "kind": "BIC・キラル光学",
+   "t": "全誘電体メタサーフェスで頑健な固有キラル準BIC",
+   "orig": "Intrinsic chiral quasi-bound states in the continuum with exceptional robustness in all-dielectric metasurfaces",
+   "s": "全誘電体メタサーフェスで、構造そのもののキラリティに由来する準BIC（固有キラル準BIC）が高い頑健性をもつことを扱う論文。要旨が取得できず、題名から分かる範囲の紹介。",
+   "src": "Optics Express",
+   "issue": "12月28日 掲載",
+   "d": "2026-12-28",
+   "url": "https://doi.org/10.1364/oe.619648",
+   "k": [
+    "Bound state in the continuum",
+    "Metasurface",
+    "Chirality (electromagnetism)"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "フォノンポラリトン",
+   "t": "カナリゼーションしたフォノンポラリトンの面内ビーム分割と波面制御",
+   "orig": "In-plane beam splitting and wavefront control of canalized phonon polaritons",
+   "s": "一方向に回折せず進む（カナリゼーション）フォノンポラリトンを面内で分割し、波面を制御することを扱う論文。要旨が取得できず、題名から分かる範囲の紹介。",
+   "src": "Optics Express",
+   "issue": "12月28日 掲載",
+   "d": "2026-12-28",
+   "url": "https://doi.org/10.1364/oe.624390",
+   "k": [
+    "Phonon polariton",
+    "Wavefront",
+    "Beam splitter"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "相変化材料",
+   "t": "イオン注入でGST薄膜に結晶相と非晶質相を並べて作る",
+   "orig": "Reconfigurable Lateral Phase Coexistence of GST by Selective Ion Beam Doping for Active Optical Devices",
+   "s": "Ge2Sb2Te5薄膜にV族元素を選択的にイオン注入し、低濃度では照射損傷が結晶化を促し、高濃度では不純物が非晶質を安定化させることを示した。As注入で結晶化の温度を分け、リソグラフィと熱処理で同じ膜内に非晶質と結晶の領域を並べて光学応答を制御。",
+   "src": "Advanced Photonics Research 8(1), e70327",
+   "issue": "12月28日 掲載",
+   "d": "2026-12-28",
+   "url": "https://doi.org/10.1002/adpr.70327",
+   "k": [
+    "GeSbTe",
+    "Phase-change material",
+    "Ion implantation"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "スプーフプラズモン・非線形",
+   "t": "電気でプログラムできる非線形スプーフ表面プラズモン",
+   "orig": "All-electrically programmable nonlinear spoof plasmonics",
+   "s": "容量の空間勾配を電気的にプログラムできるスプーフ表面プラズモンポラリトン導波路で、変換光学により幾何変換を容量勾配に写し、非線形モードの位相を分布的に補償。変換効率最大2.93%、帯域最大1.56 GHz（4.6倍）などの第二高調波発生モードをマイクロ秒で切り替えた。",
+   "src": "National Science Review, nwag791",
+   "issue": "12月28日 掲載",
+   "d": "2026-12-28",
+   "url": "https://doi.org/10.1093/nsr/nwag791",
+   "k": [
+    "Spoof surface plasmon",
+    "Second-harmonic generation",
+    "Transformation optics"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "テラヘルツ・メタサーフェス",
+   "t": "スピンと周波数でビームの行き先を選ぶTHz複素振幅メタサーフェス",
+   "orig": "Spin-frequency selective beam routing enabled by non-interleaved complex-amplitude terahertz metasurfaces",
+   "s": "素子を交互配置しない複素振幅変調型のテラヘルツメタサーフェスで、入射光のスピン（円偏光）と周波数に応じてビームの向きを振り分けることを扱う論文。要旨が取得できず、題名から分かる範囲の紹介。",
+   "src": "Optics and Lasers in Engineering 211, 110366",
+   "issue": "12月28日 掲載",
+   "d": "2026-12-28",
+   "url": "https://doi.org/10.1016/j.optlaseng.2026.110366",
+   "k": [
+    "Metasurface",
+    "Terahertz radiation",
+    "Circular polarization"
+   ]
+  },
   {
    "rel": 1,
    "kind": "プラズモニクス・強結合",

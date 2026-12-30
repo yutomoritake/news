@@ -1,7 +1,7 @@
 {
  "tab": "reviews",
- "updatedAt": "2026-12-29T16:30:10+09:00",
- "latest": "2026-12-24",
+ "updatedAt": "2026-12-30T16:31:03+09:00",
+ "latest": "2026-12-28",
  "items": [
   {
    "rel": 1,
@@ -34,6 +34,21 @@
     "Quantum computing",
     "Quantum network",
     "Transducer"
+   ]
+  },
+  {
+   "kind": "ソフトマター・アクティブ物質（レビュー）",
+   "t": "粘性流体中のアクティブ粒子に起こる自発的対称性の破れ",
+   "orig": "Colloquium: Spontaneous symmetry breaking of active particles in viscous environments",
+   "s": "等方的な粒子が非線形性と不安定性による自発的対称性の破れで自走する仕組みを、レイノルズ数ゼロのストークス流れで整理したコロキウム。Quincke回転や化学的に活性な粒子の基本模型を、縮退したピッチフォーク分岐の標準形で論じる。",
+   "src": "Rev. Mod. Phys. 98, 041002（Colloquium）",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-28",
+   "url": "https://journals.aps.org/rmp/abstract/10.1103/cpxs-gtq8",
+   "k": [
+    "Active matter",
+    "Spontaneous symmetry breaking",
+    "Stokes flow"
    ]
   },
   {

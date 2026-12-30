@@ -1,8 +1,25 @@
 {
  "tab": "optj",
- "updatedAt": "2026-12-29T16:30:10+09:00",
- "latest": "2026-12-27",
+ "updatedAt": "2026-12-30T16:31:03+09:00",
+ "latest": "2026-12-28",
  "items": [
+  {
+   "rel": 2,
+   "kind": "フォトニック結晶・BIC",
+   "t": "運動量空間の偏光と分散を別々に設計する多機能フォトニック結晶スラブ",
+   "orig": "Multifunctional Photonic Crystal Slabs via Momentum‐Domain Polarization and Dispersion Engineering",
+   "s": "BICをもつフォトニック結晶スラブで、運動量空間の異なる自由度を独立に使う設計を提案。反転対称なスラブで空間分散（高域通過フィルタ）と運動量空間の偏光渦を両立させ、4f系なしで分解能6.2 μmのエッジ検出とガウスビームからの光渦生成を実験で示した。対称性を破ったスラブで円偏光に関わる機能を加える設計も数値で示す。",
+   "src": "Nanophotonics 15(24), e70427",
+   "issue": "12月 掲載",
+   "d": "2026-12-27",
+   "url": "https://doi.org/10.1002/nap2.70427",
+   "k": [
+    "Photonic crystal",
+    "Bound state in the continuum",
+    "Optical vortex",
+    "Edge detection"
+   ]
+  },
   {
    "rel": 2,
    "kind": "メタサーフェス・ホログラフィー",
@@ -103,6 +120,22 @@
     "Fabry–Pérot interferometer",
     "Q factor",
     "Coupled mode theory"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス・無線通信",
+   "t": "時空間コーディング・メタサーフェスで方向選択的な無線通信",
+   "orig": "Directional modulation and spectrum control by space-time coding metasurfaces for direction-selective wireless communications",
+   "s": "時空間コーディングメタサーフェスで基本周波数のビームを狙った方向へ向けつつ高調波を抑え、他の方向では複数の高調波が重なって復調を妨げる方式を提案。時間安定比を指標に符号化行列を最適化し、測定で意図した方向だけ確実に通信できることを示した。",
+   "src": "Advanced Photonics 8(6), 066006",
+   "issue": "12月 掲載",
+   "d": "2026-12-28",
+   "url": "https://doi.org/10.1117/1.AP.8.6.066006",
+   "k": [
+    "Metasurface",
+    "Beam steering",
+    "Harmonic"
    ]
   },
   {

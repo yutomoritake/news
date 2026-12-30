@@ -1,8 +1,24 @@
 {
  "tab": "nmat",
- "updatedAt": "2026-12-29T16:30:10+09:00",
- "latest": "2026-12-23",
+ "updatedAt": "2026-12-30T16:31:03+09:00",
+ "latest": "2026-12-24",
  "items": [
+  {
+   "rel": 1,
+   "kind": "ポラリトン",
+   "t": "ペロブスカイトのポラリトンをチップ上の回路に",
+   "orig": "On-chip perovskite polariton circuits",
+   "s": "ハロゲン化鉛ペロブスカイトの励起子ポラリトンをチップ上の回路として使う研究を取り上げた解説記事。フィードと文献データベースに要旨が無く、題名から分かる範囲の紹介。",
+   "src": "解説（種類はフィードに記載なし）",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-24",
+   "url": "https://www.nature.com/articles/s41563-026-02841-x",
+   "k": [
+    "Polariton",
+    "Perovskite (structure)",
+    "Photonic integrated circuit"
+   ]
+  },
   {
    "rel": 1,
    "kind": "非エルミート光学・バイオセンサー",
@@ -66,6 +82,63 @@
     "Quantum entanglement"
    ],
    "rel": 1
+  },
+  {
+   "kind": "材料（誘電体）",
+   "t": "結晶性の誘電体をウエハー規模で",
+   "orig": "Crystalline dielectrics at wafer scale",
+   "s": "結晶性の誘電体をウエハー規模で作ることを題材にした解説記事。要旨が得られず、題名から分かる範囲の紹介。",
+   "src": "解説（種類はフィードに記載なし）",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-24",
+   "url": "https://www.nature.com/articles/s41563-026-02849-3",
+   "k": [
+    "Dielectric",
+    "Wafer (electronics)"
+   ]
+  },
+  {
+   "kind": "磁性",
+   "t": "マルチフェロイックBiFeO3はオルターマグネットだった",
+   "orig": "An altermagnetic identity for multiferroic BiFeO3",
+   "s": "マルチフェロイック物質BiFeO3をオルターマグネットとして捉える研究を取り上げた解説記事。要旨が得られず、題名から分かる範囲の紹介。",
+   "src": "解説（種類はフィードに記載なし）",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-24",
+   "url": "https://www.nature.com/articles/s41563-026-02838-6",
+   "k": [
+    "Altermagnetism",
+    "Bismuth ferrite",
+    "Multiferroics"
+   ]
+  },
+  {
+   "kind": "材料科学",
+   "t": "「忘れる」時間スケールを手なずける",
+   "orig": "Taming the timescales of forgetting",
+   "s": "「忘却」の時間スケールを制御することを題材にした解説記事。要旨が得られず、対象となる材料や素子は本文で確認が必要。",
+   "src": "解説（種類はフィードに記載なし）",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-24",
+   "url": "https://www.nature.com/articles/s41563-026-02840-y",
+   "k": [
+    "Forgetting",
+    "Materials science"
+   ]
+  },
+  {
+   "kind": "電池",
+   "t": "厚い電極で硫黄の利用率を高める",
+   "orig": "Pushing higher sulfur utilization in thick electrodes",
+   "s": "厚い電極で硫黄の利用率を高めることを題材にした解説記事。要旨が得られず、題名から分かる範囲の紹介。",
+   "src": "解説（種類はフィードに記載なし）",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-24",
+   "url": "https://www.nature.com/articles/s41563-026-02846-6",
+   "k": [
+    "Lithium–sulfur battery",
+    "Electrode"
+   ]
   },
   {
    "kind": "メモリスタ",

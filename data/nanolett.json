@@ -1,7 +1,7 @@
 {
  "tab": "nanolett",
- "updatedAt": "2026-12-27T16:30:45+09:00",
- "latest": "2026-12-25",
+ "updatedAt": "2026-12-30T16:31:03+09:00",
+ "latest": "2026-12-28",
  "items": [
   {
    "rel": 2,
@@ -100,6 +100,38 @@
     "Metasurface",
     "Geometric phase",
     "Polarization (waves)"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "光と物質の強結合",
+   "t": "単一分子接合の電流に現れる光と物質の強結合の痕跡",
+   "orig": "Steady-State Current Signatures of Strong Light–Matter Coupling in Single-Molecule Junctions",
+   "s": "STMブレークジャンクションで実現されている単一分子の強結合について、非平衡量子輸送の半古典写像法で計算し、定常電流に単一分子の結合の直接的な痕跡が現れることを示した。電極の接続、核の運動、空間構造をもつ電磁モード、溶媒に対する頑健さも調べた。",
+   "src": "Nano Letters",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-28",
+   "url": "https://pubs.acs.org/doi/10.1021/acs.nanolett.6c04961",
+   "k": [
+    "Molecular electronics",
+    "Scanning tunneling microscope",
+    "Polariton"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "量子光源（レビュー）",
+   "t": "ペロブスカイトナノ結晶：量子光源から量子情報技術へ",
+   "orig": "Lead-Halide Perovskite Nanocrystals: Moving from Quantum Light Sources toward Quantum Information Technologies",
+   "s": "単一のハロゲン化鉛ペロブスカイトナノ結晶が室温で明滅やスペクトル拡散を起こしにくい性質を合成法とともに整理し、低温での励起子微細構造、コヒーレント光学測定、協同的な量子発光の進展をまとめたレビュー。",
+   "src": "Nano Letters · Review",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-28",
+   "url": "https://pubs.acs.org/doi/10.1021/acs.nanolett.6c05387",
+   "k": [
+    "Single-photon source",
+    "Nanocrystal",
+    "Exciton"
    ]
   },
   {

@@ -1,8 +1,40 @@
 {
  "tab": "physrev",
- "updatedAt": "2026-12-29T16:30:10+09:00",
- "latest": "2026-12-26",
+ "updatedAt": "2026-12-30T16:31:03+09:00",
+ "latest": "2026-12-28",
  "items": [
+  {
+   "rel": 2,
+   "kind": "非エルミートトポロジー",
+   "t": "対称性に頼らない非エルミートのゼロモードと一般化ブリルアン領域の分裂",
+   "orig": "Symmetry-agnostic topology, generalized Brillouin zone fragmentation, and spectral equivalence in a general two-band non-Hermitian model",
+   "s": "一般的な2バンドの1次元非エルミート模型を厳密に解き、保護する対称性なしに縮退ゼロモードが残ること、GBZが孤立したループに分裂すること、同じGBZでも空間分布が異なりうる「スペクトル等価」を示した。特異値分解と擬スペクトル解析で点ギャップに守られたゼロモードを代数的なものと区別。",
+   "src": "Phys. Rev. B 114, 355132",
+   "issue": "12月 掲載",
+   "d": "2026-12-28",
+   "url": "https://journals.aps.org/prb/abstract/10.1103/zv3r-6j5q",
+   "k": [
+    "Non-Hermitian quantum mechanics",
+    "Brillouin zone",
+    "Pseudospectrum"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "例外点",
+   "t": "固有空間ごと合体する「例外的欠損」を示す最小の可解模型",
+   "orig": "Exceptional deficiency in a minimal exactly solvable non-Hermitian model: Parallel channels, switchable dynamics, and two-frequency sensing",
+   "s": "一方向結合で2つの2サイト系をつないだ4サイト非エルミート模型を厳密に解き、固有ベクトル単位でなく固有空間全体が合体する例外的欠損を解析。±E0に並ぶ2つの例外チャネルにより、t²sin²(E0t)型の時間成長、結合の向きで切り替わる伝搬／局在、2周波数でのセンシング応答が生じることを示した。",
+   "src": "Phys. Rev. Research 8, 043296",
+   "issue": "12月 掲載",
+   "d": "2026-12-28",
+   "url": "https://journals.aps.org/prresearch/abstract/10.1103/j66t-88n3",
+   "k": [
+    "Exceptional point",
+    "Non-Hermitian quantum mechanics",
+    "Sensor"
+   ]
+  },
   {
    "rel": 2,
    "kind": "導波路QED・光の多体物理",
@@ -231,6 +263,69 @@
     "Quasinormal mode",
     "Perfectly matched layer",
     "Optical resonator"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "Mie散乱・光学力",
+   "t": "金属表面近くのMie粒子にかかる、指向性散乱が生む光学力",
+   "orig": "Directional scattering induced optical forces on a Mie particle near a metal interface",
+   "s": "金属界面近くの共鳴誘電体ナノ粒子で、多重極の干渉が自由空間と表面プラズモンポラリトンの両方への指向性散乱を生み、その反跳で力の向きと大きさが決まることを電気・磁気双極子模型と全波計算で示した。放射圧を打ち消す交差ビーム配置では力の向きをほぼ2π回せる。",
+   "src": "Phys. Rev. B 114, 355414",
+   "issue": "12月 掲載",
+   "d": "2026-12-28",
+   "url": "https://journals.aps.org/prb/abstract/10.1103/l5q1-yckm",
+   "k": [
+    "Mie scattering",
+    "Optical tweezers",
+    "Surface plasmon polariton"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "非エルミート多体物理",
+   "t": "スクイージングを加えたDicke模型に現れる非エルミートな超放射相",
+   "orig": "Non-Hermiticity of an anomalous superradiant phase",
+   "s": "散逸の無いエルミートなスクイージング・Dicke模型で、スクイージングが利得と損失の固有モードを入れ替える実効的PT対称性を生み、例外点でその対称性が破れて複素励起スペクトルをもつ異常な動的超放射相が現れることを示した。結合の位相を人工磁束として非相反な量子増幅もできる。",
+   "src": "Phys. Rev. A 114, 063718",
+   "issue": "12月 掲載",
+   "d": "2026-12-28",
+   "url": "https://journals.aps.org/pra/abstract/10.1103/vk4c-flhj",
+   "k": [
+    "Dicke model",
+    "Superradiance",
+    "Exceptional point"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "フォノニック結晶",
+   "t": "非局所結合を加えたSSH型フォノニック結晶で分散を自在に設計",
+   "orig": "Nonlocal Su-Schrieffer-Heeger phononic crystals for exact tailoring of band structures",
+   "s": "SSH模型のばね–質量鎖に最近接を超える非局所結合を加えると、単位胞あたり2自由度の1次元鎖で任意に指定した2バンドの分散関係を解析的に正確に実現できることを示し、2原子鎖設計の制約を超えた。",
+   "src": "Phys. Rev. B 114, 324309",
+   "issue": "12月 掲載",
+   "d": "2026-12-28",
+   "url": "https://journals.aps.org/prb/abstract/10.1103/y5x9-rycq",
+   "k": [
+    "Su–Schrieffer–Heeger model",
+    "Phononic crystal",
+    "Acoustic metamaterial"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "光と物質の強結合",
+   "t": "超強結合領域での光と物質の相互作用の基本的な上限",
+   "orig": "Fundamental bound on light-matter interactions for the ultrastrong coupling regime",
+   "s": "超強結合領域で光と物質の相互作用の強さに課される基本的な上限を扱う論文。要旨が取得できず、題名から分かる範囲の紹介。",
+   "src": "Phys. Rev. Research",
+   "issue": "12月 掲載",
+   "d": "2026-12-28",
+   "url": "https://journals.aps.org/prresearch/abstract/10.1103/x3cq-sfc4",
+   "k": [
+    "Ultrastrong coupling",
+    "Light–matter interaction"
    ]
   },
   {

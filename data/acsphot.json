@@ -1,8 +1,24 @@
 {
  "tab": "acsphot",
- "updatedAt": "2026-12-28T16:30:50+09:00",
- "latest": "2026-12-26",
+ "updatedAt": "2026-12-30T16:31:03+09:00",
+ "latest": "2026-12-28",
  "items": [
+  {
+   "rel": 1,
+   "kind": "プラズモニクス・光ピンセット",
+   "t": "二重ナノホールの形状最適化で単一タンパク質の光トラップを効率化",
+   "orig": "Morphology-Driven Optimization of Double Nanoholes for Efficient and Sensitive Plasmonic Optical Trapping",
+   "s": "金の二重ナノホール（DNH）によるプラズモニック光ピンセットで、ギャップの幅と長さ、尖端の曲率、テーパー、密着層と金膜の厚さ、穴内の柱などを、実際に作った形状の評価と組み合わせたパラメータ計算で最適化。低い光パワーで捕捉時の透過変化と電場増強を大きくする2つの設計を示した。",
+   "src": "ACS Photonics",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-28",
+   "url": "https://doi.org/10.1021/acsphotonics.6c02256",
+   "k": [
+    "Optical tweezers",
+    "Surface plasmon",
+    "Protein"
+   ]
+  },
   {
    "rel": 1,
    "kind": "ナノフォトニクス",

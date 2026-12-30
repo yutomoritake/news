@@ -1,8 +1,24 @@
 {
  "tab": "prl",
- "updatedAt": "2026-12-26T16:31:15+09:00",
- "latest": "Vol. 137 Issue 26",
+ "updatedAt": "2026-12-30T16:31:03+09:00",
+ "latest": "Vol. 137 Issue 27",
  "items": [
+  {
+   "rel": 1,
+   "kind": "量子フォトニクス",
+   "t": "1個の二準位エミッタでの繰り返し散乱による高忠実度の光子ゲート",
+   "orig": "High Fidelity Photon-Photon Gates by Scattering off a Two-Level Quantum Emitter",
+   "s": "カイラル（片側）導波路中の1個の二準位エミッタで光子パルスを何度も散乱させ、2次分散と時間的な位相シフトで作る調和トラップでパルスをガウス形に保つ方式を提案。数値最適化で制御Zゲート忠実度約99.2%、17回の散乱でベル状態測定の成功確率約99.6%を示した。",
+   "src": "Letter · PRL 137, 273802",
+   "issue": "Vol. 137 Issue 27（12月第5週）",
+   "d": "2026-12-28",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/szts-rbjy",
+   "k": [
+    "Waveguide quantum electrodynamics",
+    "Quantum logic gate",
+    "Bell state"
+   ]
+  },
   {
    "rel": 2,
    "kind": "非エルミート物理",
@@ -624,229 +640,6 @@
    "k": [
     "Spin ice",
     "Duality (mathematics)"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "人工ゲージ場",
-   "t": "人工光ゲージ場でチップ上に中赤外のレインボー局在",
-   "orig": "On-Chip Rainbow Localization from Synthetic Photonic Gauge Fields",
-   "s": "孤立したほぼ平坦なバンド上に人工ゲージ場をつくり、チップ上で頑健な中赤外のレインボー局在（波長ごとに異なる位置への光の閉じ込め）を実現した。",
-   "src": "Editors' Suggestion",
-   "issue": "Vol. 137 Issue 23（12月第1週）",
-   "d": "2026-12-04",
-   "url": "https://journals.aps.org/prl/abstract/10.1103/qcwv-xlg7",
-   "k": [
-    "Synthetic gauge field",
-    "Flat band",
-    "Mid-infrared"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "近接場・スピン",
-   "t": "エバネッセント波のベクトル場は普遍的に右手系のキラリティをもつ",
-   "orig": "Universal Right-Hand Chirality of Evanescent Vector Fields",
-   "s": "源のないエバネッセント波に右手の法則が成り立つことを提案し、複数の波動場に共通するスピン–運動量ロッキングを統一的に説明した。",
-   "src": "Editors' Suggestion",
-   "issue": "Vol. 137 Issue 23（12月第1週）",
-   "d": "2026-12-04",
-   "url": "https://journals.aps.org/prl/abstract/10.1103/x1vs-n287",
-   "k": [
-    "Evanescent field",
-    "Spin–orbit interaction of light",
-    "Chirality (physics)"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "非エルミート物理",
-   "t": "擬エルミートな量子ウォークでのスケールフリー局在",
-   "orig": "Scale-Free Localization in Pseudo-Hermitian Quantum Walk",
-   "s": "（要旨は未取得）原題によると、擬エルミートな量子ウォークで、局在長が系の大きさに比例するスケールフリー局在が現れることを扱っている。",
-   "src": "Letter",
-   "issue": "Vol. 137 Issue 23（12月第1週）",
-   "d": "2026-11-30",
-   "url": "https://journals.aps.org/prl/abstract/10.1103/mqng-hgb1",
-   "k": [
-    "Non-Hermitian quantum mechanics",
-    "Quantum walk",
-    "Pseudo-Hermitian operator"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "時間変調媒質",
-   "t": "支配方程式が時間境界での波の散乱をどう決めるか",
-   "orig": "How Governing Equations Shape the Wave Scattering at Temporal Interfaces",
-   "s": "（要旨は未取得）原題によると、媒質の性質が時間的に急変する「時間境界」での波の散乱が、系を記述する方程式の形によってどう変わるかを論じている。",
-   "src": "Letter",
-   "issue": "Vol. 137 Issue 23（12月第1週）",
-   "d": "2026-12-04",
-   "url": "https://journals.aps.org/prl/abstract/10.1103/hmzs-tcqj",
-   "k": [
-    "Time-varying medium",
-    "Scattering"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "フォノンポラリトン",
-   "t": "フォノンポラリトンと長波長誘電応答の微視的理論",
-   "orig": "Microscopic Theory of Phonon Polaritons and Long-Wavelength Dielectric Response",
-   "s": "（要旨は未取得）原題によると、フォノンポラリトンと長波長での誘電応答を微視的な理論から導いている。",
-   "src": "Letter",
-   "issue": "Vol. 137 Issue 23（12月第1週）",
-   "d": "2026-12-01",
-   "url": "https://journals.aps.org/prl/abstract/10.1103/67y3-r627",
-   "k": [
-    "Phonon polariton",
-    "Permittivity"
-   ]
-  },
-  {
-   "d": "2026-12-01",
-   "issue": "Vol. 137 Issue 23（12月第1週）",
-   "kind": "光学",
-   "orig": "Three-Dimensional Optical Knots from Intensity Caustics",
-   "s": "新しいタイプの結び目状の光の構造で、微粒子を捕えて動かせることを示した。Physics誌でも紹介。",
-   "src": "Editors' Suggestion",
-   "t": "強度コースティクスからつくる3次元の光の結び目",
-   "url": "https://journals.aps.org/prl/abstract/10.1103/mfzh-6ssx",
-   "k": [
-    "Caustic (optics)",
-    "Knot theory",
-    "Optical vortex"
-   ],
-   "rel": 1
-  },
-  {
-   "kind": "量子情報",
-   "t": "量子ネットワークのベル非局所性を最小限の測定で示す",
-   "orig": "Minimal Example of Quantum Network Bell Nonlocality",
-   "s": "量子ネットワークの非局所性は、通常のベル試験に必要な4つではなく3つの2値変数の測定で検出できることを示した。",
-   "src": "Editors' Suggestion",
-   "issue": "Vol. 137 Issue 23（12月第1週）",
-   "d": "2026-12-03",
-   "url": "https://journals.aps.org/prl/abstract/10.1103/8dj9-xp98",
-   "k": [
-    "Bell's theorem",
-    "Quantum network"
-   ]
-  },
-  {
-   "kind": "高エネルギー核物理",
-   "t": "光核反応で原子核内パートン分布の変化が位置に依存することを観測",
-   "orig": "Observation of Position-Dependent Modifications of Nuclear Parton Distributions in Photonuclear Pb+Pb Collisions with the ATLAS Detector",
-   "s": "鉛原子核の超周辺衝突から、原子核の縁ではパートン分布の変化が見られない可能性を示し、変化が半径方向の位置に依存することを示唆した。",
-   "src": "Editors' Suggestion",
-   "issue": "Vol. 137 Issue 23（12月第1週）",
-   "d": "2026-12-03",
-   "url": "https://journals.aps.org/prl/abstract/10.1103/gl6b-2lbg",
-   "k": [
-    "Parton (particle physics)",
-    "ATLAS experiment"
-   ]
-  },
-  {
-   "kind": "量子乱流",
-   "t": "3次元量子乱流で中間スケールを飛ばす非局所的なエネルギー輸送",
-   "orig": "Nonlocal Energy Transfer Mechanism in Three-Dimensional Quantum Turbulence",
-   "s": "超流動乱流のシミュレーションで、エネルギーが中間スケールを経ずに大きなスケールから非常に小さなスケールへ直接移ることを示した。",
-   "src": "Editors' Suggestion",
-   "issue": "Vol. 137 Issue 23（12月第1週）",
-   "d": "2026-12-03",
-   "url": "https://journals.aps.org/prl/abstract/10.1103/bfg4-qq4w",
-   "k": [
-    "Quantum turbulence",
-    "Superfluidity"
-   ]
-  },
-  {
-   "kind": "超伝導",
-   "t": "バルク超格子で有限運動量ペアリング状態の巨大な面内臨界磁場",
-   "orig": "Exceedingly Large In-Plane Critical Field of Finite-Momentum Pairing State in Bulk Superlattices",
-   "s": "設計したファンデルワールス超格子で、バルク超伝導体の有限運動量ペアリング状態を明らかにした。",
-   "src": "Editors' Suggestion",
-   "issue": "Vol. 137 Issue 23（12月第1週）",
-   "d": "2026-12-04",
-   "url": "https://journals.aps.org/prl/abstract/10.1103/qtf9-lpgg",
-   "k": [
-    "Fulde–Ferrell–Larkin–Ovchinnikov phase",
-    "Critical field",
-    "Superlattice"
-   ]
-  },
-  {
-   "kind": "物性理論",
-   "t": "菱面体グラフェンで金属的なウィグナー結晶",
-   "orig": "Crystals Caught Doping: Metallic Wigner Crystals in Rhombohedral Graphene",
-   "s": "自己ドープしたウィグナー結晶が金属的になることを示し、広い金属相と逆向きのホール伝導度を説明した。",
-   "src": "Editors' Suggestion",
-   "issue": "Vol. 137 Issue 23（12月第1週）",
-   "d": "2026-11-30",
-   "url": "https://journals.aps.org/prl/abstract/10.1103/qg7j-1z28",
-   "k": [
-    "Wigner crystal",
-    "Graphene"
-   ]
-  },
-  {
-   "kind": "アクティブマター",
-   "t": "磁性流体中で球形アクティブコロイドが磁場を横切って動く",
-   "orig": "Directional Symmetry Breaking of Spherical Active Colloids by Magnetoviscous Coupling",
-   "s": "磁性をもたないアクティブコロイドが、自己推進を保ったまま磁性流体中で磁場を横切る向きに動くことを示した。",
-   "src": "Editors' Suggestion",
-   "issue": "Vol. 137 Issue 23（12月第1週）",
-   "d": "2026-11-30",
-   "url": "https://journals.aps.org/prl/abstract/10.1103/7fjb-5b5z",
-   "k": [
-    "Active matter",
-    "Ferrofluid",
-    "Colloid"
-   ]
-  },
-  {
-   "d": "2026-12-02",
-   "issue": "Vol. 137 Issue 23（12月第1週）",
-   "kind": "物性",
-   "orig": "Chiral Surface Phonons",
-   "s": "NaCl(001)の最表層で、ブリルアンゾーン内のフォノンの左右の利きをマップした研究（Pols & Spaldin）。表紙にも選ばれた。",
-   "src": "Editors' Suggestion（表紙）",
-   "t": "表面フォノンのカイラリティ（NaCl）",
-   "url": "https://journals.aps.org/prl/abstract/10.1103/27k7-1zv3",
-   "k": [
-    "Phonon",
-    "Chirality (physics)"
-   ]
-  },
-  {
-   "d": "2026-11-30",
-   "issue": "Vol. 137 Issue 23（12月第1週）",
-   "kind": "原子核・計測",
-   "orig": "Solid-State Nuclear Clock Based on VUV Absorption Spectroscopy of Th229",
-   "s": "Th229の原子核遷移を固体中で吸収分光して時計にする研究。Physics誌でも紹介。",
-   "src": "Editors' Suggestion",
-   "t": "Th229の真空紫外吸収分光による固体原子核時計",
-   "url": "https://journals.aps.org/prl/abstract/10.1103/kpbs-7d6l",
-   "k": [
-    "Nuclear clock",
-    "Isotopes of thorium",
-    "Vacuum ultraviolet"
-   ]
-  },
-  {
-   "d": "2026-12-01",
-   "issue": "Vol. 137 Issue 23（12月第1週）",
-   "kind": "原子・量子",
-   "orig": "Experimental Demonstration of the Timelike Unruh Effect with a Trapped-Ion System",
-   "s": "実現不可能な加速度が必要とされてきた現象を、イオンの内部の時計を変調することで再現した。Physics誌でも紹介。",
-   "src": "Editors' Suggestion",
-   "t": "トラップイオンで時間的ウンルー効果を実証",
-   "url": "https://journals.aps.org/prl/abstract/10.1103/fckc-3kbv",
-   "k": [
-    "Unruh effect",
-    "Trapped-ion quantum computer"
    ]
   }
  ]
