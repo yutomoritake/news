@@ -1,8 +1,41 @@
 {
  "tab": "physrev",
- "updatedAt": "2026-12-30T16:31:03+09:00",
- "latest": "2026-12-28",
+ "updatedAt": "2026-12-31T16:31:56+09:00",
+ "latest": "2026-12-29",
  "items": [
+  {
+   "rel": 2,
+   "kind": "非エルミートトポロジー",
+   "t": "周期駆動で利得・損失SSH格子のPT対称性が再び戻り、界面状態が再局在する",
+   "orig": "Floquet revival of topological localization through reentrant PT symmetry",
+   "s": "利得・損失をもつ非エルミートSSH格子に周期駆動をかけると、1周期内の非可換な時間発展がFloquetスペクトルを組み替え、利得損失を強めるにつれてPT対称性の破れと回復が交互に起きることを示した。PT破れで広がったドメインウォール状態が、PT非破れ相の再出現で再び局在する。",
+   "src": "Phys. Rev. Research 8, 043300",
+   "issue": "12月 掲載",
+   "d": "2026-12-29",
+   "url": "https://journals.aps.org/prresearch/abstract/10.1103/k9n3-6yv9",
+   "k": [
+    "Su–Schrieffer–Heeger model",
+    "Non-Hermitian quantum mechanics",
+    "Floquet theory"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "非エルミート光学",
+   "t": "利得・損失のある導波路で、マクスウェル方程式の枠内での双直交性を整理",
+   "orig": "Biorthogonality of guided modes in non-Hermitian electromagnetism",
+   "s": "利得と損失をもつ相反な非エルミート導波路で、非共役なローレンツ相反性から導くモード直交関係（電場と磁場を含む）と、随伴演算子から得る双直交関係の関係を、ベクトル電場波動方程式を伝搬定数の二次固有値問題として定式化して結びつけた。",
+   "src": "Phys. Rev. A",
+   "issue": "12月 掲載",
+   "d": "2026-12-11",
+   "url": "https://journals.aps.org/pra/abstract/10.1103/1jf9-3bvh",
+   "k": [
+    "Biorthogonal system",
+    "Non-Hermitian quantum mechanics",
+    "Reciprocity (electromagnetism)",
+    "Waveguide (optics)"
+   ]
+  },
   {
    "rel": 2,
    "kind": "非エルミートトポロジー",
@@ -263,6 +296,70 @@
     "Quasinormal mode",
     "Perfectly matched layer",
     "Optical resonator"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "非エルミート物理",
+   "t": "キャビティ・マグノニクスで「特異点ネクサス」を動的に周回し、決定論的なキラル状態移送",
+   "orig": "Dynamically encircling a singularity nexus for chiral state transfer",
+   "s": "非線形キャビティ・マグノニクス系で、安定状態の曲面が合流する「特異点ネクサス」をつくり、そのまわりを動的に周回させて決定論的なキラル状態移送を実験で示した。例外点周回のように散逸の蓄積に左右されず、定常状態の大域的な幾何から生じる。",
+   "src": "Phys. Rev. Applied 26, 064081",
+   "issue": "12月 掲載",
+   "d": "2026-12-29",
+   "url": "https://journals.aps.org/prapplied/abstract/10.1103/tlq5-6c3f",
+   "k": [
+    "Exceptional point",
+    "Magnonics",
+    "Bistability"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "散乱・波動制御",
+   "t": "複雑な散乱系の散乱行列からフィッシャー情報演算子を作り、隠れた散乱体を測り狙う",
+   "orig": "Measurement and optimal targeting of a hidden scatterer in a complex environment utilizing fisher information",
+   "s": "多重散乱する非エルミートな複雑系の散乱行列Sを局所摂動のパラメータで微分してフィッシャー情報演算子を作り、その主固有ベクトルでパラメータ変化を散乱行列だけから定量測定できることを実験で示した。変化を元に戻す反復補償や、隠れた散乱体へのエネルギー集中にも使った。",
+   "src": "Phys. Rev. Research",
+   "issue": "12月 掲載",
+   "d": "2026-12-29",
+   "url": "https://journals.aps.org/prresearch/abstract/10.1103/tgcd-hgsk",
+   "k": [
+    "Fisher information",
+    "Scattering parameters",
+    "Multiple scattering theory"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "量子センシング",
+   "t": "NV中心の意図しない電荷遷移は、フォノン支援の反ストークス励起が原因",
+   "orig": "Phonon-assisted charge cycling of nitrogen-vacancy centers in diamond",
+   "s": "単一NV中心で、NV0のゼロフォノン線より低いエネルギーの光でもNV−へ電荷が移る現象を、フォノン支援の反ストークス励起によると特定。定量模型から、ZPL近くでは低エネルギー音響フォノン、長波長側では40 meVのモードが効くことを示した。",
+   "src": "Phys. Rev. B 114, 355201",
+   "issue": "12月 掲載",
+   "d": "2026-12-29",
+   "url": "https://journals.aps.org/prb/abstract/10.1103/rrgf-74zk",
+   "k": [
+    "Nitrogen-vacancy center",
+    "Zero-phonon line and phonon sideband",
+    "Phonon"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "プラズモニクス",
+   "t": "AlGaAsに埋め込んだBi・Sbナノ粒子で、バンドギャップ近くに局在プラズモン共鳴",
+   "orig": "Localized surface plasmon resonance in systems of group-V nanoparticles embedded in Al x Ga 1 − x As matrix",
+   "s": "AlxGa1−xAs母体にBi・Sb・As・Pのナノ粒子を埋め込み、バンドギャップ近くに局在表面プラズモン共鳴を作れるかを計算。BiとSbは適し、AsとPは向かない。Al組成x>0.6の母体では希薄なBi・Sb粒子でも光学応答を大きく変えられる。",
+   "src": "Phys. Rev. B 114, 365202",
+   "issue": "12月 掲載",
+   "d": "2026-12-29",
+   "url": "https://journals.aps.org/prb/abstract/10.1103/66pw-2rlj",
+   "k": [
+    "Localized surface plasmon",
+    "Aluminium gallium arsenide",
+    "Metamaterial"
    ]
   },
   {

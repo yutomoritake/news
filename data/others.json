@@ -1,8 +1,56 @@
 {
  "tab": "others",
- "updatedAt": "2026-12-30T16:31:03+09:00",
+ "updatedAt": "2026-12-31T16:31:56+09:00",
  "latest": "2027-01-01",
  "items": [
+  {
+   "rel": 2,
+   "kind": "メタサーフェス",
+   "t": "Si-GSSTメタサーフェスで、変位による放射結合の制御と偏光無依存の相変化同調を両立",
+   "orig": "Displacement-controlled radiative access for polarization-independent phase-change tuning in a silicon-GSST metasurface",
+   "s": "正方単位胞に4つの同じSi複合共振器と小さなGSST領域を置いたメタサーフェスを数値設計。対角変位で半周期並進対称性を破りつつC4vを保ち、折り返したモードに放射の出口を開くことで、偏光無依存のまま3.93 µm付近の透過極小を結晶化で約7.34 nm同調し、全相状態で透過率0.061以下を保った。",
+   "src": "Journal of Physics D: Applied Physics",
+   "issue": "12月29日 掲載",
+   "d": "2026-12-29",
+   "url": "https://doi.org/10.1088/1361-6463/aed3a4",
+   "k": [
+    "Metasurface",
+    "Phase-change material",
+    "Q factor"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "非エルミート準結晶",
+   "t": "非エルミートAubry–André–Harper準結晶で、三重の相転移とハイブリッド・スキン効果",
+   "orig": "Triple phase transitions and hybrid skin effects: phase factor engineering in non-Hermitian Aubry–André–Harper quasicrystals",
+   "s": "相反・非相反ホッピングをもつ非エルミートAubry–André–Harper準結晶模型で、位相因子δの調整により複素スペクトル・局在・スペクトル巻き数が同時に変わることを示した。開放境界では端に集まる状態とバルクに残る状態が共存するハイブリッド・スキン効果と、トポロジカル端状態の出現も見られた。",
+   "src": "Physica Scripta 102, 015912",
+   "issue": "12月29日 掲載",
+   "d": "2026-12-29",
+   "url": "https://doi.org/10.1088/1402-4896/aec9a9",
+   "k": [
+    "Aubry–André model",
+    "Quasicrystal",
+    "Non-Hermitian quantum mechanics"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "非エルミート光学",
+   "t": "例外点まわりの巻き付きで、高Q共鳴をトポロジカルに組み替える",
+   "orig": "Topological Reconfiguration of High-Q Resonances via Exceptional-Point Winding",
+   "s": "例外点のまわりの巻き付き（ワインディング）を使って高Q共鳴をトポロジカルに再構成する研究（題名による。要旨は取得できなかった）。",
+   "src": "Optics Express",
+   "issue": "12月28日 掲載",
+   "d": "2026-12-28",
+   "url": "https://doi.org/10.1364/oe.618657",
+   "k": [
+    "Exceptional point",
+    "Q factor",
+    "Winding number"
+   ]
+  },
   {
    "rel": 2,
    "kind": "BIC・キラル光学",

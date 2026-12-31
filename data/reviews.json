@@ -1,8 +1,24 @@
 {
  "tab": "reviews",
- "updatedAt": "2026-12-30T16:31:03+09:00",
- "latest": "2026-12-28",
+ "updatedAt": "2026-12-31T16:31:56+09:00",
+ "latest": "2026-12-29",
  "items": [
+  {
+   "rel": 1,
+   "kind": "量子光学",
+   "t": "ボソンサンプリングの理論から量子計算優位性の実証までを総覧",
+   "orig": "Boson sampling: From theory to postclassical computation",
+   "s": "多光子干渉による非汎用の量子計算モデルであるボソンサンプリングについて、計算複雑性の基礎からJiuzhang実験などガウス型ボソンサンプリングの実証、追い上げる古典近似アルゴリズムとの競争までをまとめたレビュー。",
+   "src": "Rev. Mod. Phys. 98, 045006",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-29",
+   "url": "https://journals.aps.org/rmp/abstract/10.1103/6rzr-tv7w",
+   "k": [
+    "Boson sampling",
+    "Hong–Ou–Mandel effect",
+    "Quantum supremacy"
+   ]
+  },
   {
    "rel": 1,
    "kind": "物性（レビュー）",
@@ -356,21 +372,6 @@
    "k": [
     "Quantum key distribution",
     "Decoy state"
-   ]
-  },
-  {
-   "kind": "多体物理",
-   "t": "原子気体と2次元半導体のポーラロン（レビュー）",
-   "orig": "Polarons in atomic gases and two-dimensional semiconductors",
-   "s": "極低温気体と原子層半導体のポーラロン物理を比較するレビュー。",
-   "src": "Rev. Mod. Phys. 98, 035002",
-   "issue": "Reviews of Modern Physics 2026年9月",
-   "d": "2026-09-02",
-   "url": "https://journals.aps.org/rmp/abstract/10.1103/4nng-bb9z",
-   "k": [
-    "Polaron",
-    "Ultracold atom",
-    "Transition metal dichalcogenide monolayers"
    ]
   }
  ]

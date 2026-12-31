@@ -1,8 +1,41 @@
 {
  "tab": "acsphot",
- "updatedAt": "2026-12-30T16:31:03+09:00",
- "latest": "2026-12-28",
+ "updatedAt": "2026-12-31T16:31:56+09:00",
+ "latest": "2026-12-29",
  "items": [
+  {
+   "rel": 2,
+   "kind": "トポロジカルフォトニクス",
+   "t": "薄膜LiNbO3のトポロジカルフォトニック結晶で、超小型の可変フィルタ",
+   "orig": "Tunable Topological Photonic Crystal Filter Based on Thin Film Lithium Niobate",
+   "s": "薄膜ニオブ酸リチウムのトポロジカルフォトニック結晶導波路で、1.2×131 µm²・挿入損失1.5 dBの可変フィルタを実証。格子シフトによるザック位相の設計で界面状態をバンドギャップ全域で連続に調整し、電気光学（14.05 pm/V）と熱光学（8.1 pm/mW）の動的同調も示した。",
+   "src": "ACS Photonics",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-29",
+   "url": "https://doi.org/10.1021/acsphotonics.6c02420",
+   "k": [
+    "Photonic crystal",
+    "Lithium niobate",
+    "Topological insulator",
+    "Electro-optic effect"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "プラズモニクス",
+   "t": "銀ナノキューブとドーピングで、単層WS2の室温バレー偏極発光を強化",
+   "orig": "Enhanced Valley-Polarized Emission in n-Doped WS2 via Plasmonic Nanocubes",
+   "s": "CTABによる陰イオン性ドーピングと銀ナノキューブを単層WS2に組み合わせ、室温で約65%のバレー偏極度と、ナノキューブの無い領域に比べ90倍の発光増強を得た。",
+   "src": "ACS Photonics",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-29",
+   "url": "https://doi.org/10.1021/acsphotonics.6c01061",
+   "k": [
+    "Valleytronics",
+    "Tungsten disulfide",
+    "Plasmon"
+   ]
+  },
   {
    "rel": 1,
    "kind": "プラズモニクス・光ピンセット",

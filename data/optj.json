@@ -1,8 +1,24 @@
 {
  "tab": "optj",
- "updatedAt": "2026-12-30T16:31:03+09:00",
- "latest": "2026-12-28",
+ "updatedAt": "2026-12-31T16:31:56+09:00",
+ "latest": "2026-12-29",
  "items": [
+  {
+   "rel": 2,
+   "kind": "トポロジカルフォトニクス",
+   "t": "トポロジカルエッジ状態レーザーの放射損失の起源を、ブリルアン領域の折り返しから解明",
+   "orig": "Uncovering the Loss Origin of Low‐Threshold Topological Edge‐State Lasing",
+   "s": "SOI上に貼り合わせたInGaAsP量子井戸膜に、丸めた三角穴の変形ハニカム格子フォトニック結晶を作り、1550 nmのトポロジカルエッジ状態面発光レーザーを実証。Γ点エッジ状態の垂直放射損失はK・K'点から折り返された非放射バルクモードに由来し、変形が放射チャネルを開いて減衰率が変形量の2乗に比例することを示した。",
+   "src": "Laser & Photonics Reviews e72409",
+   "issue": "12月 掲載",
+   "d": "2026-12-28",
+   "url": "https://doi.org/10.1002/lpor.72409",
+   "k": [
+    "Photonic crystal",
+    "Topological insulator",
+    "Brillouin zone"
+   ]
+  },
   {
    "rel": 2,
    "kind": "フォトニック結晶・BIC",
@@ -120,6 +136,22 @@
     "Fabry–Pérot interferometer",
     "Q factor",
     "Coupled mode theory"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "キラル光学",
+   "t": "光マイクロ共振器内の光整流で、ナノリットルの溶液のキラリティを電圧として読む",
+   "orig": "Chirally sensitive optical rectification by isotropic chiral media",
+   "s": "ナノリットルの薬剤溶液を満たした光マイクロ共振器で光整流を起こすと、電気的にゲートした境界に、エナンチオマー過剰に比例しポンプのヘリシティ反転で符号が変わるナノボルトの過渡電圧が生じると理論予測。オンチップのキラル検出法として提案した。",
+   "src": "Advanced Photonics 9(1), 016016",
+   "issue": "12月 掲載",
+   "d": "2026-12-29",
+   "url": "https://doi.org/10.1117/1.ap.9.1.016016",
+   "k": [
+    "Optical rectification",
+    "Chirality (chemistry)",
+    "Enantiomeric excess"
    ]
   },
   {

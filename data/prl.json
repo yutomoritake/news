@@ -1,8 +1,40 @@
 {
  "tab": "prl",
- "updatedAt": "2026-12-30T16:31:03+09:00",
+ "updatedAt": "2026-12-31T16:31:56+09:00",
  "latest": "Vol. 137 Issue 27",
  "items": [
+  {
+   "rel": 1,
+   "kind": "冷却原子・バンド幾何",
+   "t": "揺らした光ハニカム格子で、バンド間ベリー接続をブリルアン領域全体で測定",
+   "orig": "Mapping the Interband Berry Connection of an Optical Honeycomb Lattice through its Optical Response",
+   "s": "周期的に揺らした光ハニカム格子中の冷却フェルミ原子で光励起を模擬し、基底バンドと第2〜4バンドの間のバンド間ベリー接続を全ブリルアン領域で地図化。特定偏光で光学的に暗くなる透明線や、K・K'点を結ぶ既約なディラック弦を観測した。",
+   "src": "Letter · PRL 137, 273401",
+   "issue": "Vol. 137 Issue 27（12月第5週）",
+   "d": "2026-12-29",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/hvxj-wbs3",
+   "k": [
+    "Berry connection and curvature",
+    "Optical lattice",
+    "Brillouin zone"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "集団放射",
+   "t": "相互作用で超放射が周波数ごとのチャネルに分かれ、散逸だけで長寿命のもつれが生じる",
+   "orig": "Kinetically Constrained Superradiance",
+   "s": "相互作用が配置ごとに遷移エネルギーをずらすことで、ディッケ超放射が周波数で分かれた複数の集団崩壊チャネルに分裂する「運動論的に制約された超放射」を提案。チャネルごとの選択的放射が有限運動量のスピン波を閉じ込め、コヒーレントなもつれ生成なしに散逸だけで長寿命のもつれを安定化する。",
+   "src": "Letter · PRL 137, 273601",
+   "issue": "Vol. 137 Issue 27（12月第5週）",
+   "d": "2026-12-29",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/qxyz-nsfy",
+   "k": [
+    "Superradiance",
+    "Dicke model",
+    "Quantum entanglement"
+   ]
+  },
   {
    "rel": 1,
    "kind": "量子フォトニクス",
