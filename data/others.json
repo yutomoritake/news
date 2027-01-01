@@ -1,136 +1,8 @@
 {
  "tab": "others",
- "updatedAt": "2026-12-31T16:31:56+09:00",
+ "updatedAt": "2027-01-01T16:32:13+09:00",
  "latest": "2027-01-01",
  "items": [
-  {
-   "rel": 2,
-   "kind": "メタサーフェス",
-   "t": "Si-GSSTメタサーフェスで、変位による放射結合の制御と偏光無依存の相変化同調を両立",
-   "orig": "Displacement-controlled radiative access for polarization-independent phase-change tuning in a silicon-GSST metasurface",
-   "s": "正方単位胞に4つの同じSi複合共振器と小さなGSST領域を置いたメタサーフェスを数値設計。対角変位で半周期並進対称性を破りつつC4vを保ち、折り返したモードに放射の出口を開くことで、偏光無依存のまま3.93 µm付近の透過極小を結晶化で約7.34 nm同調し、全相状態で透過率0.061以下を保った。",
-   "src": "Journal of Physics D: Applied Physics",
-   "issue": "12月29日 掲載",
-   "d": "2026-12-29",
-   "url": "https://doi.org/10.1088/1361-6463/aed3a4",
-   "k": [
-    "Metasurface",
-    "Phase-change material",
-    "Q factor"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "非エルミート準結晶",
-   "t": "非エルミートAubry–André–Harper準結晶で、三重の相転移とハイブリッド・スキン効果",
-   "orig": "Triple phase transitions and hybrid skin effects: phase factor engineering in non-Hermitian Aubry–André–Harper quasicrystals",
-   "s": "相反・非相反ホッピングをもつ非エルミートAubry–André–Harper準結晶模型で、位相因子δの調整により複素スペクトル・局在・スペクトル巻き数が同時に変わることを示した。開放境界では端に集まる状態とバルクに残る状態が共存するハイブリッド・スキン効果と、トポロジカル端状態の出現も見られた。",
-   "src": "Physica Scripta 102, 015912",
-   "issue": "12月29日 掲載",
-   "d": "2026-12-29",
-   "url": "https://doi.org/10.1088/1402-4896/aec9a9",
-   "k": [
-    "Aubry–André model",
-    "Quasicrystal",
-    "Non-Hermitian quantum mechanics"
-   ]
-  },
-  {
-   "rel": 2,
-   "kind": "非エルミート光学",
-   "t": "例外点まわりの巻き付きで、高Q共鳴をトポロジカルに組み替える",
-   "orig": "Topological Reconfiguration of High-Q Resonances via Exceptional-Point Winding",
-   "s": "例外点のまわりの巻き付き（ワインディング）を使って高Q共鳴をトポロジカルに再構成する研究（題名による。要旨は取得できなかった）。",
-   "src": "Optics Express",
-   "issue": "12月28日 掲載",
-   "d": "2026-12-28",
-   "url": "https://doi.org/10.1364/oe.618657",
-   "k": [
-    "Exceptional point",
-    "Q factor",
-    "Winding number"
-   ]
-  },
-  {
-   "rel": 2,
-   "kind": "BIC・キラル光学",
-   "t": "全誘電体メタサーフェスで頑健な固有キラル準BIC",
-   "orig": "Intrinsic chiral quasi-bound states in the continuum with exceptional robustness in all-dielectric metasurfaces",
-   "s": "全誘電体メタサーフェスで、構造そのもののキラリティに由来する準BIC（固有キラル準BIC）が高い頑健性をもつことを扱う論文。要旨が取得できず、題名から分かる範囲の紹介。",
-   "src": "Optics Express",
-   "issue": "12月28日 掲載",
-   "d": "2026-12-28",
-   "url": "https://doi.org/10.1364/oe.619648",
-   "k": [
-    "Bound state in the continuum",
-    "Metasurface",
-    "Chirality (electromagnetism)"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "フォノンポラリトン",
-   "t": "カナリゼーションしたフォノンポラリトンの面内ビーム分割と波面制御",
-   "orig": "In-plane beam splitting and wavefront control of canalized phonon polaritons",
-   "s": "一方向に回折せず進む（カナリゼーション）フォノンポラリトンを面内で分割し、波面を制御することを扱う論文。要旨が取得できず、題名から分かる範囲の紹介。",
-   "src": "Optics Express",
-   "issue": "12月28日 掲載",
-   "d": "2026-12-28",
-   "url": "https://doi.org/10.1364/oe.624390",
-   "k": [
-    "Phonon polariton",
-    "Wavefront",
-    "Beam splitter"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "相変化材料",
-   "t": "イオン注入でGST薄膜に結晶相と非晶質相を並べて作る",
-   "orig": "Reconfigurable Lateral Phase Coexistence of GST by Selective Ion Beam Doping for Active Optical Devices",
-   "s": "Ge2Sb2Te5薄膜にV族元素を選択的にイオン注入し、低濃度では照射損傷が結晶化を促し、高濃度では不純物が非晶質を安定化させることを示した。As注入で結晶化の温度を分け、リソグラフィと熱処理で同じ膜内に非晶質と結晶の領域を並べて光学応答を制御。",
-   "src": "Advanced Photonics Research 8(1), e70327",
-   "issue": "12月28日 掲載",
-   "d": "2026-12-28",
-   "url": "https://doi.org/10.1002/adpr.70327",
-   "k": [
-    "GeSbTe",
-    "Phase-change material",
-    "Ion implantation"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "スプーフプラズモン・非線形",
-   "t": "電気でプログラムできる非線形スプーフ表面プラズモン",
-   "orig": "All-electrically programmable nonlinear spoof plasmonics",
-   "s": "容量の空間勾配を電気的にプログラムできるスプーフ表面プラズモンポラリトン導波路で、変換光学により幾何変換を容量勾配に写し、非線形モードの位相を分布的に補償。変換効率最大2.93%、帯域最大1.56 GHz（4.6倍）などの第二高調波発生モードをマイクロ秒で切り替えた。",
-   "src": "National Science Review, nwag791",
-   "issue": "12月28日 掲載",
-   "d": "2026-12-28",
-   "url": "https://doi.org/10.1093/nsr/nwag791",
-   "k": [
-    "Spoof surface plasmon",
-    "Second-harmonic generation",
-    "Transformation optics"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "テラヘルツ・メタサーフェス",
-   "t": "スピンと周波数でビームの行き先を選ぶTHz複素振幅メタサーフェス",
-   "orig": "Spin-frequency selective beam routing enabled by non-interleaved complex-amplitude terahertz metasurfaces",
-   "s": "素子を交互配置しない複素振幅変調型のテラヘルツメタサーフェスで、入射光のスピン（円偏光）と周波数に応じてビームの向きを振り分けることを扱う論文。要旨が取得できず、題名から分かる範囲の紹介。",
-   "src": "Optics and Lasers in Engineering 211, 110366",
-   "issue": "12月28日 掲載",
-   "d": "2026-12-28",
-   "url": "https://doi.org/10.1016/j.optlaseng.2026.110366",
-   "k": [
-    "Metasurface",
-    "Terahertz radiation",
-    "Circular polarization"
-   ]
-  },
   {
    "rel": 1,
    "kind": "プラズモニクス・強結合",
@@ -343,6 +215,283 @@
     "Tip-enhanced Raman spectroscopy",
     "Surface plasmon polariton",
     "Near-field scanning optical microscope"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "キラルメタサーフェス",
+   "t": "S字型銀メタサーフェスの2つの対称性破れで、2波長のquasi-BICの円二色性の符号を独立に設計",
+   "orig": "Selective control of dual-band circular dichroism handedness via distinct symmetry-breaking pathways in S-shaped plasmonic quasi-BIC metasurface",
+   "s": "S字型の銀共振器に異なる2種の対称性破れを入れ、約1086 nmと885 nmのquasi-BICで逆符号の円二色性（−0.81と+0.97）を得た。どちらの破れ方を使うかで各波長のCDの符号が決まり、共振器の高さで共鳴を赤方へ連続同調できる（数値計算）。",
+   "src": "Physica Scripta 102, 015512",
+   "issue": "12月30日 掲載",
+   "d": "2026-12-30",
+   "url": "https://doi.org/10.1088/1402-4896/aed054",
+   "k": [
+    "Bound state in the continuum",
+    "Circular dichroism",
+    "Metasurface",
+    "Chirality (electromagnetism)"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "非エルミート物理",
+   "t": "非エルミート準周期はしご格子で、束縛対と単独粒子の局在が逆転する",
+   "orig": "Composite-state localization beyond the external landscape in non-Hermitian quasicrystals",
+   "s": "相互作用する非エルミート準周期はしご格子で、2本の脚に逆符号の複素ポテンシャルを置くと同じ段の粒子対では1次で打ち消し合い、対は広がったまま単独粒子だけが局在することを示した。反対称性を崩すと局在の階層が逆転し、局在した連続体に埋め込まれた広がった対バンド（BICの逆）も作れる。",
+   "src": "Frontiers of Physics 22, 055203",
+   "issue": "12月30日 掲載",
+   "d": "2026-12-30",
+   "url": "https://doi.org/10.15302/frontphys.2027.055203",
+   "k": [
+    "Non-Hermitian quantum mechanics",
+    "Quasicrystal",
+    "Anderson localization",
+    "Aubry–André model"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "トポロジカル物性",
+   "t": "マグノン対の連続体と結合したチャーン層で、グリーン関数の零点とエッジ共鳴がバルク境界対応を担う",
+   "orig": "Bulk–boundary correspondence in a magnon–pair continuum: green-function zeros and edge resonances",
+   "s": "対励起の連続体へ崩壊しうるキラルマグノンのチャーン層を解析。ファン・ホーベ特異点でグリーン関数が対数的に零となり散乱位相のギャップが閉じてもチャーン数と境界指数は保たれ、隣の出射シートに強く減衰したエッジ共鳴が局在すること、エッジ極と零点が境界の収支を満たすことを示した。",
+   "src": "Journal of Physics: Condensed Matter 39, 015802",
+   "issue": "12月30日 掲載",
+   "d": "2026-12-30",
+   "url": "https://doi.org/10.1088/1361-648X/aec828",
+   "k": [
+    "Magnon",
+    "Chern class",
+    "Green's function",
+    "Van Hove singularity"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "2枚のメタサーフェスを回すモアレ効果で、エッジ検出と明視野像を同じ視野で切り替え",
+   "orig": "Tunable dielectric metasurface for dual function of optical edge detection and bright-field imaging",
+   "s": "全体の位相分布を2枚のメタサーフェスに分け、一方を回転させるモアレ効果で位相を変えることで、同一視野のエッジ検出と明視野像を両立。エッジ検出の分解能を1.81〜4.01 µmで動的に変えられ、位置ずれ許容度や偏光・波長依存も調べた。",
+   "src": "Journal of Physics D: Applied Physics",
+   "issue": "12月30日 掲載",
+   "d": "2026-12-30",
+   "url": "https://doi.org/10.1088/1361-6463/aed3ec",
+   "k": [
+    "Metasurface",
+    "Moiré pattern",
+    "Edge detection"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "近接場光学",
+   "t": "ダイヤモンド製キャンパニル探針で中赤外光を0.7 µmに絞り、グラフェンの局所光電流を撮像",
+   "orig": "Sub-wavelength mid-infrared imaging of locally driven photocurrents using diamond campanile probes",
+   "s": "ダイヤモンドを使った金属–絶縁体–金属のキャンパニル探針で波長10 µmの光を約0.7 µmへ断熱的に集光し、走査光起電力顕微鏡に組み込んでグラフェンの局所光電流を偏光・接触依存まで分解。信号密度は10³倍、結合効率1%超で、量子カスケードレーザーと自由電子レーザーで動作した。",
+   "src": "Communications Physics",
+   "issue": "12月30日 掲載",
+   "d": "2026-12-30",
+   "url": "https://doi.org/10.1038/s42005-026-02954-4",
+   "k": [
+    "Near-field scanning optical microscope",
+    "Graphene",
+    "Photocurrent",
+    "Quantum cascade laser"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "非相反・非エルミート散乱",
+   "t": "非対称な飽和非線形欠陥で、エバネッセント波にも強い非相反透過を実現",
+   "orig": "Nonlinearity-induced nonreciprocity for evanescent waves",
+   "s": "結合共振器系のバンドギャップ内でスペクトル特異点を設計し、飽和非線形な欠陥を置くことで、輸送方向に減衰するエバネッセント波の励起でも強い非相反透過が出ることを実験で示した。伝搬波の場合より欠陥での閾値強度が下がる。",
+   "src": "Communications Physics",
+   "issue": "12月30日 掲載",
+   "d": "2026-12-30",
+   "url": "https://doi.org/10.1038/s42005-026-02932-w",
+   "k": [
+    "Reciprocity (electromagnetism)",
+    "Evanescent field",
+    "Saturable absorption"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "時間変調媒質",
+   "t": "衝突性プラズマが作る時間界面で、ガス圧により時間屈折の周波数シフトの向きを切り替え",
+   "orig": "Modulating time refraction via collisional plasma-formed photonic time interfaces",
+   "s": "FDTDと粒子モンテカルロ衝突計算を自己無撞着に組み合わせ、高圧では運動量緩和で赤方、低圧では急速電離で青方へマイクロ波周波数がずれると予測。導波路に入れたガス放電の実験で圧力による向きの反転を再現した。",
+   "src": "Communications Physics",
+   "issue": "12月30日 掲載",
+   "d": "2026-12-30",
+   "url": "https://doi.org/10.1038/s42005-026-02913-z",
+   "k": [
+    "Time crystal",
+    "Plasma (physics)",
+    "Refraction"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "プラズモニクス",
+   "t": "2次元CuTeの強弾性で、双曲型表面プラズモンの伝搬方向を切り替える",
+   "orig": "Ferroelastic control of hyperbolic plasmons in two-dimensional CuTe",
+   "s": "第一原理計算で、単層CuTeの常弾性相はほぼ等方的だが、2つの強弾性変形相は直交した面内光学軸をもち、向きの回った双曲型表面プラズモンを支えることを示した。化学ポテンシャルで双曲周波数帯も動き、ドメイン壁はプラズモンビームを反射・転向させる接合として働く。",
+   "src": "npj Computational Materials",
+   "issue": "12月30日 掲載",
+   "d": "2026-12-30",
+   "url": "https://doi.org/10.1038/s41524-026-02425-y",
+   "k": [
+    "Surface plasmon polariton",
+    "Hyperbolic metamaterial",
+    "Ferroelasticity"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "メタサーフェス",
+   "t": "屈折率の面内非対称で準導波モードをΓ点に折り返し、臨界結合で完全吸収",
+   "orig": "Perfect absorbers induced by quasi-guided modes based on asymmetric refractive index metagratings",
+   "s": "金属基板上の3要素メタグレーティングで、形は対称のまま1要素の屈折率だけを変えて面内鏡映対称性を破り、準導波モードをΓ点に折り返して放射させた。放射Qと非放射Qを同時に調整しQr=Qnrの臨界結合で完全吸収を実現、放射のトポロジー解析も行い、広い波数域で高Qを保つことを示した（数値計算）。",
+   "src": "Physica Scripta 102, 015510",
+   "issue": "12月29日 掲載",
+   "d": "2026-12-29",
+   "url": "https://doi.org/10.1088/1402-4896/aed18e",
+   "k": [
+    "Perfect absorber",
+    "Guided-mode resonance",
+    "Q factor",
+    "Brillouin zone"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "メタサーフェス",
+   "t": "Si-GSSTメタサーフェスで、変位による放射結合の制御と偏光無依存の相変化同調を両立",
+   "orig": "Displacement-controlled radiative access for polarization-independent phase-change tuning in a silicon-GSST metasurface",
+   "s": "正方単位胞に4つの同じSi複合共振器と小さなGSST領域を置いたメタサーフェスを数値設計。対角変位で半周期並進対称性を破りつつC4vを保ち、折り返したモードに放射の出口を開くことで、偏光無依存のまま3.93 µm付近の透過極小を結晶化で約7.34 nm同調し、全相状態で透過率0.061以下を保った。",
+   "src": "Journal of Physics D: Applied Physics",
+   "issue": "12月29日 掲載",
+   "d": "2026-12-29",
+   "url": "https://doi.org/10.1088/1361-6463/aed3a4",
+   "k": [
+    "Metasurface",
+    "Phase-change material",
+    "Q factor"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "非エルミート準結晶",
+   "t": "非エルミートAubry–André–Harper準結晶で、三重の相転移とハイブリッド・スキン効果",
+   "orig": "Triple phase transitions and hybrid skin effects: phase factor engineering in non-Hermitian Aubry–André–Harper quasicrystals",
+   "s": "相反・非相反ホッピングをもつ非エルミートAubry–André–Harper準結晶模型で、位相因子δの調整により複素スペクトル・局在・スペクトル巻き数が同時に変わることを示した。開放境界では端に集まる状態とバルクに残る状態が共存するハイブリッド・スキン効果と、トポロジカル端状態の出現も見られた。",
+   "src": "Physica Scripta 102, 015912",
+   "issue": "12月29日 掲載",
+   "d": "2026-12-29",
+   "url": "https://doi.org/10.1088/1402-4896/aec9a9",
+   "k": [
+    "Aubry–André model",
+    "Quasicrystal",
+    "Non-Hermitian quantum mechanics"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "非エルミート光学",
+   "t": "例外点まわりの巻き付きで、高Q共鳴をトポロジカルに組み替える",
+   "orig": "Topological Reconfiguration of High-Q Resonances via Exceptional-Point Winding",
+   "s": "例外点のまわりの巻き付き（ワインディング）を使って高Q共鳴をトポロジカルに再構成する研究（題名による。要旨は取得できなかった）。",
+   "src": "Optics Express",
+   "issue": "12月28日 掲載",
+   "d": "2026-12-28",
+   "url": "https://doi.org/10.1364/oe.618657",
+   "k": [
+    "Exceptional point",
+    "Q factor",
+    "Winding number"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "BIC・キラル光学",
+   "t": "全誘電体メタサーフェスで頑健な固有キラル準BIC",
+   "orig": "Intrinsic chiral quasi-bound states in the continuum with exceptional robustness in all-dielectric metasurfaces",
+   "s": "全誘電体メタサーフェスで、構造そのもののキラリティに由来する準BIC（固有キラル準BIC）が高い頑健性をもつことを扱う論文。要旨が取得できず、題名から分かる範囲の紹介。",
+   "src": "Optics Express",
+   "issue": "12月28日 掲載",
+   "d": "2026-12-28",
+   "url": "https://doi.org/10.1364/oe.619648",
+   "k": [
+    "Bound state in the continuum",
+    "Metasurface",
+    "Chirality (electromagnetism)"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "フォノンポラリトン",
+   "t": "カナリゼーションしたフォノンポラリトンの面内ビーム分割と波面制御",
+   "orig": "In-plane beam splitting and wavefront control of canalized phonon polaritons",
+   "s": "一方向に回折せず進む（カナリゼーション）フォノンポラリトンを面内で分割し、波面を制御することを扱う論文。要旨が取得できず、題名から分かる範囲の紹介。",
+   "src": "Optics Express",
+   "issue": "12月28日 掲載",
+   "d": "2026-12-28",
+   "url": "https://doi.org/10.1364/oe.624390",
+   "k": [
+    "Phonon polariton",
+    "Wavefront",
+    "Beam splitter"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "相変化材料",
+   "t": "イオン注入でGST薄膜に結晶相と非晶質相を並べて作る",
+   "orig": "Reconfigurable Lateral Phase Coexistence of GST by Selective Ion Beam Doping for Active Optical Devices",
+   "s": "Ge2Sb2Te5薄膜にV族元素を選択的にイオン注入し、低濃度では照射損傷が結晶化を促し、高濃度では不純物が非晶質を安定化させることを示した。As注入で結晶化の温度を分け、リソグラフィと熱処理で同じ膜内に非晶質と結晶の領域を並べて光学応答を制御。",
+   "src": "Advanced Photonics Research 8(1), e70327",
+   "issue": "12月28日 掲載",
+   "d": "2026-12-28",
+   "url": "https://doi.org/10.1002/adpr.70327",
+   "k": [
+    "GeSbTe",
+    "Phase-change material",
+    "Ion implantation"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "スプーフプラズモン・非線形",
+   "t": "電気でプログラムできる非線形スプーフ表面プラズモン",
+   "orig": "All-electrically programmable nonlinear spoof plasmonics",
+   "s": "容量の空間勾配を電気的にプログラムできるスプーフ表面プラズモンポラリトン導波路で、変換光学により幾何変換を容量勾配に写し、非線形モードの位相を分布的に補償。変換効率最大2.93%、帯域最大1.56 GHz（4.6倍）などの第二高調波発生モードをマイクロ秒で切り替えた。",
+   "src": "National Science Review, nwag791",
+   "issue": "12月28日 掲載",
+   "d": "2026-12-28",
+   "url": "https://doi.org/10.1093/nsr/nwag791",
+   "k": [
+    "Spoof surface plasmon",
+    "Second-harmonic generation",
+    "Transformation optics"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "テラヘルツ・メタサーフェス",
+   "t": "スピンと周波数でビームの行き先を選ぶTHz複素振幅メタサーフェス",
+   "orig": "Spin-frequency selective beam routing enabled by non-interleaved complex-amplitude terahertz metasurfaces",
+   "s": "素子を交互配置しない複素振幅変調型のテラヘルツメタサーフェスで、入射光のスピン（円偏光）と周波数に応じてビームの向きを振り分けることを扱う論文。要旨が取得できず、題名から分かる範囲の紹介。",
+   "src": "Optics and Lasers in Engineering 211, 110366",
+   "issue": "12月28日 掲載",
+   "d": "2026-12-28",
+   "url": "https://doi.org/10.1016/j.optlaseng.2026.110366",
+   "k": [
+    "Metasurface",
+    "Terahertz radiation",
+    "Circular polarization"
    ]
   },
   {
@@ -993,6 +1142,22 @@
     "Liquid crystal",
     "Metasurface",
     "Chirality (electromagnetism)"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "透明ITOの反射型メタ光学ミラーで網膜直接投影スマートグラスを実現",
+   "orig": "Transparent indium tin oxide meta-optic mirror for direct retinal projection",
+   "s": "台形ITO単位胞（短辺160 nm・長辺380 nm）の長さを徐々に変えて反射レンズ位相を作った厚さ130 nmのメタミラーで、垂直入射透過率80.8%を達成。レンズに埋め込み、1280×720画素・対角視野45°の緑色網膜直接投影像を示した。",
+   "src": "Optics Letters 52, 29",
+   "issue": "12月16日 掲載",
+   "d": "2026-12-16",
+   "url": "https://doi.org/10.1364/OL.620154",
+   "k": [
+    "Metasurface",
+    "Indium tin oxide",
+    "Retinal projector"
    ]
   },
   {

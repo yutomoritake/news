@@ -1,8 +1,24 @@
 {
  "tab": "reviews",
- "updatedAt": "2026-12-31T16:31:56+09:00",
- "latest": "2026-12-29",
+ "updatedAt": "2027-01-01T16:32:13+09:00",
+ "latest": "2026-12-30",
  "items": [
+  {
+   "rel": 1,
+   "kind": "キラリティ",
+   "t": "物体と場のキラリティ・掌性をどう定義し測るかを総覧",
+   "orig": "Chirality and handedness of bodies and fields",
+   "s": "鏡像と重ならない性質としてのキラリティと、その符号である掌性を、物体から流れや場へ一般化して整理したレビュー。幾何学的尺度が一意でない問題を踏まえ、外場との相互作用（擬テンソルのスペクトル）で物理的に定義する立場や、変形する柔らかい系に固有のキラリティを論じる。",
+   "src": "Rev. Mod. Phys. 98, 045007",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-30",
+   "url": "https://journals.aps.org/rmp/abstract/10.1103/vwnt-54zf",
+   "k": [
+    "Chirality",
+    "Handedness",
+    "Pseudotensor"
+   ]
+  },
   {
    "rel": 1,
    "kind": "量子光学",

@@ -1,8 +1,25 @@
 {
  "tab": "prl",
- "updatedAt": "2026-12-31T16:31:56+09:00",
+ "updatedAt": "2027-01-01T16:32:13+09:00",
  "latest": "Vol. 137 Issue 27",
  "items": [
+  {
+   "rel": 1,
+   "kind": "散逸系",
+   "t": "幾何学的位相が、駆動散逸振動子の同期・相転移をまとめて診断する指標になる",
+   "orig": "Geometric Phase as a Diagnostic for Driven-Dissipative Oscillators",
+   "s": "駆動の位相を一周させてできる非平衡定常状態のループの混合状態幾何学的位相が、単一の定常状態の固有系で書けることを示した。一般化量子Stuart–Landau振動子で同期のアーノルド舌を受け継ぎ、ホップ閾値近くの再編やスクイーズ駆動カー共振器の1次・2次の散逸相転移に特徴が出る。",
+   "src": "Letter · PRL 137, 270404",
+   "issue": "Vol. 137 Issue 27（12月第5週）",
+   "d": "2026-12-29",
+   "url": "https://journals.aps.org/prl/abstract/10.1103/cr8h-jgjp",
+   "k": [
+    "Geometric phase",
+    "Dissipative system",
+    "Synchronization",
+    "Kerr effect"
+   ]
+  },
   {
    "rel": 1,
    "kind": "冷却原子・バンド幾何",

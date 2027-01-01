@@ -1,8 +1,25 @@
 {
  "tab": "optj",
- "updatedAt": "2026-12-31T16:31:56+09:00",
- "latest": "2026-12-29",
+ "updatedAt": "2027-01-01T16:32:13+09:00",
+ "latest": "2026-12-30",
  "items": [
+  {
+   "rel": 2,
+   "kind": "BIC",
+   "t": "上下非対称なフォトニック格子でも、放射源のパリティを戻せば偶発BICが復活する",
+   "orig": "Recovery of Accidental Bound States in the Continuum in Vertically Asymmetric Photonic Lattices Through Radiation‐Source Parity Restoration",
+   "s": "半解析的な結合モード解析で、偶発BICの成否は幾何的な上下鏡映対称性ではなく、漏れBlochモードの横方向放射源分布が定まったパリティをもつかで決まることを示した。非対称格子に「パリティ回復層」を入れると放射重なり積分の偶・奇成分が同時に消え、偶発BICが再び現れることを有限要素計算で確認。",
+   "src": "Laser & Photonics Reviews e72420",
+   "issue": "12月 掲載",
+   "d": "2026-12-29",
+   "url": "https://doi.org/10.1002/lpor.72420",
+   "k": [
+    "Bound state in the continuum",
+    "Photonic crystal",
+    "Parity (physics)",
+    "Leaky mode"
+   ]
+  },
   {
    "rel": 2,
    "kind": "トポロジカルフォトニクス",
@@ -136,6 +153,22 @@
     "Fabry–Pérot interferometer",
     "Q factor",
     "Coupled mode theory"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "熱放射",
+   "t": "VO2のドープ分布を空間設計し、特定温度帯だけで強く放射する熱エミッタ",
+   "orig": "Temperature-confined thermal emitter",
+   "s": "二酸化バナジウム系の光学構造でドープ量を空間的に分けて設計し、温度とともに放射率が「低→高→低」と非単調に変わるエミッタを実現。狙った温度範囲の放射だけを強める温度領域の「バンドパスフィルタ」として働く。",
+   "src": "Advanced Photonics 9, 016017",
+   "issue": "12月 掲載",
+   "d": "2026-12-30",
+   "url": "https://doi.org/10.1117/1.AP.9.1.016017",
+   "k": [
+    "Thermal radiation",
+    "Emissivity",
+    "Vanadium(IV) oxide"
    ]
   },
   {

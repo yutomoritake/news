@@ -1,7 +1,7 @@
 {
  "tab": "physrev",
- "updatedAt": "2026-12-31T16:31:56+09:00",
- "latest": "2026-12-29",
+ "updatedAt": "2027-01-01T16:32:13+09:00",
+ "latest": "2026-12-30",
  "items": [
   {
    "rel": 2,
@@ -296,6 +296,39 @@
     "Quasinormal mode",
     "Perfectly matched layer",
     "Optical resonator"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "トポロジカルフォトニクス",
+   "t": "境界で強いカー非線形性だけで、静的格子のトポロジカル境界状態を反対端へ移送",
+   "orig": "Self-induced transfer of a topological state in a static lattice with boundary-enhanced nonlinearity",
+   "s": "境界付近でカー係数が大きい静的トポロジカル格子では、非一様な非線形応答が境界状態の多様体を作り替えて双安定な枝を生み、入力振幅だけで端から端への移送が起こることを示した。2モード模型で最大移送率と最短伝搬距離を予測し、酸化グラフェン付きSi3N4導波路アレイの全波計算で裏づけた。",
+   "src": "Phys. Rev. B 114, L320304",
+   "issue": "12月 掲載",
+   "d": "2026-12-30",
+   "url": "https://journals.aps.org/prb/abstract/10.1103/dcss-kt1w",
+   "k": [
+    "Topological insulator",
+    "Kerr effect",
+    "Waveguide array",
+    "Bistability"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "開放系トポロジー",
+   "t": "開放量子系の2次元トポロジカル絶縁体で、エッジ・転位・角のモードの非ユニタリ時間発展",
+   "orig": "Nonunitary time dynamics of topological modes in open planar quantum systems",
+   "s": "正方格子の開放量子系で、ハミルトニアンを位相的絶縁体と自明相の間でゆっくり／速く変える際のエッジ・転位・角モードの時間発展をリンドブラッド方程式で解析。環境結合が強いと短時間では脱位相で生存確率が下がり長時間ではゼノ効果で上がり、逆向きの変化ではモードの生成確率が増えることを示した。",
+   "src": "Phys. Rev. B 114, 345422",
+   "issue": "12月 掲載",
+   "d": "2026-12-29",
+   "url": "https://journals.aps.org/prb/abstract/10.1103/wtxb-dd9b",
+   "k": [
+    "Lindblad equation",
+    "Topological insulator",
+    "Quantum Zeno effect"
    ]
   },
   {

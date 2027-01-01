@@ -1,7 +1,7 @@
 {
  "tab": "nanolett",
- "updatedAt": "2026-12-30T16:31:03+09:00",
- "latest": "2026-12-28",
+ "updatedAt": "2027-01-01T16:32:13+09:00",
+ "latest": "2026-12-30",
  "items": [
   {
    "rel": 2,
@@ -100,6 +100,39 @@
     "Metasurface",
     "Geometric phase",
     "Polarization (waves)"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "ポラリトン・近接場",
+   "t": "ねじれ角で向きを変える、伝搬ポラリトンと異方的分子振動の強結合を近接場で可視化",
+   "orig": "Twist-Angle-Dependent Strong Coupling between Propagating Polaritons and Anisotropic Molecular Vibrations in Heterobicrystals",
+   "s": "無機ポラリトン結晶と低対称な有機分子結晶を重ねた二結晶を赤外近接場ナノイメージング・分光で観察し、共振器なしのポラリトン–振動強結合を可視化。分子振動自体の異方性により、2層のねじれ角で結合強度の方向依存を制御できることを示した。",
+   "src": "Nano Letters",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-30",
+   "url": "https://pubs.acs.org/doi/10.1021/acs.nanolett.6c04721",
+   "k": [
+    "Polariton",
+    "Strong coupling",
+    "Near-field scanning optical microscope",
+    "Molecular vibration"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "プラズモニクス",
+   "t": "単一金ナノディスクの音響振動が、プラズモンのエネルギーと線幅の両方を揺らす",
+   "orig": "Acoustic Vibrations Modulate Both Plasmon Energy and Line Width as Revealed by Ultrafast Spectroscopy of a Single Gold Nanodisk",
+   "s": "直径約178 nmの単一金ナノディスクを500〜900 nmの広帯域過渡消光分光で測定し、音響振動に伴ってプラズモン共鳴のエネルギーと線幅の両方が振動することを直接示した。主因は体積の周期振動で、線幅から見積もった面内呼吸モードのサブnmの半径変化は理論と一致した。",
+   "src": "Nano Letters",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-30",
+   "url": "https://pubs.acs.org/doi/10.1021/acs.nanolett.6c04896",
+   "k": [
+    "Localized surface plasmon",
+    "Acoustic phonon",
+    "Ultrafast laser spectroscopy"
    ]
   },
   {

@@ -1,8 +1,75 @@
 {
  "tab": "ncomms",
- "updatedAt": "2026-12-29T16:30:10+09:00",
- "latest": "2026-12-23",
+ "updatedAt": "2027-01-01T16:32:13+09:00",
+ "latest": "2026-12-30",
  "items": [
+  {
+   "rel": 2,
+   "kind": "BIC",
+   "t": "逆キラリティの領域をつないだ界面・接合に局在する低閾値BICレーザー",
+   "orig": "Chirality-locked low-dimensional bound states in the continuum lasers",
+   "s": "同じバルクBIC特性で逆のキラリティをもつ領域を接した1次元界面・0次元接合に局在BICを作り、低閾値レーザー発振を実現。発光は割り当てたキラリティに従うスピン–運動量ロックを示し、狭い遠視野や偏光特異点の位相電荷（0次元モード）を保ち、2つの0次元BICの結合で非エルミートな結合・反結合超モードも得た。",
+   "src": "Article",
+   "issue": "12月30日 オンライン掲載",
+   "d": "2026-12-30",
+   "url": "https://www.nature.com/articles/s41467-026-79359-y",
+   "k": [
+    "Bound state in the continuum",
+    "Laser",
+    "Chirality",
+    "Topological defect"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "非エルミート光学",
+   "t": "屈折率でなく損失の変調で全周期の位相を回す非エルミート合成位相シフタ",
+   "orig": "Non Hermitian synthetic phase shifter with topologically protected phase control via tunable losses",
+   "s": "独立に制御する2段の損失変調と多経路干渉を組み合わせ、振幅を一定に保ったまま2πの位相を回す位相シフタを実証。保存するトポロジカル電荷（極と零点の巻き数）に基づく理論で、非エルミート効果による位相制御が頑健になることを示した。",
+   "src": "Article",
+   "issue": "12月30日 オンライン掲載",
+   "d": "2026-12-30",
+   "url": "https://www.nature.com/articles/s41467-026-79534-1",
+   "k": [
+    "Non-Hermitian quantum mechanics",
+    "Phase shift module",
+    "Photonic integrated circuit",
+    "Winding number"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "キラルプラズモニクス",
+   "t": "手裏剣型テンプレートと無秩序多孔金網で超キラル場を作り、キラルSERSと光反応を実現",
+   "orig": "Chiral SERS and photochemistry via collective hotspot asymmetry in metasurface-templated gold networks with disordered nanoscale porosity",
+   "s": "電析した無秩序な多孔金ネットワークを手裏剣型のキラルテンプレート上に作り、どちらの要素単独でも出ない超キラル場を得た。アトモル級のキラル検出、ラマン非対称性が理論上限2に近づくこと、直線偏光CW光での鏡像異性体選択的な光反応（ee 25%超）を示した。",
+   "src": "Article",
+   "issue": "12月30日 オンライン掲載",
+   "d": "2026-12-30",
+   "url": "https://www.nature.com/articles/s41467-026-78158-9",
+   "k": [
+    "Surface-enhanced Raman spectroscopy",
+    "Chirality",
+    "Plasmon",
+    "Raman optical activity"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "フーリエ面に置く単一メタサーフェス瞳で、明視野と定量位相像を切り替える組織イメージング",
+   "orig": "Quantitative label-free histological imaging via an engineered meta-pupil",
+   "s": "偏光で切り替わる5つのフーリエ面振幅伝達関数を1枚の静的メタサーフェスに持たせたk空間メタ瞳を作り、同一座標で明視野と定量位相イメージングを行った。マウス大腸組織で分解能1.23 µm・視野570 µm角の観察を示した。",
+   "src": "Article",
+   "issue": "12月30日 オンライン掲載",
+   "d": "2026-12-30",
+   "url": "https://www.nature.com/articles/s41467-026-79991-8",
+   "k": [
+    "Metasurface",
+    "Fourier optics",
+    "Quantitative phase contrast microscopy"
+   ]
+  },
   {
    "rel": 1,
    "kind": "構造化光・テラヘルツ",
@@ -214,38 +281,6 @@
     "Metasurface",
     "Optical spectrometer",
     "Two-photon absorption"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "issue": "12月11日 オンライン掲載",
-   "kind": "非エルミート光学",
-   "orig": "Scattering-induced mode chirality in ring resonators",
-   "rel": 2,
-   "s": "リング共振器のそばに散乱体を2つ置くと、共鳴の分裂が反射にだけ現れる。調整できる効果で、光の経路制御やセンシングに使える。",
-   "src": "Article",
-   "t": "散乱体が生むリング共振器のモードカイラリティ",
-   "url": "https://www.nature.com/articles/s41467-026-79768-z",
-   "k": [
-    "Optical ring resonator",
-    "Exceptional point",
-    "Backscatter"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "メタサーフェス",
-   "t": "ミリラジアン刻みのメタサーフェス角度多重化を観測",
-   "orig": "Experimental observation of milliradian-resolved metasurface angular multiplexing",
-   "s": "2枚のメタサーフェスを重ね、約2 mrad刻みの狭い角度範囲に121枚のホログラム像を符号化して切り替えた（掲載ページの紹介文による）。",
-   "src": "Article",
-   "issue": "12月9日 オンライン掲載",
-   "d": "2026-12-09",
-   "url": "https://www.nature.com/articles/s41467-026-80012-x",
-   "k": [
-    "Metasurface",
-    "Holography",
-    "Multiplexing"
    ]
   }
  ]
