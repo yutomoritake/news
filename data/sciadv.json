@@ -1,8 +1,57 @@
 {
  "tab": "sciadv",
- "updatedAt": "2026-12-19T16:31:17+09:00",
- "latest": "Vol. 12 No. 51",
+ "updatedAt": "2027-01-02T16:30:56+09:00",
+ "latest": "Vol. 13 No. 1",
  "items": [
+  {
+   "rel": 1,
+   "kind": "光と物質の強結合",
+   "t": "グラフェンのランダウ・ポラリトンで超放射相転移を検証、ソフト化は見られず",
+   "orig": "Testing the superradiant phase transition in Dirac Landau polaritons",
+   "s": "hBNで挟んだ単層グラフェンのランダウ準位遷移をサブ波長THz共振器と超強結合させ（規格化結合約40%）、超放射相転移の兆候であるポラリトンのソフト化をTHz分光で探したが見られず、分散は準静的な近接場模型のHopfieldハミルトニアンで再現された（同研究のarXiv版要旨による）。",
+   "src": "Research Article",
+   "issue": "Vol. 13 No. 1（1月1日号）",
+   "d": "2027-01-01",
+   "url": "https://www.science.org/doi/10.1126/sciadv.aek1372",
+   "k": [
+    "Superradiant phase transition",
+    "Polariton",
+    "Landau quantization",
+    "Graphene"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "マイクロ波–光変換",
+   "t": "周波数を変えられるマイクロ波–光インターフェースで超伝導量子ビットを光読み出し",
+   "orig": "A frequency-agile microwave-optical interface for superconducting qubits",
+   "s": "電気光学型のマイクロ波–光変換器に、その場で共鳴を調整できる多モードのマイクロ波周波数変換器をつなぎ、5.0〜8.5 GHzを連続的にカバー。変換器の共鳴から1.7 GHz離れた読み出し共振器をもつ超伝導量子ビットを光で読み出した（arXiv版要旨による）。",
+   "src": "Research Article",
+   "issue": "Vol. 13 No. 1（1月1日号）",
+   "d": "2027-01-01",
+   "url": "https://www.science.org/doi/10.1126/sciadv.aej9536",
+   "k": [
+    "Transducer",
+    "Superconducting quantum computing",
+    "Electro-optic effect"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "量子センシング",
+   "t": "ダイヤモンドNV中心とルビジウムセルを組み合わせたハイブリッド磁力計",
+   "orig": "Hybrid magnetometry using diamond nitrogen-vacancy centers and rubidium cells",
+   "s": "ダイヤモンドのNV中心とルビジウム原子セルという2種類の磁気センサーを組み合わせた磁場計測を報告（要旨は取得できず、題名から分かる範囲）。",
+   "src": "Research Article",
+   "issue": "Vol. 13 No. 1（1月1日号）",
+   "d": "2027-01-01",
+   "url": "https://www.science.org/doi/10.1126/sciadv.aek6516",
+   "k": [
+    "Nitrogen-vacancy center",
+    "Magnetometer",
+    "Rubidium"
+   ]
+  },
   {
    "rel": 1,
    "kind": "オプトメカニクス",

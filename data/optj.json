@@ -1,8 +1,25 @@
 {
  "tab": "optj",
- "updatedAt": "2027-01-01T16:32:13+09:00",
- "latest": "2026-12-30",
+ "updatedAt": "2027-01-02T16:30:56+09:00",
+ "latest": "2026-12-31",
  "items": [
+  {
+   "rel": 2,
+   "kind": "BIC",
+   "t": "BICレーザーとメタレンズをガラスの両面に分けて集積し、ドーナツ状出射を集光",
+   "orig": "Metalens‐Bonded Colloidal Quantum Dot Bound‐State‐in‐the‐Continuum Lasers on a Glass Platform for Beam Shaping",
+   "s": "可視のコロイド量子ドットBICレーザーの出射側に偏光無依存メタレンズを1.4 mm厚の溶融石英スペーサー越しに接合。共振器内で波面を変えるとBICの対称性が壊れQが落ちる問題を両面分離で避け、電気双極子的BICモードで633.04 nmの単一線発振を保ったまま構造化出射を集光した。",
+   "src": "Laser & Photonics Reviews e72437",
+   "issue": "12月 掲載",
+   "d": "2026-12-31",
+   "url": "https://doi.org/10.1002/lpor.72437",
+   "k": [
+    "Bound state in the continuum",
+    "Metalens",
+    "Quantum dot laser",
+    "Vector beam"
+   ]
+  },
   {
    "rel": 2,
    "kind": "BIC",
@@ -153,6 +170,55 @@
     "Fabry–Pérot interferometer",
     "Q factor",
     "Coupled mode theory"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "時間変調フォトニクス",
+   "t": "時間変調フォトニクスのレビュー：時間界面・時間周期系・時空間媒質",
+   "orig": "Time-varying photonics: a review of theory, phenomena, and experimental platforms",
+   "s": "物質パラメータを時間的に設計して波を制御する時間変調フォトニクスについて、時間界面、時間周期系、時空間媒質の理論道具と実験系を整理し、パラメトリック増幅、非相反性、トポロジカル効果などの現象と課題を展望したレビュー。",
+   "src": "Advanced Photonics 8(6), 064001",
+   "issue": "12月 掲載",
+   "d": "2026-12-31",
+   "url": "https://doi.org/10.1117/1.AP.8.6.064001",
+   "k": [
+    "Time crystal",
+    "Parametric oscillator",
+    "Nonreciprocity",
+    "Metamaterial"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタマテリアル",
+   "t": "長円形メタ原子を回転させてプラズマ周波数を変える可変ENZメタマテリアル",
+   "orig": "Tunable Epsilon‐Near‐Zero Metamaterial With Rotating Obround‐Shaped Meta‐Atoms",
+   "s": "長円形のメタ原子を回転させると集団的な電磁相互作用が変わり、有効プラズマ周波数、したがって誘電率ゼロ近傍（ENZ）条件を連続的に動かせることを提案・実証。マイクロ波試作で26%の可変幅を得て、全波計算と半解析的な定式化と一致した。",
+   "src": "Laser & Photonics Reviews e72421",
+   "issue": "12月 掲載",
+   "d": "2026-12-30",
+   "url": "https://doi.org/10.1002/lpor.72421",
+   "k": [
+    "Epsilon-near-zero metamaterial",
+    "Metamaterial",
+    "Plasma frequency"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "プラズモニクス",
+   "t": "4 nmギャップのボウタイアンテナ配列で、THz共鳴シフトによる極微量検出",
+   "orig": "Sub‐Linear Terahertz Sensing Driven by Extreme Fringe Fields in 4‐nm Bowtie Nanogaps",
+   "s": "約4 nmのギャップをもつボウタイアンテナ配列をウェハ規模で作り、1 THz付近で約1万倍の電場増強を計算。グルコースを滴下乾燥したときの共鳴赤方偏移は6 nMから600 µMで濃度に対し劣線形に増え、ギャップ外の縁電場による共振器摂動として説明した。",
+   "src": "Laser & Photonics Reviews e72436",
+   "issue": "12月 掲載",
+   "d": "2026-12-31",
+   "url": "https://doi.org/10.1002/lpor.72436",
+   "k": [
+    "Nanoantenna",
+    "Terahertz radiation",
+    "Plasmon"
    ]
   },
   {

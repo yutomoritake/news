@@ -1,8 +1,24 @@
 {
  "tab": "nmat",
- "updatedAt": "2026-12-30T16:31:03+09:00",
- "latest": "2026-12-24",
+ "updatedAt": "2027-01-02T16:30:56+09:00",
+ "latest": "2026-12-29",
  "items": [
+  {
+   "rel": 1,
+   "kind": "ポラリトン・トポロジカルフォトニクス",
+   "t": "トポロジカルな光がファンデルワールス結晶のフォノンポラリトンを長距離に引き回す",
+   "orig": "Long-range van der Waals phonon polaritons dragging by topological photons",
+   "s": "トポロジカルな光子モードを使ってファンデルワールス結晶のフォノンポラリトンを引きずり、長距離にわたって伝搬させる手法を報告（要旨は取得できず、題名から分かる範囲）。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-29",
+   "url": "https://www.nature.com/articles/s41563-026-02855-5",
+   "k": [
+    "Phonon polariton",
+    "Topological photonics",
+    "Van der Waals heterostructure"
+   ]
+  },
   {
    "rel": 1,
    "kind": "ポラリトン",

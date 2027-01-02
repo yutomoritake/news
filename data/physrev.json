@@ -1,8 +1,42 @@
 {
  "tab": "physrev",
- "updatedAt": "2027-01-01T16:32:13+09:00",
- "latest": "2026-12-30",
+ "updatedAt": "2027-01-02T16:30:56+09:00",
+ "latest": "2026-12-31",
  "items": [
+  {
+   "rel": 2,
+   "kind": "BIC",
+   "t": "BIC近傍の共鳴を摂動で追う理論を、層状構造向けにフーリエモード法で解く",
+   "orig": "Fourier modal method for perturbation analysis of bound states in the continuum",
+   "s": "周期構造のBIC周りの共鳴状態を階層的な方程式で近似する摂動論に対し、層状構造に適したフーリエモード法（RCWA）で解く手法を開発。Q値と偏光の漸近的なふるまい（運動量空間の偏光渦まわりの高次スケーリング）まで数値的に捉えられることを示した。",
+   "src": "Phys. Rev. B 114, 365141",
+   "issue": "12月 掲載",
+   "d": "2026-12-31",
+   "url": "https://journals.aps.org/prb/abstract/10.1103/y1m1-tqnb",
+   "k": [
+    "Bound state in the continuum",
+    "Rigorous coupled-wave analysis",
+    "Q factor",
+    "Perturbation theory (quantum mechanics)"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "非エルミート物理",
+   "t": "非相反結合と虚数ポテンシャル、2種類の非エルミート性をLanczos変換で橋渡し",
+   "orig": "Bridging two families of non-Hermiticity: From nonreciprocal couplings to an imaginary potential using the Lanczos transformation",
+   "s": "スキン効果を生む非相反結合と、PT対称性などを生む複素ポテンシャルを結ぶ等スペクトル写像をLanczos変換で構成。空間的に変化する非相反結合をもつHatano–Nelson模型が、実対称結合と虚数オンサイトポテンシャルの模型に写ることを、例外点がある場合も含めて示した。",
+   "src": "Phys. Rev. B 114, 324311",
+   "issue": "12月 掲載",
+   "d": "2026-12-31",
+   "url": "https://journals.aps.org/prb/abstract/10.1103/vsxh-h7zd",
+   "k": [
+    "Non-Hermitian quantum mechanics",
+    "Hatano–Nelson model",
+    "Lanczos algorithm",
+    "Exceptional point"
+   ]
+  },
   {
    "rel": 2,
    "kind": "非エルミートトポロジー",
@@ -296,6 +330,55 @@
     "Quasinormal mode",
     "Perfectly matched layer",
     "Optical resonator"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "量子ナノフォトニクス",
+   "t": "hBNの色中心を単一双曲型フォノンポラリトンの量子光源にする共振器QED理論",
+   "orig": "Color Centers and Hyperbolic Phonon Polaritons in Hexagonal Boron Nitride: A New Platform for Quantum Optics",
+   "s": "hBN中の色中心を双曲型フォノンポラリトン（HPP）の量子源とみなす共振器QEDの枠組みを作り、放出体–HPP結合を定量化。フォノンサイドバンドへの自発・誘導ラマン散乱で単一HPPを生成でき、レーザーや光共振器で誘導すると変換効率が高まることを示した。",
+   "src": "Phys. Rev. X 16, 041083",
+   "issue": "12月 掲載",
+   "d": "2026-12-31",
+   "url": "https://journals.aps.org/prx/abstract/10.1103/rst6-xnn4",
+   "k": [
+    "Hexagonal boron nitride",
+    "Phonon polariton",
+    "Cavity quantum electrodynamics",
+    "Raman scattering"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "トポロジカル音響",
+   "t": "非線形結合をプログラムした音響メタ結晶で、駆動振幅が強めるトポロジカル閉じ込め",
+   "orig": "Coexistence of broadband conduction and amplitude-driven topological confinement in synthetic acoustic matter",
+   "s": "開いた音響導波路に能動制御の電気音響共振器列を結合し、非線形かつ非局所なサイト間結合を実装。駆動振幅を上げるとしきい値なしにトポロジカル界面モードの局在が強まる一方、同じ帯域で広帯域の線形透過も保たれることを散乱模型と実験で示した。",
+   "src": "Phys. Rev. Applied 26, 064089",
+   "issue": "12月 掲載",
+   "d": "2026-12-31",
+   "url": "https://journals.aps.org/prapplied/abstract/10.1103/9rfv-s8s2",
+   "k": [
+    "Acoustic metamaterial",
+    "Topological insulator",
+    "Nonlinear system"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "波動トポロジー",
+   "t": "水面波でねじれ多層モアレ超格子をつくり、スカーミオン的トポロジーの頑健性を比較",
+   "orig": "Twisted multilayer moiré water waves topologically robust to disorder",
+   "s": "円形の多チャンネル位相配列造波機で水面波のスカーミオン格子を作り、ねじれ角で重ね合わせてスカーミオンバッグなど高次のトポロジカル組織をもつモアレ超格子を生成。3層は2層より時空間擾乱に強く、局在とエネルギー集中も強いことを示した。",
+   "src": "Phys. Rev. Research 8, L042034",
+   "issue": "12月 掲載",
+   "d": "2026-12-31",
+   "url": "https://journals.aps.org/prresearch/abstract/10.1103/1bwq-hlfm",
+   "k": [
+    "Moiré pattern",
+    "Skyrmion",
+    "Water waves"
    ]
   },
   {

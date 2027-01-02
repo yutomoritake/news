@@ -1,8 +1,402 @@
 {
  "tab": "others",
- "updatedAt": "2027-01-01T16:32:13+09:00",
+ "updatedAt": "2027-01-02T16:30:56+09:00",
  "latest": "2027-01-01",
  "items": [
+  {
+   "rel": 2,
+   "kind": "非エルミート物理",
+   "t": "座標の非可換性がスキン効果を生む：虚数ポテンシャルだけで非相反性が現れる",
+   "orig": "Non-Hermitian skin effect induced by spatial noncommutativity",
+   "s": "非可換な2座標の一方に虚数ポテンシャルをかけるだけで、もう一方の方向に非相反性が自動的に生じ、全固有状態が境界に寄る「非可換スキン効果」を理論的に提案。逆スキン長は非可換パラメータθに比例し、正弦ポテンシャルでは幾何で決まる点でスキン方向が一斉に反転する。",
+   "src": "Chinese Physics B",
+   "issue": "12月31日 掲載",
+   "d": "2026-12-31",
+   "url": "https://doi.org/10.1088/1674-1056/aed404",
+   "k": [
+    "Non-Hermitian quantum mechanics",
+    "Noncommutative geometry",
+    "Skin effect"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "回折光学",
+   "t": "ファブリ・ペロー共振器に回折格子を入れ、コヒーレント完全吸収の考えで回折効率を光で切替",
+   "orig": "All‐Optical Diffraction Switching for Efficient Intra‐Cavity Grating Couplers",
+   "s": "レーザー描画した非平面グレーティングカプラをファブリ・ペロー微小共振器内に組み込み、回折効率を共振のQに比例して高めた。コヒーレント完全吸収の模型を回折素子に移し、対向する2本のコヒーレント光の強度と位相で回折効率を変調できることを可視域で実証。",
+   "src": "Advanced Optical Materials e72278",
+   "issue": "12月31日 掲載",
+   "d": "2026-12-31",
+   "url": "https://doi.org/10.1002/adom.72278",
+   "k": [
+    "Coherent perfect absorber",
+    "Fabry–Pérot interferometer",
+    "Grating coupler"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "キラルメタサーフェス",
+   "t": "S字型銀メタサーフェスの2つの対称性破れで、2波長のquasi-BICの円二色性の符号を独立に設計",
+   "orig": "Selective control of dual-band circular dichroism handedness via distinct symmetry-breaking pathways in S-shaped plasmonic quasi-BIC metasurface",
+   "s": "S字型の銀共振器に異なる2種の対称性破れを入れ、約1086 nmと885 nmのquasi-BICで逆符号の円二色性（−0.81と+0.97）を得た。どちらの破れ方を使うかで各波長のCDの符号が決まり、共振器の高さで共鳴を赤方へ連続同調できる（数値計算）。",
+   "src": "Physica Scripta 102, 015512",
+   "issue": "12月30日 掲載",
+   "d": "2026-12-30",
+   "url": "https://doi.org/10.1088/1402-4896/aed054",
+   "k": [
+    "Bound state in the continuum",
+    "Circular dichroism",
+    "Metasurface",
+    "Chirality (electromagnetism)"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "非エルミート物理",
+   "t": "レーザーで作る例外点で共鳴トンネルダイオードの透過ピークを完全に消す",
+   "orig": "Robust laser-induced complete suppression of resonant tunneling via exceptional points",
+   "s": "二重障壁ポテンシャルを通る電子散乱で、レーザー照射が作る例外点（非エルミート縮退）を使うと共鳴透過ピークを完全に抑えられることを理論的に示し、頑健な抑制の設計原理と解析式を与えた。レーザー周波数・強度の変動にも安定。",
+   "src": "Communications Physics 9, 573",
+   "issue": "12月30日 掲載",
+   "d": "2026-12-30",
+   "url": "https://doi.org/10.1038/s42005-026-02848-5",
+   "k": [
+    "Exceptional point",
+    "Resonant-tunneling diode",
+    "Quantum tunnelling"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "非エルミート物理",
+   "t": "非エルミート準周期はしご格子で、束縛対と単独粒子の局在が逆転する",
+   "orig": "Composite-state localization beyond the external landscape in non-Hermitian quasicrystals",
+   "s": "相互作用する非エルミート準周期はしご格子で、2本の脚に逆符号の複素ポテンシャルを置くと同じ段の粒子対では1次で打ち消し合い、対は広がったまま単独粒子だけが局在することを示した。反対称性を崩すと局在の階層が逆転し、局在した連続体に埋め込まれた広がった対バンド（BICの逆）も作れる。",
+   "src": "Frontiers of Physics 22, 055203",
+   "issue": "12月30日 掲載",
+   "d": "2026-12-30",
+   "url": "https://doi.org/10.15302/frontphys.2027.055203",
+   "k": [
+    "Non-Hermitian quantum mechanics",
+    "Quasicrystal",
+    "Anderson localization",
+    "Aubry–André model"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "トポロジカル物性",
+   "t": "マグノン対の連続体と結合したチャーン層で、グリーン関数の零点とエッジ共鳴がバルク境界対応を担う",
+   "orig": "Bulk–boundary correspondence in a magnon–pair continuum: green-function zeros and edge resonances",
+   "s": "対励起の連続体へ崩壊しうるキラルマグノンのチャーン層を解析。ファン・ホーベ特異点でグリーン関数が対数的に零となり散乱位相のギャップが閉じてもチャーン数と境界指数は保たれ、隣の出射シートに強く減衰したエッジ共鳴が局在すること、エッジ極と零点が境界の収支を満たすことを示した。",
+   "src": "Journal of Physics: Condensed Matter 39, 015802",
+   "issue": "12月30日 掲載",
+   "d": "2026-12-30",
+   "url": "https://doi.org/10.1088/1361-648X/aec828",
+   "k": [
+    "Magnon",
+    "Chern class",
+    "Green's function",
+    "Van Hove singularity"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "2枚のメタサーフェスを回すモアレ効果で、エッジ検出と明視野像を同じ視野で切り替え",
+   "orig": "Tunable dielectric metasurface for dual function of optical edge detection and bright-field imaging",
+   "s": "全体の位相分布を2枚のメタサーフェスに分け、一方を回転させるモアレ効果で位相を変えることで、同一視野のエッジ検出と明視野像を両立。エッジ検出の分解能を1.81〜4.01 µmで動的に変えられ、位置ずれ許容度や偏光・波長依存も調べた。",
+   "src": "Journal of Physics D: Applied Physics",
+   "issue": "12月30日 掲載",
+   "d": "2026-12-30",
+   "url": "https://doi.org/10.1088/1361-6463/aed3ec",
+   "k": [
+    "Metasurface",
+    "Moiré pattern",
+    "Edge detection"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "近接場光学",
+   "t": "ダイヤモンド製キャンパニル探針で中赤外光を0.7 µmに絞り、グラフェンの局所光電流を撮像",
+   "orig": "Sub-wavelength mid-infrared imaging of locally driven photocurrents using diamond campanile probes",
+   "s": "ダイヤモンドを使った金属–絶縁体–金属のキャンパニル探針で波長10 µmの光を約0.7 µmへ断熱的に集光し、走査光起電力顕微鏡に組み込んでグラフェンの局所光電流を偏光・接触依存まで分解。信号密度は10³倍、結合効率1%超で、量子カスケードレーザーと自由電子レーザーで動作した。",
+   "src": "Communications Physics",
+   "issue": "12月30日 掲載",
+   "d": "2026-12-30",
+   "url": "https://doi.org/10.1038/s42005-026-02954-4",
+   "k": [
+    "Near-field scanning optical microscope",
+    "Graphene",
+    "Photocurrent",
+    "Quantum cascade laser"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "非相反・非エルミート散乱",
+   "t": "非対称な飽和非線形欠陥で、エバネッセント波にも強い非相反透過を実現",
+   "orig": "Nonlinearity-induced nonreciprocity for evanescent waves",
+   "s": "結合共振器系のバンドギャップ内でスペクトル特異点を設計し、飽和非線形な欠陥を置くことで、輸送方向に減衰するエバネッセント波の励起でも強い非相反透過が出ることを実験で示した。伝搬波の場合より欠陥での閾値強度が下がる。",
+   "src": "Communications Physics",
+   "issue": "12月30日 掲載",
+   "d": "2026-12-30",
+   "url": "https://doi.org/10.1038/s42005-026-02932-w",
+   "k": [
+    "Reciprocity (electromagnetism)",
+    "Evanescent field",
+    "Saturable absorption"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "時間変調媒質",
+   "t": "衝突性プラズマが作る時間界面で、ガス圧により時間屈折の周波数シフトの向きを切り替え",
+   "orig": "Modulating time refraction via collisional plasma-formed photonic time interfaces",
+   "s": "FDTDと粒子モンテカルロ衝突計算を自己無撞着に組み合わせ、高圧では運動量緩和で赤方、低圧では急速電離で青方へマイクロ波周波数がずれると予測。導波路に入れたガス放電の実験で圧力による向きの反転を再現した。",
+   "src": "Communications Physics",
+   "issue": "12月30日 掲載",
+   "d": "2026-12-30",
+   "url": "https://doi.org/10.1038/s42005-026-02913-z",
+   "k": [
+    "Time crystal",
+    "Plasma (physics)",
+    "Refraction"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "プラズモニクス",
+   "t": "2次元CuTeの強弾性で、双曲型表面プラズモンの伝搬方向を切り替える",
+   "orig": "Ferroelastic control of hyperbolic plasmons in two-dimensional CuTe",
+   "s": "第一原理計算で、単層CuTeの常弾性相はほぼ等方的だが、2つの強弾性変形相は直交した面内光学軸をもち、向きの回った双曲型表面プラズモンを支えることを示した。化学ポテンシャルで双曲周波数帯も動き、ドメイン壁はプラズモンビームを反射・転向させる接合として働く。",
+   "src": "npj Computational Materials",
+   "issue": "12月30日 掲載",
+   "d": "2026-12-30",
+   "url": "https://doi.org/10.1038/s41524-026-02425-y",
+   "k": [
+    "Surface plasmon polariton",
+    "Hyperbolic metamaterial",
+    "Ferroelasticity"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "プラズモニクス",
+   "t": "ミラー上ナノ円柱のアンテナ・空洞モード混成を準固有モードで解析",
+   "orig": "Quasi-normal mode analysis of antenna-cavity mode hybridization in nanocylinder-on-mirror structure",
+   "s": "金属ミラー上に置いたナノ円柱構造で、アンテナモードとギャップ空洞モードの混成を準固有モード（QNM）解析で調べた研究（要旨は取得できず、題名から分かる範囲）。",
+   "src": "Optics Communications 627, 134131",
+   "issue": "12月23日 掲載",
+   "d": "2026-12-23",
+   "url": "https://doi.org/10.1016/j.optcom.2026.134131",
+   "k": [
+    "Quasinormal mode",
+    "Surface plasmon",
+    "Nanoantenna"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "メタサーフェス・熱放射",
+   "t": "幾何学的位相を設計した金属メタサーフェスで広帯域のスピン選択熱放射",
+   "orig": "Spin Thermal Emission of Metal Metasurface: From Rashba‐Like Spin Splitting to Tailored Broadband Spin Selection",
+   "s": "回転する半波長板配列が示すラシュバ様のスピン分裂放射の予測をもとに、同一平面のアキラル素子で伝搬位相と幾何学的位相を独立に設計した金属メタサーフェスを作製。右円偏光成分だけを表面プラズモンに結合させ、広帯域のスピン選択的熱放射を実証し、波長をスピン軌道運動量整合条件から予測できることを示した。",
+   "src": "Advanced Functional Materials, e80423",
+   "issue": "12月23日 掲載",
+   "d": "2026-12-23",
+   "url": "https://doi.org/10.1002/adfm.80423",
+   "k": [
+    "Thermal radiation",
+    "Metasurface",
+    "Pancharatnam–Berry phase",
+    "Surface plasmon polariton"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "準固有モード",
+   "t": "準固有モードの複素周波数の軌跡を「感度の流れ」として積分する摂動論",
+   "orig": "Complex-sensitivity flow for finite perturbations of non-Hermitian photonic resonances",
+   "s": "開放系の準固有モード（QNM）を連続追跡し、一般化マクスウェル固有値問題の微分から複素固有周波数の局所感度をQNMの重なりで表す「感度フロー」を定式化。非対称二重スプリットリングのテラヘルツ共振器で、2次係数の大きさを0.6%以内・位相を0.04°以内で再現し、固定場の2次近似（5〜28%）を大きく上回った。",
+   "src": "Communications in Theoretical Physics 79, 025502",
+   "issue": "12月23日 掲載",
+   "d": "2026-12-23",
+   "url": "https://doi.org/10.1088/1572-9494/aec7ad",
+   "k": [
+    "Quasinormal mode",
+    "Perturbation theory",
+    "Split-ring resonator",
+    "Non-Hermitian quantum mechanics"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "準固有モード",
+   "t": "光円錐で制御する黒リン吸収体の混成準固有モードの放射漏れ",
+   "orig": "Light-cone-controlled radiative leakage of hybridized quasi-normal modes in black phosphorus absorbers",
+   "s": "黒リンを用いた吸収体で、混成した準固有モードの放射漏れを光円錐との関係で制御する研究（要旨未取得のため題名から分かる範囲）。",
+   "src": "Optics Letters",
+   "issue": "12月23日 掲載",
+   "d": "2026-12-23",
+   "url": "https://doi.org/10.1364/ol.625933",
+   "k": [
+    "Quasinormal mode",
+    "Phosphorene",
+    "Light cone"
+   ]
+  },
+  {
+   "rel": 2,
+   "kind": "非エルミート光学・メタサーフェス",
+   "t": "ゼロ固有値の例外点で高次元のトポロジカルなベクトル波面変調",
+   "orig": "Zero-eigenvalue exceptional points for high-dimensional topological vectorial wavefront modulation",
+   "s": "非エルミートな例外点のうち固有値がゼロになるものを使い、偏光と位相を合わせた高次元のベクトル的な波面変調をトポロジカルに行う研究（要旨は冒頭のみ取得、題名から分かる範囲）。",
+   "k": [
+    "Exceptional point",
+    "Metasurface",
+    "Polarization (waves)",
+    "Optical vortex"
+   ],
+   "src": "Photonics Research 15, 380",
+   "issue": "12月23日 掲載",
+   "d": "2026-12-23",
+   "url": "https://doi.org/10.1364/PRJ.614391"
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "逆設計した位相のみのプラズモニックメタレンズで、円→直線偏光変換と多焦点の電力配分",
+   "orig": "Inverse-designed phase-only plasmonic metalens for simultaneous polarization conversion and deterministic multifocal power engineering",
+   "s": "プラズモニック1/4波長板メタ原子と2段階の逆設計を組み合わせ、振幅変調なしに出力偏光・焦点配置・各焦点の電力比を独立に制御。4焦点の試作で左円偏光をx直線偏光の焦点に1:2:3:4で分配し、750〜950 nmで変換効率71.8%以上を得た。",
+   "src": "Photonics Research 15(1), 282",
+   "issue": "12月23日 掲載",
+   "d": "2026-12-23",
+   "url": "https://doi.org/10.1364/PRJ.611929",
+   "k": [
+    "Metalens",
+    "Surface plasmon",
+    "Waveplate",
+    "Inverse design"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "ナノ光学",
+   "t": "10 nm以下の極性誘電体ナノ粒子で、非局所性が生む二重共鳴がSHGを増強",
+   "orig": "Nonlocality-induced double resonances for second-harmonic generation enhancement in deep-subwavelength polar dielectric nanoparticles",
+   "s": "極性誘電体ナノ球の非局所応答を使い、半径を調整して基本波を縦光学フォノン共鳴に、第2高調波をフレーリッヒ共鳴に同時に合わせる二重共鳴を10 nm以下の単純な粒子で実現できることを理論的に示した。コアシェル粒子では周囲の屈折率に鋭敏に応答する。",
+   "src": "Photonics Research 15(1), 326",
+   "issue": "12月23日 掲載",
+   "d": "2026-12-23",
+   "url": "https://doi.org/10.1364/PRJ.610258",
+   "k": [
+    "Second-harmonic generation",
+    "Surface phonon",
+    "Nonlocality"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "一般化格子メタサーフェスで単発フルストークス偏光撮像とエッジ強調",
+   "orig": "Generalized-Lattice Metasurfaces for Single-Shot Full-Stokes Polarization and Edge-Enhanced Imaging",
+   "s": "一般化した格子配置のメタサーフェスで、1回の撮影による全ストークスパラメータの偏光イメージングとエッジ強調イメージングを行う研究（要旨未取得のため題名から分かる範囲）。",
+   "src": "Photonics Research",
+   "issue": "12月23日 掲載",
+   "d": "2026-12-23",
+   "url": "https://doi.org/10.1364/prj.620401",
+   "k": [
+    "Metasurface",
+    "Stokes parameters",
+    "Polarimetry",
+    "Edge detection"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "面発光メタサーフェスレーザーの2波長帯高Qレーザーモード制御",
+   "orig": "Dual-band high-Q lasing mode control of surface-emitting metasurface lasers",
+   "s": "面発光型のメタサーフェスレーザーで、2つの波長帯の高Qレージングモードを制御する研究（要旨未取得のため題名から分かる範囲）。",
+   "src": "Photonics Research",
+   "issue": "12月23日 掲載",
+   "d": "2026-12-23",
+   "url": "https://doi.org/10.1364/prj.623842",
+   "k": [
+    "Metasurface",
+    "Laser",
+    "Q factor"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "構造化光",
+   "t": "放物面鏡集光でオフアクシス渦ビームが切り替える3次元スピン密度特異点",
+   "orig": "Topological switches of 3D spin density singularities via beams carrying an off-axis vortex in a parabolic mirror focusing system",
+   "s": "軸からずらした光渦をもつビームを高NAの放物面鏡で集光すると、横方向のスピン角運動量をもつ「光の車輪」状態が生じることを計算で示した。ずれ量と半開口角が焦点面のスピン密度特異点の生成・合体・対消滅を制御し、全トポロジカル電荷は保存される。",
+   "src": "Journal of Optics",
+   "issue": "12月23日 掲載",
+   "d": "2026-12-23",
+   "url": "https://doi.org/10.1088/2040-8986/aed2ce",
+   "k": [
+    "Optical vortex",
+    "Spin angular momentum of light",
+    "Singular optics",
+    "Parabolic reflector"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "メタサーフェス",
+   "t": "位相のみのプラズモニック・メタレンズを逆設計し、偏光変換と多焦点を同時に",
+   "orig": "Inverse-designed phase-only plasmonic metalens for simultaneous polarization conversion and deterministic multifocal power",
+   "s": "逆設計した位相のみのプラズモニック・メタレンズで、偏光変換と決まった配分の多焦点集光を一つの平面素子で同時に実現する研究（要旨は冒頭のみ取得、題名から分かる範囲）。",
+   "k": [
+    "Metalens",
+    "Surface plasmon",
+    "Polarization (waves)"
+   ],
+   "src": "Photonics Research 15, 282",
+   "issue": "12月23日 掲載",
+   "d": "2026-12-23",
+   "url": "https://doi.org/10.1364/PRJ.611929"
+  },
+  {
+   "rel": 1,
+   "kind": "非線形ナノフォトニクス",
+   "t": "非局所性が生む二重共鳴で、極性誘電体ナノ構造の第2高調波を増強",
+   "orig": "Nonlocality-induced double resonances for second-harmonic generation enhancement in deep-subwavelength polar dielectric nanostructures",
+   "s": "深いサブ波長の極性誘電体ナノ構造では第2高調波の変換効率が低いという課題に対し、非局所応答が生む二重共鳴で増強する方法を示す（要旨は冒頭のみ取得、題名から分かる範囲）。",
+   "k": [
+    "Second-harmonic generation",
+    "Phonon polariton",
+    "Spatial dispersion"
+   ],
+   "src": "Photonics Research 15, 326",
+   "issue": "12月23日 掲載",
+   "d": "2026-12-23",
+   "url": "https://doi.org/10.1364/PRJ.610258"
+  },
+  {
+   "rel": 1,
+   "kind": "トポロジカルフォトニクス",
+   "t": "トポロジーを使って超高密度伝送線路のクロストークを抑える",
+   "orig": "Topologically enabled crosstalk suppression in ultra-dense transmission lines",
+   "s": "高速配線では線間隔を広げたりガード配線を入れたりしてクロストークを抑えるが、その代わりにトポロジカルな設計で密に並べた伝送線路間の結合を抑える方法を示す（要旨は冒頭のみ取得、題名から分かる範囲）。",
+   "k": [
+    "Crosstalk",
+    "Transmission line",
+    "Topological insulator"
+   ],
+   "src": "Photonics Research 15, 338",
+   "issue": "12月23日 掲載",
+   "d": "2026-12-23",
+   "url": "https://doi.org/10.1364/PRJ.613100"
+  },
   {
    "rel": 1,
    "kind": "プラズモニクス・強結合",
@@ -215,138 +609,6 @@
     "Tip-enhanced Raman spectroscopy",
     "Surface plasmon polariton",
     "Near-field scanning optical microscope"
-   ]
-  },
-  {
-   "rel": 2,
-   "kind": "キラルメタサーフェス",
-   "t": "S字型銀メタサーフェスの2つの対称性破れで、2波長のquasi-BICの円二色性の符号を独立に設計",
-   "orig": "Selective control of dual-band circular dichroism handedness via distinct symmetry-breaking pathways in S-shaped plasmonic quasi-BIC metasurface",
-   "s": "S字型の銀共振器に異なる2種の対称性破れを入れ、約1086 nmと885 nmのquasi-BICで逆符号の円二色性（−0.81と+0.97）を得た。どちらの破れ方を使うかで各波長のCDの符号が決まり、共振器の高さで共鳴を赤方へ連続同調できる（数値計算）。",
-   "src": "Physica Scripta 102, 015512",
-   "issue": "12月30日 掲載",
-   "d": "2026-12-30",
-   "url": "https://doi.org/10.1088/1402-4896/aed054",
-   "k": [
-    "Bound state in the continuum",
-    "Circular dichroism",
-    "Metasurface",
-    "Chirality (electromagnetism)"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "非エルミート物理",
-   "t": "非エルミート準周期はしご格子で、束縛対と単独粒子の局在が逆転する",
-   "orig": "Composite-state localization beyond the external landscape in non-Hermitian quasicrystals",
-   "s": "相互作用する非エルミート準周期はしご格子で、2本の脚に逆符号の複素ポテンシャルを置くと同じ段の粒子対では1次で打ち消し合い、対は広がったまま単独粒子だけが局在することを示した。反対称性を崩すと局在の階層が逆転し、局在した連続体に埋め込まれた広がった対バンド（BICの逆）も作れる。",
-   "src": "Frontiers of Physics 22, 055203",
-   "issue": "12月30日 掲載",
-   "d": "2026-12-30",
-   "url": "https://doi.org/10.15302/frontphys.2027.055203",
-   "k": [
-    "Non-Hermitian quantum mechanics",
-    "Quasicrystal",
-    "Anderson localization",
-    "Aubry–André model"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "トポロジカル物性",
-   "t": "マグノン対の連続体と結合したチャーン層で、グリーン関数の零点とエッジ共鳴がバルク境界対応を担う",
-   "orig": "Bulk–boundary correspondence in a magnon–pair continuum: green-function zeros and edge resonances",
-   "s": "対励起の連続体へ崩壊しうるキラルマグノンのチャーン層を解析。ファン・ホーベ特異点でグリーン関数が対数的に零となり散乱位相のギャップが閉じてもチャーン数と境界指数は保たれ、隣の出射シートに強く減衰したエッジ共鳴が局在すること、エッジ極と零点が境界の収支を満たすことを示した。",
-   "src": "Journal of Physics: Condensed Matter 39, 015802",
-   "issue": "12月30日 掲載",
-   "d": "2026-12-30",
-   "url": "https://doi.org/10.1088/1361-648X/aec828",
-   "k": [
-    "Magnon",
-    "Chern class",
-    "Green's function",
-    "Van Hove singularity"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "メタサーフェス",
-   "t": "2枚のメタサーフェスを回すモアレ効果で、エッジ検出と明視野像を同じ視野で切り替え",
-   "orig": "Tunable dielectric metasurface for dual function of optical edge detection and bright-field imaging",
-   "s": "全体の位相分布を2枚のメタサーフェスに分け、一方を回転させるモアレ効果で位相を変えることで、同一視野のエッジ検出と明視野像を両立。エッジ検出の分解能を1.81〜4.01 µmで動的に変えられ、位置ずれ許容度や偏光・波長依存も調べた。",
-   "src": "Journal of Physics D: Applied Physics",
-   "issue": "12月30日 掲載",
-   "d": "2026-12-30",
-   "url": "https://doi.org/10.1088/1361-6463/aed3ec",
-   "k": [
-    "Metasurface",
-    "Moiré pattern",
-    "Edge detection"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "近接場光学",
-   "t": "ダイヤモンド製キャンパニル探針で中赤外光を0.7 µmに絞り、グラフェンの局所光電流を撮像",
-   "orig": "Sub-wavelength mid-infrared imaging of locally driven photocurrents using diamond campanile probes",
-   "s": "ダイヤモンドを使った金属–絶縁体–金属のキャンパニル探針で波長10 µmの光を約0.7 µmへ断熱的に集光し、走査光起電力顕微鏡に組み込んでグラフェンの局所光電流を偏光・接触依存まで分解。信号密度は10³倍、結合効率1%超で、量子カスケードレーザーと自由電子レーザーで動作した。",
-   "src": "Communications Physics",
-   "issue": "12月30日 掲載",
-   "d": "2026-12-30",
-   "url": "https://doi.org/10.1038/s42005-026-02954-4",
-   "k": [
-    "Near-field scanning optical microscope",
-    "Graphene",
-    "Photocurrent",
-    "Quantum cascade laser"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "非相反・非エルミート散乱",
-   "t": "非対称な飽和非線形欠陥で、エバネッセント波にも強い非相反透過を実現",
-   "orig": "Nonlinearity-induced nonreciprocity for evanescent waves",
-   "s": "結合共振器系のバンドギャップ内でスペクトル特異点を設計し、飽和非線形な欠陥を置くことで、輸送方向に減衰するエバネッセント波の励起でも強い非相反透過が出ることを実験で示した。伝搬波の場合より欠陥での閾値強度が下がる。",
-   "src": "Communications Physics",
-   "issue": "12月30日 掲載",
-   "d": "2026-12-30",
-   "url": "https://doi.org/10.1038/s42005-026-02932-w",
-   "k": [
-    "Reciprocity (electromagnetism)",
-    "Evanescent field",
-    "Saturable absorption"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "時間変調媒質",
-   "t": "衝突性プラズマが作る時間界面で、ガス圧により時間屈折の周波数シフトの向きを切り替え",
-   "orig": "Modulating time refraction via collisional plasma-formed photonic time interfaces",
-   "s": "FDTDと粒子モンテカルロ衝突計算を自己無撞着に組み合わせ、高圧では運動量緩和で赤方、低圧では急速電離で青方へマイクロ波周波数がずれると予測。導波路に入れたガス放電の実験で圧力による向きの反転を再現した。",
-   "src": "Communications Physics",
-   "issue": "12月30日 掲載",
-   "d": "2026-12-30",
-   "url": "https://doi.org/10.1038/s42005-026-02913-z",
-   "k": [
-    "Time crystal",
-    "Plasma (physics)",
-    "Refraction"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "プラズモニクス",
-   "t": "2次元CuTeの強弾性で、双曲型表面プラズモンの伝搬方向を切り替える",
-   "orig": "Ferroelastic control of hyperbolic plasmons in two-dimensional CuTe",
-   "s": "第一原理計算で、単層CuTeの常弾性相はほぼ等方的だが、2つの強弾性変形相は直交した面内光学軸をもち、向きの回った双曲型表面プラズモンを支えることを示した。化学ポテンシャルで双曲周波数帯も動き、ドメイン壁はプラズモンビームを反射・転向させる接合として働く。",
-   "src": "npj Computational Materials",
-   "issue": "12月30日 掲載",
-   "d": "2026-12-30",
-   "url": "https://doi.org/10.1038/s41524-026-02425-y",
-   "k": [
-    "Surface plasmon polariton",
-    "Hyperbolic metamaterial",
-    "Ferroelasticity"
    ]
   },
   {
@@ -692,187 +954,6 @@
     "Gallium antimonide",
     "Optical filter"
    ]
-  },
-  {
-   "rel": 2,
-   "kind": "プラズモニクス",
-   "t": "ミラー上ナノ円柱のアンテナ・空洞モード混成を準固有モードで解析",
-   "orig": "Quasi-normal mode analysis of antenna-cavity mode hybridization in nanocylinder-on-mirror structure",
-   "s": "金属ミラー上に置いたナノ円柱構造で、アンテナモードとギャップ空洞モードの混成を準固有モード（QNM）解析で調べた研究（要旨は取得できず、題名から分かる範囲）。",
-   "src": "Optics Communications 627, 134131",
-   "issue": "12月23日 掲載",
-   "d": "2026-12-23",
-   "url": "https://doi.org/10.1016/j.optcom.2026.134131",
-   "k": [
-    "Quasinormal mode",
-    "Surface plasmon",
-    "Nanoantenna"
-   ]
-  },
-  {
-   "rel": 2,
-   "kind": "メタサーフェス・熱放射",
-   "t": "幾何学的位相を設計した金属メタサーフェスで広帯域のスピン選択熱放射",
-   "orig": "Spin Thermal Emission of Metal Metasurface: From Rashba‐Like Spin Splitting to Tailored Broadband Spin Selection",
-   "s": "回転する半波長板配列が示すラシュバ様のスピン分裂放射の予測をもとに、同一平面のアキラル素子で伝搬位相と幾何学的位相を独立に設計した金属メタサーフェスを作製。右円偏光成分だけを表面プラズモンに結合させ、広帯域のスピン選択的熱放射を実証し、波長をスピン軌道運動量整合条件から予測できることを示した。",
-   "src": "Advanced Functional Materials, e80423",
-   "issue": "12月23日 掲載",
-   "d": "2026-12-23",
-   "url": "https://doi.org/10.1002/adfm.80423",
-   "k": [
-    "Thermal radiation",
-    "Metasurface",
-    "Pancharatnam–Berry phase",
-    "Surface plasmon polariton"
-   ]
-  },
-  {
-   "rel": 2,
-   "kind": "準固有モード",
-   "t": "準固有モードの複素周波数の軌跡を「感度の流れ」として積分する摂動論",
-   "orig": "Complex-sensitivity flow for finite perturbations of non-Hermitian photonic resonances",
-   "s": "開放系の準固有モード（QNM）を連続追跡し、一般化マクスウェル固有値問題の微分から複素固有周波数の局所感度をQNMの重なりで表す「感度フロー」を定式化。非対称二重スプリットリングのテラヘルツ共振器で、2次係数の大きさを0.6%以内・位相を0.04°以内で再現し、固定場の2次近似（5〜28%）を大きく上回った。",
-   "src": "Communications in Theoretical Physics 79, 025502",
-   "issue": "12月23日 掲載",
-   "d": "2026-12-23",
-   "url": "https://doi.org/10.1088/1572-9494/aec7ad",
-   "k": [
-    "Quasinormal mode",
-    "Perturbation theory",
-    "Split-ring resonator",
-    "Non-Hermitian quantum mechanics"
-   ]
-  },
-  {
-   "rel": 2,
-   "kind": "準固有モード",
-   "t": "光円錐で制御する黒リン吸収体の混成準固有モードの放射漏れ",
-   "orig": "Light-cone-controlled radiative leakage of hybridized quasi-normal modes in black phosphorus absorbers",
-   "s": "黒リンを用いた吸収体で、混成した準固有モードの放射漏れを光円錐との関係で制御する研究（要旨未取得のため題名から分かる範囲）。",
-   "src": "Optics Letters",
-   "issue": "12月23日 掲載",
-   "d": "2026-12-23",
-   "url": "https://doi.org/10.1364/ol.625933",
-   "k": [
-    "Quasinormal mode",
-    "Phosphorene",
-    "Light cone"
-   ]
-  },
-  {
-   "rel": 2,
-   "kind": "非エルミート光学・メタサーフェス",
-   "t": "ゼロ固有値の例外点で高次元のトポロジカルなベクトル波面変調",
-   "orig": "Zero-eigenvalue exceptional points for high-dimensional topological vectorial wavefront modulation",
-   "s": "非エルミートな例外点のうち固有値がゼロになるものを使い、偏光と位相を合わせた高次元のベクトル的な波面変調をトポロジカルに行う研究（要旨は冒頭のみ取得、題名から分かる範囲）。",
-   "k": [
-    "Exceptional point",
-    "Metasurface",
-    "Polarization (waves)",
-    "Optical vortex"
-   ],
-   "src": "Photonics Research 15, 380",
-   "issue": "12月23日 掲載",
-   "d": "2026-12-23",
-   "url": "https://doi.org/10.1364/PRJ.614391"
-  },
-  {
-   "rel": 1,
-   "kind": "メタサーフェス",
-   "t": "一般化格子メタサーフェスで単発フルストークス偏光撮像とエッジ強調",
-   "orig": "Generalized-Lattice Metasurfaces for Single-Shot Full-Stokes Polarization and Edge-Enhanced Imaging",
-   "s": "一般化した格子配置のメタサーフェスで、1回の撮影による全ストークスパラメータの偏光イメージングとエッジ強調イメージングを行う研究（要旨未取得のため題名から分かる範囲）。",
-   "src": "Photonics Research",
-   "issue": "12月23日 掲載",
-   "d": "2026-12-23",
-   "url": "https://doi.org/10.1364/prj.620401",
-   "k": [
-    "Metasurface",
-    "Stokes parameters",
-    "Polarimetry",
-    "Edge detection"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "メタサーフェス",
-   "t": "面発光メタサーフェスレーザーの2波長帯高Qレーザーモード制御",
-   "orig": "Dual-band high-Q lasing mode control of surface-emitting metasurface lasers",
-   "s": "面発光型のメタサーフェスレーザーで、2つの波長帯の高Qレージングモードを制御する研究（要旨未取得のため題名から分かる範囲）。",
-   "src": "Photonics Research",
-   "issue": "12月23日 掲載",
-   "d": "2026-12-23",
-   "url": "https://doi.org/10.1364/prj.623842",
-   "k": [
-    "Metasurface",
-    "Laser",
-    "Q factor"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "構造化光",
-   "t": "放物面鏡集光でオフアクシス渦ビームが切り替える3次元スピン密度特異点",
-   "orig": "Topological switches of 3D spin density singularities via beams carrying an off-axis vortex in a parabolic mirror focusing system",
-   "s": "軸からずらした光渦をもつビームを高NAの放物面鏡で集光すると、横方向のスピン角運動量をもつ「光の車輪」状態が生じることを計算で示した。ずれ量と半開口角が焦点面のスピン密度特異点の生成・合体・対消滅を制御し、全トポロジカル電荷は保存される。",
-   "src": "Journal of Optics",
-   "issue": "12月23日 掲載",
-   "d": "2026-12-23",
-   "url": "https://doi.org/10.1088/2040-8986/aed2ce",
-   "k": [
-    "Optical vortex",
-    "Spin angular momentum of light",
-    "Singular optics",
-    "Parabolic reflector"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "メタサーフェス",
-   "t": "位相のみのプラズモニック・メタレンズを逆設計し、偏光変換と多焦点を同時に",
-   "orig": "Inverse-designed phase-only plasmonic metalens for simultaneous polarization conversion and deterministic multifocal power",
-   "s": "逆設計した位相のみのプラズモニック・メタレンズで、偏光変換と決まった配分の多焦点集光を一つの平面素子で同時に実現する研究（要旨は冒頭のみ取得、題名から分かる範囲）。",
-   "k": [
-    "Metalens",
-    "Surface plasmon",
-    "Polarization (waves)"
-   ],
-   "src": "Photonics Research 15, 282",
-   "issue": "12月23日 掲載",
-   "d": "2026-12-23",
-   "url": "https://doi.org/10.1364/PRJ.611929"
-  },
-  {
-   "rel": 1,
-   "kind": "非線形ナノフォトニクス",
-   "t": "非局所性が生む二重共鳴で、極性誘電体ナノ構造の第2高調波を増強",
-   "orig": "Nonlocality-induced double resonances for second-harmonic generation enhancement in deep-subwavelength polar dielectric nanostructures",
-   "s": "深いサブ波長の極性誘電体ナノ構造では第2高調波の変換効率が低いという課題に対し、非局所応答が生む二重共鳴で増強する方法を示す（要旨は冒頭のみ取得、題名から分かる範囲）。",
-   "k": [
-    "Second-harmonic generation",
-    "Phonon polariton",
-    "Spatial dispersion"
-   ],
-   "src": "Photonics Research 15, 326",
-   "issue": "12月23日 掲載",
-   "d": "2026-12-23",
-   "url": "https://doi.org/10.1364/PRJ.610258"
-  },
-  {
-   "rel": 1,
-   "kind": "トポロジカルフォトニクス",
-   "t": "トポロジーを使って超高密度伝送線路のクロストークを抑える",
-   "orig": "Topologically enabled crosstalk suppression in ultra-dense transmission lines",
-   "s": "高速配線では線間隔を広げたりガード配線を入れたりしてクロストークを抑えるが、その代わりにトポロジカルな設計で密に並べた伝送線路間の結合を抑える方法を示す（要旨は冒頭のみ取得、題名から分かる範囲）。",
-   "k": [
-    "Crosstalk",
-    "Transmission line",
-    "Topological insulator"
-   ],
-   "src": "Photonics Research 15, 338",
-   "issue": "12月23日 掲載",
-   "d": "2026-12-23",
-   "url": "https://doi.org/10.1364/PRJ.613100"
   },
   {
    "rel": 1,

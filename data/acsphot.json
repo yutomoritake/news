@@ -1,7 +1,7 @@
 {
  "tab": "acsphot",
- "updatedAt": "2026-12-31T16:31:56+09:00",
- "latest": "2026-12-29",
+ "updatedAt": "2027-01-02T16:30:56+09:00",
+ "latest": "2026-12-31",
  "items": [
   {
    "rel": 2,
@@ -18,6 +18,22 @@
     "Lithium niobate",
     "Topological insulator",
     "Electro-optic effect"
+   ]
+  },
+  {
+   "rel": 1,
+   "kind": "平面光学",
+   "t": "厚さ100 nmのAl膜1層のブルズアイ微小レンズで3波長を同じ面に集光",
+   "orig": "Inverse-Designed Single-Layer Freeform Bullseye Microlens for Multiwavelength Achromatic Focusing",
+   "s": "直径約13 µmの6リング型ブルズアイ微小レンズを100 nmのアルミ膜に作り、ニューラル代理モデルとFDTDを組み合わせた逆設計でリング半径と外形を最適化。405・532・635 nmを作動距離約3 µmに軸方向0.17 µm以内で集光し、横幅0.39〜0.44 µmのスポットを得た。",
+   "src": "ACS Photonics",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-31",
+   "url": "https://doi.org/10.1021/acsphotonics.6c02910",
+   "k": [
+    "Zone plate",
+    "Inverse design",
+    "Chromatic aberration"
    ]
   },
   {
@@ -183,22 +199,6 @@
     "Phonon polariton",
     "Terahertz radiation",
     "Optical rectification"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "微小共振器・単一光子源",
-   "t": "有機分子の単一光子源を強めるモノリシック微小共振器の設計",
-   "orig": "Design of Monolithic Microcavities for Enhancing Organic Quantum Emitters",
-   "s": "結晶中の単一有機分子のゼロフォノン線発光をパーセル効果で選択的に強めるモノリシック微小共振器を3種設計した。ベイズ最適化と有理近似（AAA法）で散乱計算から効率よくスペクトルを再構成して最適化した。",
-   "src": "Article",
-   "issue": "11月 オンライン掲載",
-   "d": "2026-11-02",
-   "url": "https://pubs.acs.org/doi/10.1021/acsphotonics.6c02097",
-   "k": [
-    "Purcell effect",
-    "Single-photon source",
-    "Optical microcavity"
    ]
   }
  ]

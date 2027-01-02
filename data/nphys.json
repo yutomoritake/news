@@ -1,8 +1,25 @@
 {
  "tab": "nphys",
- "updatedAt": "2026-12-19T07:40:38+09:00",
- "latest": "2026-12-17",
+ "updatedAt": "2027-01-02T16:30:56+09:00",
+ "latest": "2026-12-29",
  "items": [
+  {
+   "rel": 1,
+   "kind": "トポロジー（冷却原子）",
+   "t": "駆動光格子のカイラルエッジ運動で、乱れが起こすトポロジカル相転移を地図化",
+   "orig": "Probing disorder-driven topological phase transitions using chiral edge modes",
+   "s": "並進対称性に頼る従来のバンド測定では扱いにくい乱れの効果を、駆動された2次元光格子中の冷却原子のカイラルなエッジ運動を観測量として調べ、乱れの強さで異なるトポロジカル相の間が移り変わる様子を描き出した。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-28",
+   "url": "https://www.nature.com/articles/s41567-026-03540-9",
+   "k": [
+    "Topological insulator",
+    "Optical lattice",
+    "Anderson localization",
+    "Edge states"
+   ]
+  },
   {
    "rel": 1,
    "kind": "共振器量子物質",
@@ -50,6 +67,38 @@
     "Spontaneous emission"
    ],
    "rel": 1
+  },
+  {
+   "kind": "量子シミュレーション",
+   "t": "運動のフラストレーションが生む束縛：Rydberg原子配列でホール–マグノン束縛状態",
+   "orig": "Kinetically induced bound states in a frustrated Rydberg tweezer array",
+   "s": "引力ではなく運動エネルギーのフラストレーションを和らげることで束縛が生じる機構を、光ピンセットのRydberg原子量子シミュレータで実証。動き回るホールとマグノンの束縛状態を観測し、ドーパントが磁気秩序を作り替える様子も示した。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-29",
+   "url": "https://www.nature.com/articles/s41567-026-03494-y",
+   "k": [
+    "Rydberg atom",
+    "Optical tweezers",
+    "Magnon",
+    "Geometrical frustration"
+   ]
+  },
+  {
+   "kind": "物性（2次元半導体）",
+   "t": "ウィグナー結晶中の励起子ポーラロンがUmklapp散乱で多重の分枝をつくる",
+   "orig": "Exciton-polaron Umklapp scattering in Wigner crystals",
+   "s": "単層遷移金属ダイカルコゲナイドの電子ウィグナー結晶について、超清浄な試料で励起子ポーラロンの衣をまとった状態が複数のUmklapp分枝を生むことを光学的に示した。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-28",
+   "url": "https://www.nature.com/articles/s41567-026-03534-7",
+   "k": [
+    "Wigner crystal",
+    "Exciton",
+    "Polaron",
+    "Umklapp scattering"
+   ]
   },
   {
    "kind": "量子光学",

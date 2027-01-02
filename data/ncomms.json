@@ -1,8 +1,25 @@
 {
  "tab": "ncomms",
- "updatedAt": "2027-01-01T16:32:13+09:00",
+ "updatedAt": "2027-01-02T16:30:56+09:00",
  "latest": "2026-12-30",
  "items": [
+  {
+   "rel": 1,
+   "kind": "トポロジカル音響",
+   "t": "ディラック質量の面内変調で、バレーロックした導波モードを境界間で組み替える",
+   "orig": "Reconfigurable valley-locked waveguide modes in mass-modulated Dirac superlattices",
+   "s": "固定された界面に縛られがちなバレーロック導波モードについて、音響ディラック超格子の質量項を面内で変調すると、モードが反対側の境界やバルク的な広がった状態へ移り変わることを示し、波の空間移送やルーティングに使えることを実証した。",
+   "src": "Article",
+   "issue": "12月29日 オンライン掲載",
+   "d": "2026-12-29",
+   "url": "https://www.nature.com/articles/s41467-026-80646-x",
+   "k": [
+    "Valleytronics",
+    "Dirac fermion",
+    "Acoustic metamaterial",
+    "Topological insulator"
+   ]
+  },
   {
    "rel": 2,
    "kind": "BIC",
@@ -217,70 +234,6 @@
     "Frequency comb",
     "Optical microcavity",
     "Kerr effect"
-   ]
-  },
-  {
-   "rel": 2,
-   "kind": "キラルメタサーフェス",
-   "t": "アップコンバージョン発光メタサーフェスで左右円偏光を逆方向に放射",
-   "orig": "Upconversion luminescent metasurfaces for enhanced bidirectional chiral emission",
-   "s": "アップコンバージョン粒子を埋め込んだメタサーフェスを一段階で作製し、左右の円偏光発光を互いに逆向きに放射させた（要旨は未取得、掲載ページの紹介文による）。",
-   "src": "Article",
-   "issue": "12月12日 オンライン掲載",
-   "d": "2026-12-12",
-   "url": "https://www.nature.com/articles/s41467-026-80827-8",
-   "k": [
-    "Metasurface",
-    "Photon upconversion",
-    "Circular polarization"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "構造化光",
-   "t": "光スカーミオンのトポロジーはランダム媒質を通しても崩れない",
-   "orig": "Seeing through randomness with topological light",
-   "s": "直交偏光の2つのLaguerre–Gaussビームで作る光スカーミオンを、SLM上のランダム位相マスクや生物・無機の散乱試料に通し、媒質の測定や補正なしでスカーミオン数がほぼ保たれることを示した。OAMで7割超のクロストークが出る条件でも影響は小さく、画像伝送の忠実度も大きく上回った（arXiv版の要旨による）。",
-   "src": "Article",
-   "issue": "12月12日 オンライン掲載",
-   "d": "2026-12-12",
-   "url": "https://www.nature.com/articles/s41467-026-79755-4",
-   "k": [
-    "Skyrmion",
-    "Orbital angular momentum of light",
-    "Structured light",
-    "Scattering"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "波面制御",
-   "t": "2つの面を組み合わせた構成で複素波面を設計する",
-   "orig": "Complex wavefront engineering via a dual-plane architecture",
-   "s": "題名によれば、2つの面からなる構成を使って光の複素波面（振幅と位相）を設計・制御する研究。nature.com の「ナノフォトニクス・プラズモニクス」分類に入っている。要旨は取得できず、詳細は未確認。",
-   "src": "Nature Communications Article",
-   "issue": "12月12日 オンライン掲載",
-   "d": "2026-12-12",
-   "url": "https://www.nature.com/articles/s41467-026-79949-w",
-   "k": [
-    "Wavefront",
-    "Phase (waves)"
-   ]
-  },
-  {
-   "rel": 1,
-   "kind": "メタサーフェス",
-   "t": "3D印刷した体積型自由曲面メタサーフェスでファイバー先端の分光器",
-   "orig": "Metafiber spectrometer enabled by TPP-printed volumetric freeform metasurfaces",
-   "s": "スペクトル再構成の精度をフィッシャー情報と結びつけ、二光子重合で印刷した体積型メタサーフェスで120 µm・分解能15 pmのファイバー分光器を示した（掲載ページの紹介文による）。",
-   "src": "Article",
-   "issue": "12月12日 オンライン掲載",
-   "d": "2026-12-12",
-   "url": "https://www.nature.com/articles/s41467-026-80140-4",
-   "k": [
-    "Metasurface",
-    "Optical spectrometer",
-    "Two-photon absorption"
    ]
   }
  ]

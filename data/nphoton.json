@@ -1,7 +1,7 @@
 {
  "tab": "nphoton",
- "updatedAt": "2026-12-22T16:34:41+09:00",
- "latest": "2026-12-21",
+ "updatedAt": "2027-01-02T16:30:56+09:00",
+ "latest": "2026-12-29",
  "items": [
   {
    "rel": 1,
@@ -35,6 +35,21 @@
     "Optical microcavity",
     "Birefringence",
     "Hyperbolic metamaterial"
+   ]
+  },
+  {
+   "kind": "超高速光学・スピントロニクス",
+   "t": "光波のサブサイクル制御でスピン運動量ロックした電流を弾道的に駆動",
+   "orig": "Ballistic lightwave spintronics through subcycle control of spin–momentum-locked currents",
+   "s": "光の電場の1周期より短い時間で、スピンと運動量がロックした電流を制御し弾道的なスピン輸送を起こす「光波スピントロニクス」を報告（要旨は取得できず、題名から分かる範囲）。",
+   "src": "Article",
+   "issue": "12月 オンライン掲載",
+   "d": "2026-12-29",
+   "url": "https://www.nature.com/articles/s41566-026-02054-3",
+   "k": [
+    "Spintronics",
+    "Spin–momentum locking",
+    "Ultrafast optics"
    ]
   },
   {
